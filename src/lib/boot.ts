@@ -55,7 +55,7 @@ B.clip=C.clip.indexOf(id)>=0?C.base+"/bai-khoa/"+id+"-first.mp4":"";
 if(topic){B.lesson=fetch(C.base+"/course/"+id+".json").then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){return d.lesson});B.lesson.catch(function(){});
 // Warm the first Dialogue picture, then its clip, so a quick tap on Dialogue has them.
 var warmClip=function(){if(B.clip)fetch(B.clip,{priority:"high"}).then(function(r){return r.blob()}).catch(function(){})};
-if(B.still){var im=new Image();im.fetchPriority="high";im.src=B.still}warmClip();}
+if(B.still){var im=new Image();im.fetchPriority="high";im.onload=im.onerror=warmClip;im.src=B.still}else warmClip();}
 window.__boot=B;
 }catch(e){}})(` ;
 
