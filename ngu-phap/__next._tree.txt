@@ -1,0 +1,5 @@
+:HL["/spanish-sayhi/_next/static/chunks/1g31u4rohhhfp.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"ngu-phap","h":64,"c":"$Q2"}]]
+0:{"b":"Sz1yEEuVDoHy8Rz0BSXoj","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
