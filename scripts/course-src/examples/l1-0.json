@@ -1,0 +1,549 @@
+{
+  "妈": [
+    {
+      "hanzi": "妈，早饭好了。",
+      "pinyin": "Mā, zǎofàn hǎo le.",
+      "vi": "Mẹ ơi, cơm sáng xong rồi.",
+      "th": "แม่ ข้าวเช้าพร้อมแล้ว"
+    },
+    {
+      "hanzi": "妈在楼下等我。",
+      "pinyin": "Mā zài lóuxià děng wǒ.",
+      "vi": "Mẹ đợi tôi dưới lầu.",
+      "th": "แม่รอฉันอยู่ข้างล่าง"
+    }
+  ],
+  "麻": [
+    {
+      "hanzi": "妈不吃太麻的菜。",
+      "pinyin": "Mā bù chī tài má de cài.",
+      "vi": "Mẹ không ăn món quá cay tê.",
+      "th": "แม่ไม่กินกับข้าวที่เผ็ดชาเกินไป",
+      "image": "1f336"
+    },
+    {
+      "hanzi": "妈说手麻，休息一下。",
+      "pinyin": "Mā shuō shǒu má, xiūxi yíxià.",
+      "vi": "Mẹ nói tay tê, nghỉ một chút.",
+      "th": "แม่บอกว่ามือชา พักสักครู่"
+    }
+  ],
+  "马": [
+    {
+      "hanzi": "妈带小孩去看马。",
+      "pinyin": "Mā dài xiǎohái qù kàn mǎ.",
+      "vi": "Mẹ dẫn trẻ con đi xem ngựa.",
+      "th": "แม่พาเด็กไปดูม้า"
+    },
+    {
+      "hanzi": "这匹马的腿麻了。",
+      "pinyin": "Zhè pǐ mǎ de tuǐ má le.",
+      "vi": "Chân con ngựa này tê rồi.",
+      "th": "ขาม้าตัวนี้ชาแล้ว"
+    }
+  ],
+  "骂": [
+    {
+      "hanzi": "妈很少骂我。",
+      "pinyin": "Mā hěn shǎo mà wǒ.",
+      "vi": "Mẹ hiếm khi mắng tôi.",
+      "th": "แม่ไม่ค่อยด่าฉัน"
+    },
+    {
+      "hanzi": "他骂了那匹马。",
+      "pinyin": "Tā mà le nà pǐ mǎ.",
+      "vi": "Anh ấy mắng con ngựa đó.",
+      "th": "เขาด่าม้าตัวนั้น"
+    }
+  ],
+  "我": [
+    {
+      "hanzi": "我妈在超市。",
+      "pinyin": "Wǒ mā zài chāoshì.",
+      "vi": "Mẹ tôi ở siêu thị.",
+      "th": "แม่ฉันอยู่ซูเปอร์มาร์เก็ต"
+    },
+    {
+      "hanzi": "我的脚麻了。",
+      "pinyin": "Wǒ de jiǎo má le.",
+      "vi": "Chân tôi tê rồi.",
+      "th": "เท้าฉันชาแล้ว"
+    }
+  ],
+  "你": [
+    {
+      "hanzi": "你是我的同学。",
+      "pinyin": "Nǐ shì wǒ de tóngxué.",
+      "vi": "Bạn là bạn học của tôi.",
+      "th": "คุณเป็นเพื่อนเรียนของฉัน"
+    },
+    {
+      "hanzi": "你别骂小朋友。",
+      "pinyin": "Nǐ bié mà xiǎopéngyǒu.",
+      "vi": "Bạn đừng mắng trẻ nhỏ.",
+      "th": "คุณอย่าด่าเด็ก"
+    }
+  ],
+  "他": [
+    {
+      "hanzi": "他是我室友。",
+      "pinyin": "Tā shì wǒ shìyǒu.",
+      "vi": "Anh ấy là bạn cùng phòng của tôi.",
+      "th": "เขาเป็นรูมเมตของฉัน"
+    },
+    {
+      "hanzi": "你看见他了吗？",
+      "pinyin": "Nǐ kànjiàn tā le ma?",
+      "vi": "Bạn thấy anh ấy chưa?",
+      "th": "คุณเห็นเขาหรือยัง?"
+    }
+  ],
+  "她": [
+    {
+      "hanzi": "她不认识他。",
+      "pinyin": "Tā bú rènshi tā.",
+      "vi": "Cô ấy không quen anh ấy.",
+      "th": "เธอไม่รู้จักเขา"
+    },
+    {
+      "hanzi": "你等她一下。",
+      "pinyin": "Nǐ děng tā yíxià.",
+      "vi": "Bạn đợi cô ấy một chút.",
+      "th": "คุณรอเธอสักครู่"
+    }
+  ],
+  "叫": [
+    {
+      "hanzi": "请叫我小安。",
+      "pinyin": "Qǐng jiào wǒ Xiǎo Ān.",
+      "vi": "Xin gọi tôi là Tiểu An.",
+      "th": "เรียกฉันว่าเสี่ยวอันได้เลย"
+    },
+    {
+      "hanzi": "她叫了一辆车。",
+      "pinyin": "Tā jiào le yí liàng chē.",
+      "vi": "Cô ấy gọi một chiếc xe.",
+      "th": "เธอเรียกรถหนึ่งคัน"
+    }
+  ],
+  "名字": [
+    {
+      "hanzi": "你的名字很好听。",
+      "pinyin": "Nǐ de míngzi hěn hǎotīng.",
+      "vi": "Tên bạn nghe rất hay.",
+      "th": "ชื่อของคุณเพราะมาก"
+    },
+    {
+      "hanzi": "我忘了她的名字。",
+      "pinyin": "Wǒ wàng le tā de míngzi.",
+      "vi": "Tôi quên tên cô ấy.",
+      "th": "ฉันลืมชื่อของเธอ"
+    }
+  ],
+  "是": [
+    {
+      "hanzi": "他是新同事。",
+      "pinyin": "Tā shì xīn tóngshì.",
+      "vi": "Anh ấy là đồng nghiệp mới.",
+      "th": "เขาเป็นเพื่อนร่วมงานคนใหม่"
+    },
+    {
+      "hanzi": "这是我的雨伞。",
+      "pinyin": "Zhè shì wǒ de yǔsǎn.",
+      "vi": "Đây là ô của tôi.",
+      "th": "นี่คือร่มของฉัน"
+    }
+  ],
+  "老师": [
+    {
+      "hanzi": "张老师是班主任。",
+      "pinyin": "Zhāng lǎoshī shì bānzhǔrèn.",
+      "vi": "Giáo viên Trương là chủ nhiệm.",
+      "th": "ครูจางเป็นครูประจำชั้น"
+    },
+    {
+      "hanzi": "你认识那位老师吗？",
+      "pinyin": "Nǐ rènshi nà wèi lǎoshī ma?",
+      "vi": "Bạn quen vị giáo viên đó không?",
+      "th": "คุณรู้จักครูท่านนั้นไหม?"
+    }
+  ],
+  "学生": [
+    {
+      "hanzi": "老师让学生打开书。",
+      "pinyin": "Lǎoshī ràng xuésheng dǎkāi shū.",
+      "vi": "Giáo viên bảo học sinh mở sách.",
+      "th": "ครูให้นักเรียนเปิดหนังสือ"
+    },
+    {
+      "hanzi": "我是这所学校的学生。",
+      "pinyin": "Wǒ shì zhè suǒ xuéxiào de xuésheng.",
+      "vi": "Tôi là học sinh trường này.",
+      "th": "ฉันเป็นนักเรียนของโรงเรียนนี้"
+    }
+  ],
+  "医生": [
+    {
+      "hanzi": "她是儿童医生。",
+      "pinyin": "Tā shì értóng yīshēng.",
+      "vi": "Cô ấy là bác sĩ nhi.",
+      "th": "เธอเป็นหมอเด็ก"
+    },
+    {
+      "hanzi": "医生让我多喝水。",
+      "pinyin": "Yīshēng ràng wǒ duō hē shuǐ.",
+      "vi": "Bác sĩ bảo tôi uống nhiều nước.",
+      "th": "หมอบอกให้ฉันดื่มน้ำมากๆ"
+    }
+  ],
+  "工作": [
+    {
+      "hanzi": "我的工作在市中心。",
+      "pinyin": "Wǒ de gōngzuò zài shìzhōngxīn.",
+      "vi": "Công việc của tôi ở trung tâm thành phố.",
+      "th": "งานของฉันอยู่ใจกลางเมือง"
+    },
+    {
+      "hanzi": "他找了一份新工作。",
+      "pinyin": "Tā zhǎo le yí fèn xīn gōngzuò.",
+      "vi": "Anh ấy tìm được một công việc mới.",
+      "th": "เขาหางานใหม่ได้แล้ว"
+    }
+  ],
+  "什么": [
+    {
+      "hanzi": "你在看什么？",
+      "pinyin": "Nǐ zài kàn shénme?",
+      "vi": "Bạn đang xem gì?",
+      "th": "คุณกำลังดูอะไร?"
+    },
+    {
+      "hanzi": "这是什么水果？",
+      "pinyin": "Zhè shì shénme shuǐguǒ?",
+      "vi": "Đây là trái cây gì?",
+      "th": "นี่ผลไม้อะไร?"
+    }
+  ],
+  "做": [
+    {
+      "hanzi": "晚饭你来做吧。",
+      "pinyin": "Wǎnfàn nǐ lái zuò ba.",
+      "vi": "Cơm tối bạn nấu đi.",
+      "th": "ข้าวเย็นคุณทำให้หน่อย"
+    },
+    {
+      "hanzi": "这件事我来做。",
+      "pinyin": "Zhè jiàn shì wǒ lái zuò.",
+      "vi": "Việc này để tôi làm.",
+      "th": "เรื่องนี้ฉันทำให้"
+    }
+  ],
+  "中国": [
+    {
+      "hanzi": "他刚从中国回来。",
+      "pinyin": "Tā gāng cóng Zhōngguó huílái.",
+      "vi": "Anh ấy vừa từ Trung Quốc về.",
+      "th": "เขาเพิ่งกลับจากจีน"
+    },
+    {
+      "hanzi": "你去过中国吗？",
+      "pinyin": "Nǐ qù guo Zhōngguó ma?",
+      "vi": "Bạn đã từng đến Trung Quốc chưa?",
+      "th": "คุณเคยไปจีนไหม?"
+    }
+  ],
+  "人": [
+    {
+      "hanzi": "老师是个忙人。",
+      "pinyin": "Lǎoshī shì ge máng rén.",
+      "vi": "Giáo viên là người bận.",
+      "th": "ครูเป็นคนยุ่ง"
+    },
+    {
+      "hanzi": "她叫那个人过来。",
+      "pinyin": "Tā jiào nàge rén guòlái.",
+      "vi": "Cô ấy gọi người kia lại.",
+      "th": "เธอเรียกคนนั้นมา"
+    }
+  ],
+  "哪": [
+    {
+      "hanzi": "哪个人是老师？",
+      "pinyin": "Nǎ ge rén shì lǎoshī?",
+      "vi": "Người nào là giáo viên?",
+      "th": "คนไหนเป็นครู?"
+    },
+    {
+      "hanzi": "你要哪一个颜色？",
+      "pinyin": "Nǐ yào nǎ yí ge yánsè?",
+      "vi": "Bạn muốn màu nào?",
+      "th": "คุณเอาสีไหน?"
+    }
+  ],
+  "国": [
+    {
+      "hanzi": "老师在外国工作。",
+      "pinyin": "Lǎoshī zài wàiguó gōngzuò.",
+      "vi": "Giáo viên làm việc ở nước ngoài.",
+      "th": "ครูทำงานอยู่ต่างประเทศ"
+    },
+    {
+      "hanzi": "请问她是哪国人？",
+      "pinyin": "Qǐngwèn tā shì nǎ guó rén?",
+      "vi": "Xin hỏi cô ấy là người nước nào?",
+      "th": "ขอถามหน่อย เธอเป็นคนประเทศไหน?"
+    }
+  ],
+  "越南": [
+    {
+      "hanzi": "老师去过越南。",
+      "pinyin": "Lǎoshī qù guo Yuènán.",
+      "vi": "Giáo viên đã từng đến Việt Nam.",
+      "th": "ครูเคยไปเวียดนาม"
+    },
+    {
+      "hanzi": "你去越南做什么？",
+      "pinyin": "Nǐ qù Yuènán zuò shénme?",
+      "vi": "Bạn đến Việt Nam làm gì?",
+      "th": "คุณไปเวียดนามทำอะไร?"
+    }
+  ],
+  "美国": [
+    {
+      "hanzi": "他在美国读书。",
+      "pinyin": "Tā zài Měiguó dúshū.",
+      "vi": "Anh ấy học ở Mỹ.",
+      "th": "เขาเรียนอยู่ที่อเมริกา"
+    },
+    {
+      "hanzi": "美国那边的老师很忙。",
+      "pinyin": "Měiguó nàbiān de lǎoshī hěn máng.",
+      "vi": "Giáo viên bên Mỹ rất bận.",
+      "th": "ครูทางอเมริกายุ่งมาก"
+    }
+  ],
+  "家": [
+    {
+      "hanzi": "学生都回家了。",
+      "pinyin": "Xuésheng dōu huí jiā le.",
+      "vi": "Học sinh đều về nhà hết rồi.",
+      "th": "นักเรียนกลับบ้านกันหมดแล้ว"
+    },
+    {
+      "hanzi": "你在家做什么？",
+      "pinyin": "Nǐ zài jiā zuò shénme?",
+      "vi": "Bạn làm gì ở nhà?",
+      "th": "คุณทำอะไรที่บ้าน?"
+    }
+  ],
+  "爸爸": [
+    {
+      "hanzi": "爸爸是儿科医生。",
+      "pinyin": "Bàba shì érkē yīshēng.",
+      "vi": "Bố là bác sĩ nhi.",
+      "th": "พ่อเป็นหมอเด็ก"
+    },
+    {
+      "hanzi": "爸爸下班就回家。",
+      "pinyin": "Bàba xiàbān jiù huí jiā.",
+      "vi": "Bố tan làm là về nhà.",
+      "th": "พ่อเลิกงานก็กลับบ้าน"
+    }
+  ],
+  "妈妈": [
+    {
+      "hanzi": "妈妈是牙科医生。",
+      "pinyin": "Māma shì yákē yīshēng.",
+      "vi": "Mẹ là bác sĩ nha khoa.",
+      "th": "แม่เป็นหมอฟัน"
+    },
+    {
+      "hanzi": "妈妈在厨房做汤。",
+      "pinyin": "Māma zài chúfáng zuò tāng.",
+      "vi": "Mẹ đang nấu canh trong bếp.",
+      "th": "แม่กำลังทำซุปในครัว"
+    }
+  ],
+  "哥哥": [
+    {
+      "hanzi": "哥哥比我高一头。",
+      "pinyin": "Gēge bǐ wǒ gāo yì tóu.",
+      "vi": "Anh trai cao hơn tôi một cái đầu.",
+      "th": "พี่ชายสูงกว่าฉันหนึ่งช่วงหัว"
+    },
+    {
+      "hanzi": "哥哥在美国找工作。",
+      "pinyin": "Gēge zài Měiguó zhǎo gōngzuò.",
+      "vi": "Anh trai đang tìm việc ở Mỹ.",
+      "th": "พี่ชายกำลังหางานที่อเมริกา"
+    }
+  ],
+  "姐姐": [
+    {
+      "hanzi": "妈妈让姐姐去买牛奶。",
+      "pinyin": "Māma ràng jiějie qù mǎi niúnǎi.",
+      "vi": "Mẹ bảo chị đi mua sữa.",
+      "th": "แม่ให้พี่สาวไปซื้อนม"
+    },
+    {
+      "hanzi": "姐姐的书包是蓝色的。",
+      "pinyin": "Jiějie de shūbāo shì lánsè de.",
+      "vi": "Cặp của chị màu xanh.",
+      "th": "กระเป๋านักเรียนของพี่สาวสีน้ำเงิน"
+    }
+  ],
+  "弟弟": [
+    {
+      "hanzi": "爸爸带弟弟去游泳。",
+      "pinyin": "Bàba dài dìdi qù yóuyǒng.",
+      "vi": "Bố dẫn em trai đi bơi.",
+      "th": "พ่อพาน้องชายไปว่ายน้ำ"
+    },
+    {
+      "hanzi": "弟弟会做什么菜？",
+      "pinyin": "Dìdi huì zuò shénme cài?",
+      "vi": "Em trai biết nấu món gì?",
+      "th": "น้องชายทำกับข้าวอะไรเป็น?"
+    }
+  ],
+  "妹妹": [
+    {
+      "hanzi": "妹妹比弟弟小两岁。",
+      "pinyin": "Mèimei bǐ dìdi xiǎo liǎng suì.",
+      "vi": "Em gái nhỏ hơn em trai hai tuổi.",
+      "th": "น้องสาวเด็กกว่าน้องชายสองขวบ"
+    },
+    {
+      "hanzi": "妈妈抱着妹妹睡觉。",
+      "pinyin": "Māma bào zhe mèimei shuìjiào.",
+      "vi": "Mẹ bế em gái ngủ.",
+      "th": "แม่กำลังอุ้มน้องสาวหลับ"
+    }
+  ],
+  "会": [
+    {
+      "hanzi": "我会游泳。",
+      "pinyin": "Wǒ huì yóuyǒng.",
+      "vi": "Tôi biết bơi.",
+      "th": "ฉันว่ายน้ำเป็น"
+    },
+    {
+      "hanzi": "你会用这台机器吗？",
+      "pinyin": "Nǐ huì yòng zhè tái jīqì ma?",
+      "vi": "Bạn biết dùng máy này không?",
+      "th": "คุณใช้เครื่องนี้เป็นไหม?"
+    }
+  ],
+  "说": [
+    {
+      "hanzi": "请你慢慢说。",
+      "pinyin": "Qǐng nǐ mànmàn shuō.",
+      "vi": "Xin bạn nói chậm.",
+      "th": "ช่วยพูดช้าๆ หน่อย"
+    },
+    {
+      "hanzi": "哥哥会说笑话。",
+      "pinyin": "Gēge huì shuō xiàohua.",
+      "vi": "Anh trai biết kể chuyện cười.",
+      "th": "พี่ชายเล่าเรื่องตลกเป็น"
+    }
+  ],
+  "汉语": [
+    {
+      "hanzi": "妹妹会说汉语。",
+      "pinyin": "Mèimei huì shuō Hànyǔ.",
+      "vi": "Em gái nói được tiếng Trung.",
+      "th": "น้องสาวพูดภาษาจีนได้"
+    },
+    {
+      "hanzi": "我在夜校学汉语。",
+      "pinyin": "Wǒ zài yèxiào xué Hànyǔ.",
+      "vi": "Tôi học tiếng Trung ở lớp buổi tối.",
+      "th": "ฉันเรียนภาษาจีนที่โรงเรียนภาคค่ำ"
+    }
+  ],
+  "英语": [
+    {
+      "hanzi": "哥哥会说英语。",
+      "pinyin": "Gēge huì shuō Yīngyǔ.",
+      "vi": "Anh trai nói được tiếng Anh.",
+      "th": "พี่ชายพูดภาษาอังกฤษได้"
+    },
+    {
+      "hanzi": "她在美国学英语。",
+      "pinyin": "Tā zài Měiguó xué Yīngyǔ.",
+      "vi": "Cô ấy học tiếng Anh ở Mỹ.",
+      "th": "เธอเรียนภาษาอังกฤษที่อเมริกา"
+    }
+  ],
+  "一点儿": [
+    {
+      "hanzi": "妈妈说慢一点儿。",
+      "pinyin": "Māma shuō màn yìdiǎnr.",
+      "vi": "Mẹ bảo chậm lại một chút.",
+      "th": "แม่บอกให้ช้าลงนิดหน่อย"
+    },
+    {
+      "hanzi": "姐姐会一点儿英语。",
+      "pinyin": "Jiějie huì yìdiǎnr Yīngyǔ.",
+      "vi": "Chị biết một chút tiếng Anh.",
+      "th": "พี่สาวรู้ภาษาอังกฤษนิดหน่อย"
+    }
+  ],
+  "不": [
+    {
+      "hanzi": "我不知道地址。",
+      "pinyin": "Wǒ bù zhīdào dìzhǐ.",
+      "vi": "Tôi không biết địa chỉ.",
+      "th": "ฉันไม่รู้ที่อยู่"
+    },
+    {
+      "hanzi": "爸爸今天不在家。",
+      "pinyin": "Bàba jīntiān bú zài jiā.",
+      "vi": "Hôm nay bố không ở nhà.",
+      "th": "วันนี้พ่อไม่อยู่บ้าน"
+    }
+  ],
+  "今天": [
+    {
+      "hanzi": "今天妈妈不在家。",
+      "pinyin": "Jīntiān māma bú zài jiā.",
+      "vi": "Hôm nay mẹ không ở nhà.",
+      "th": "วันนี้แม่ไม่อยู่บ้าน"
+    },
+    {
+      "hanzi": "我今天有点儿累。",
+      "pinyin": "Wǒ jīntiān yǒudiǎnr lèi.",
+      "vi": "Hôm nay tôi hơi mệt.",
+      "th": "วันนี้ฉันเหนื่อยนิดหน่อย"
+    }
+  ],
+  "月": [
+    {
+      "hanzi": "今天已经是三月了。",
+      "pinyin": "Jīntiān yǐjīng shì sān yuè le.",
+      "vi": "Hôm nay đã là tháng ba rồi.",
+      "th": "วันนี้เดือนมีนาคมแล้ว"
+    },
+    {
+      "hanzi": "妹妹的生日在八月。",
+      "pinyin": "Mèimei de shēngrì zài bā yuè.",
+      "vi": "Sinh nhật em gái vào tháng tám.",
+      "th": "วันเกิดน้องสาวอยู่ในเดือนสิงหาคม"
+    }
+  ],
+  "号": [
+    {
+      "hanzi": "今天不是八号。",
+      "pinyin": "Jīntiān bú shì bā hào.",
+      "vi": "Hôm nay không phải ngày mùng tám.",
+      "th": "วันนี้ไม่ใช่วันที่แปด"
+    },
+    {
+      "hanzi": "考试是六月二号。",
+      "pinyin": "Kǎoshì shì liù yuè èr hào.",
+      "vi": "Ngày thi là mùng hai tháng sáu.",
+      "th": "สอบวันที่สองเดือนมิถุนายน"
+    }
+  ]
+}

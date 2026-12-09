@@ -1,0 +1,493 @@
+"use client";
+
+import { Compass, House, MessageCircle, Mic, UserRound } from "lucide-react";
+import Link from "next/link";
+import { usePathname, useRouter } from "next/navigation";
+import { createContext, useContext, useEffect, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
+import { allTopics } from "@/lib/content";
+import { LEVEL1_SENTENCES } from "@/data/course-stats";
+import { setLocale, useLocaleChoice, useText } from "@/i18n/locale";
+import { SKIP_ONBOARDING } from "@/lib/flags";
+import { startPromoIfNeeded } from "@/lib/promo";
+import { usePlayerProfile } from "@/lib/player-profile";
+import { useReminders } from "@/lib/reminders";
+import { LanguageScreen } from "./language-screen";
+import { ProfileSetup, ReminderPrompt } from "./onboarding";
+import { PromoBanner } from "./promo-banner";
+import { ReminderClock } from "./reminder-clock";
+import { XU_UNLOCK } from "@/lib/unlock";
+import { migrateUnlocks, spendOnLevel, spendOnTopic } from "@/lib/unlock-xu";
+import { MOCK_ADS_ENABLED, DAILY_AD_LIMIT, DAILY_SHARE_LIMIT, LIFETIME_AD_REWARDS, LIFETIME_SHARE_REWARDS, AD_XU, SHARE_XU, SHARE_REWARDS_ENABLED, maxFreeXu } from "@/lib/economy";
+import {
+  completeDaily,
+  addStudySeconds,
+  awardSentence,
+  awardWord,
+  capXu,
+  completeDialogue,
+  completeQuiz,
+  dailyLesson,
+  dateKey,
+  emptyProgress,
+  greeting,
+  levelFor,
+  markWord,
+  recordChar,
+  recordSpeak,
+  type Progress,
+} from "@/lib/learn";
+import {
+  browserStore,
+  createPurchaseProvider,
+  EMPTY_ENTITLEMENT,
+  MockPurchaseProvider,
+  PRODUCT_ID,
+  readEntitlement,
+  type ProductId,
+  type Entitlement,
+  type PurchaseProvider,
+} from "@/lib/purchase";
+import { playChime, primeAudio, setAudioMuted, setMutedNotice, stopSpeaking } from "@/lib/speech";
+import { Mascot } from "./mascot";
+import { withBase } from "@/lib/base-path";
+
+const PROGRESS_KEY = "spanishsayhi.progress.v1";
+
+type Award = { state: Progress; gained: number };
+
+type LearningContextValue = {
+  progress: Progress;
+  premium: boolean;
+  entitlement: Entitlement;
+  today: string;
+  greetingText: string;
+  level: ReturnType<typeof levelFor>;
+  lesson: ReturnType<typeof dailyLesson>;
+  mockProvider: boolean;
+  setName: (name: string) => void;
+  dismissWelcome: () => void;
+  setMuted: (muted: boolean) => void;
+  markWord: (wordId: string, known: boolean) => number;
+  finishQuiz: (slug: string, score: number) => number;
+  finishDaily: (score: number) => number;
+  finishDialogue: (slug: string) => number;
+  recordChar: (char: string, misses: number) => number;
+  recordSpeak: (itemId: string, score: number) => number;
+  passSentence: (sentenceId: string, score: number) => number;
+  passWord: (wordId: string, score: number) => void;
+  grantXu: (amount: number) => number;
+  watchAd: () => string;
+  shareReward: () => string;
+  unlockLevel2: (cost: number) => string;
+  unlockTopic: (slug: string) => string;
+  unlockLevel: (level: number) => string;
+  setAvatar: (avatar: string) => void;
+  buy: (productId?: string) => Promise<string>;
+  restore: () => Promise<string>;
+  revokeMock: () => Promise<void>;
+  resetProgress: () => void;
+};
+
+const LearningContext = createContext<LearningContextValue | null>(null);
+
+export function useLearning() {
+  const value = useContext(LearningContext);
+  if (!value) throw new Error("useLearning phải nằm trong Providers");
+  return value;
+}
+
+const serverProgress = emptyProgress();
+let progressCache: { raw: string | null; value: Progress } = { raw: null, value: serverProgress };
+
+function parseProgress(raw: string): Progress {
+  const base = emptyProgress();
+  try {
+    const parsed = JSON.parse(raw) as Partial<Progress>;
+    const loaded: Progress = {
+      ...base,
+      ...parsed,
+      name: parsed.name?.trim() || base.name,
+      grants: parsed.grants ?? {},
+      words: parsed.words ?? {},
+      chars: parsed.chars ?? {},
+      speakingBest: parsed.speakingBest ?? {},
+      lessons: parsed.lessons ?? {},
+      activeDates: parsed.activeDates ?? [],
+      dailies: parsed.dailies ?? [],
+      dialogues: parsed.dialogues ?? [],
+      studySeconds: parsed.studySeconds ?? {},
+      xu: parsed.xu ?? 0,
+      xuEarned: parsed.xuEarned ?? 0,
+      xuAds: parsed.xuAds ?? 0,
+      xuShares: parsed.xuShares ?? 0,
+      passed: parsed.passed ?? {},
+      adsOn: parsed.adsOn ?? "",
+      adsCount: parsed.adsCount ?? 0,
+      sharesOn: parsed.sharesOn ?? "",
+      sharesCount: parsed.sharesCount ?? 0,
+      level2Unlocked: parsed.level2Unlocked ?? false,
+      topicsUnlocked: parsed.topicsUnlocked ?? {},
+      levelsUnlocked: parsed.levelsUnlocked ?? {},
+      avatar: parsed.avatar || "long",
+      halfXu: parsed.halfXu ?? 0,
+    };
+    return XU_UNLOCK ? migrateUnlocks(loaded) : loaded;
+  } catch {
+    return base;
+  }
+}
+
+function subscribeProgress(onChange: () => void) {
+  window.addEventListener("spanishsayhi-progress", onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener("spanishsayhi-progress", onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+function readProgressSnapshot() {
+  const raw = localStorage.getItem(PROGRESS_KEY);
+  if (progressCache.raw === raw) return progressCache.value;
+  const value = raw ? parseProgress(raw) : emptyProgress();
+  progressCache = { raw, value };
+  return value;
+}
+
+function commitProgress(next: Progress) {
+  const raw = JSON.stringify(next);
+  localStorage.setItem(PROGRESS_KEY, raw);
+  progressCache = { raw, value: next };
+  window.dispatchEvent(new Event("spanishsayhi-progress"));
+}
+
+let entitlementCache: { raw: string | null; value: Entitlement } = { raw: null, value: EMPTY_ENTITLEMENT };
+
+function subscribeEntitlement(onChange: () => void) {
+  window.addEventListener("spanishsayhi-entitlement", onChange);
+  window.addEventListener("storage", onChange);
+  return () => {
+    window.removeEventListener("spanishsayhi-entitlement", onChange);
+    window.removeEventListener("storage", onChange);
+  };
+}
+
+function readEntitlementSnapshot() {
+  const raw = localStorage.getItem("spanishsayhi.entitlement.v1");
+  if (entitlementCache.raw === raw) return entitlementCache.value;
+  const value = readEntitlement(browserStore());
+  entitlementCache = { raw, value };
+  return value;
+}
+
+function notifyEntitlement() {
+  entitlementCache = { raw: null, value: EMPTY_ENTITLEMENT };
+  window.dispatchEvent(new Event("spanishsayhi-entitlement"));
+}
+
+export function Providers({ children }: { children: ReactNode }) {
+  const chosen = useLocaleChoice();
+  const profile = usePlayerProfile();
+  const reminders = useReminders();
+  const text = useText();
+  const progress = useSyncExternalStore(subscribeProgress, readProgressSnapshot, () => serverProgress);
+  const entitlement = useSyncExternalStore(subscribeEntitlement, readEntitlementSnapshot, () => EMPTY_ENTITLEMENT);
+  const [toast, setToast] = useState<string | null>(null);
+  const providerRef = useRef<PurchaseProvider | null>(null);
+  const pathname = usePathname();
+  const today = dateKey();
+
+  useEffect(() => {
+    stopSpeaking();
+  }, [pathname]);
+
+  useEffect(() => {
+    setAudioMuted(progress.muted);
+    if (progress.muted) stopSpeaking();
+  }, [progress.muted]);
+
+  useEffect(() => {
+    setMutedNotice(() => {
+      setToast("Đang tắt âm thanh");
+      window.setTimeout(() => setToast(null), 1200);
+    });
+    return () => setMutedNotice(null);
+  }, []);
+
+  useEffect(() => {
+    const prime = () => primeAudio();
+    window.addEventListener("pointerdown", prime, { once: true });
+    return () => window.removeEventListener("pointerdown", prime);
+  }, []);
+
+  function apply(result: Award) {
+    const seconds = result.gained >= 20 ? 150 : result.gained >= 8 ? 45 : 25;
+    const state = addStudySeconds(result.state, today, seconds);
+    commitProgress(state);
+    if (result.gained > 0) {
+      setToast(`+${result.gained} XP`);
+      playChime("xp", result.state.muted);
+      window.setTimeout(() => setToast(null), 1400);
+    }
+    return result.gained;
+  }
+
+  const lesson = dailyLesson(allTopics, today);
+  const value: LearningContextValue = {
+      progress,
+      premium: XU_UNLOCK ? false : entitlement.premium,
+      entitlement,
+      today,
+      greetingText: greeting(progress.name),
+      level: levelFor(progress.xp),
+      lesson,
+      mockProvider: true,
+      setName: (name) => commitProgress({ ...readProgressSnapshot(), name: name.trim() || "Tiến" }),
+      dismissWelcome: () => commitProgress({ ...readProgressSnapshot(), welcomed: true }),
+      setMuted: (muted) => commitProgress({ ...readProgressSnapshot(), muted }),
+      markWord: (wordId, known) => apply(markWord(progress, today, wordId, known)),
+      finishQuiz: (slug, score) => {
+        const gained = apply(completeQuiz(progress, today, slug, score));
+        if (/^l\d+-\d+$/.test(slug)) startPromoIfNeeded();
+        return gained;
+      },
+      finishDaily: (score) => apply(completeDaily(progress, today, score)),
+      finishDialogue: (slug) => apply(completeDialogue(progress, today, slug)),
+      recordChar: (char, misses) => apply(recordChar(progress, today, char, misses)),
+      recordSpeak: (itemId, score) => apply(recordSpeak(progress, today, itemId, score)),
+      passSentence: (sentenceId, score) => {
+        const result = awardSentence(readProgressSnapshot(), sentenceId, score);
+        const capped = capXu(result.state, maxFreeXu(LEVEL1_SENTENCES), entitlement.premium);
+        commitProgress(addStudySeconds(capped, today, 20));
+        return result.coin;
+      },
+      passWord: (wordId, score) => {
+        const result = awardWord(readProgressSnapshot(), wordId, score);
+        commitProgress(addStudySeconds(result.state, today, 15));
+      },
+      grantXu: (amount) => {
+        if (amount <= 0) return 0;
+        const current = readProgressSnapshot();
+        const next = capXu(
+          { ...current, xu: current.xu + amount, xuEarned: current.xuEarned + amount },
+          maxFreeXu(LEVEL1_SENTENCES),
+          entitlement.premium,
+        );
+        commitProgress(next);
+        return next.xu - current.xu;
+      },
+      watchAd: () => {
+        if (!MOCK_ADS_ENABLED) return "Bản này không có quảng cáo.";
+        const current = readProgressSnapshot();
+        const count = current.adsOn === today ? current.adsCount : 0;
+        if (count >= DAILY_AD_LIMIT) return "Hôm nay đã hết lượt quảng cáo.";
+        if (current.xuAds >= LIFETIME_AD_REWARDS * AD_XU) return "Bạn đã nhận đủ xu từ quảng cáo.";
+        const next = capXu(
+          { ...current, xu: current.xu + AD_XU, xuEarned: current.xuEarned + AD_XU, xuAds: current.xuAds + AD_XU, adsOn: today, adsCount: count + 1 },
+          maxFreeXu(LEVEL1_SENTENCES),
+          entitlement.premium,
+        );
+        commitProgress(next);
+        return `Nhận ${AD_XU} xu.`;
+      },
+      shareReward: () => {
+        if (!SHARE_REWARDS_ENABLED) return "Bản App Store không thưởng xu khi chia sẻ.";
+        const current = readProgressSnapshot();
+        const count = current.sharesOn === today ? current.sharesCount : 0;
+        if (count >= DAILY_SHARE_LIMIT) return "Hôm nay đã hết lượt chia sẻ.";
+        if (current.xuShares >= LIFETIME_SHARE_REWARDS * SHARE_XU) return "Bạn đã nhận đủ xu từ chia sẻ.";
+        const next = capXu(
+          { ...current, xu: current.xu + SHARE_XU, xuEarned: current.xuEarned + SHARE_XU, xuShares: current.xuShares + SHARE_XU, sharesOn: today, sharesCount: count + 1 },
+          maxFreeXu(LEVEL1_SENTENCES),
+          entitlement.premium,
+        );
+        commitProgress(next);
+        return `Nhận ${SHARE_XU} xu vì đã chia sẻ.`;
+      },
+      unlockTopic: (slug) => {
+        const result = spendOnTopic(readProgressSnapshot(), slug);
+        if (result.ok) commitProgress(result.progress);
+        return result.message;
+      },
+      unlockLevel: (level) => {
+        const result = spendOnLevel(readProgressSnapshot(), level);
+        if (result.ok) commitProgress(result.progress);
+        return result.message;
+      },
+      unlockLevel2: (cost) => {
+        const current = readProgressSnapshot();
+        if (entitlement.premium || current.level2Unlocked) return "Cấp 2 đã mở.";
+        if (current.xu < cost) return "Chưa đủ xu.";
+        commitProgress({ ...current, xu: current.xu - cost, level2Unlocked: true });
+        return "Đã mở cấp 2.";
+      },
+      setAvatar: (avatar) => commitProgress({ ...readProgressSnapshot(), avatar }),
+      buy: async (productId?: string) => {
+        const provider = providerRef.current ?? createPurchaseProvider(browserStore());
+        providerRef.current = provider;
+        const result = await provider.purchase((productId as ProductId | undefined) ?? PRODUCT_ID);
+        notifyEntitlement();
+        return result.message;
+      },
+      restore: async () => {
+        const provider = providerRef.current ?? createPurchaseProvider(browserStore());
+        providerRef.current = provider;
+        const next = await provider.restore();
+        notifyEntitlement();
+        return next.premium ? "Gói học vẫn còn trên máy này." : "Chưa thấy gói nào trên máy này.";
+      },
+      revokeMock: async () => {
+        const provider = providerRef.current;
+        if (provider instanceof MockPurchaseProvider) {
+          await provider.revoke();
+          notifyEntitlement();
+        }
+      },
+      resetProgress: () => commitProgress({ ...emptyProgress(), name: progress.name, muted: progress.muted, welcomed: true }),
+  };
+
+  useEffect(() => {
+    if (SKIP_ONBOARDING && !chosen) setLocale("vi");
+    else if (chosen) document.documentElement.lang = chosen;
+  }, [chosen]);
+
+  const stage = !SKIP_ONBOARDING && !chosen ? "language" : !profile ? "profile" : !SKIP_ONBOARDING && !reminders ? "reminder" : "app";
+  const privacy = pathname === "/privacy" || pathname === "/privacy/";
+
+  return (
+    <LearningContext.Provider value={value}>
+      <div className="app-root" onPointerDown={() => primeAudio()}>
+        <div className="app-frame">
+          {stage === "app" && !privacy ? <DesktopNav pathname={pathname} /> : null}
+          {stage === "language" && !privacy ? <LanguageScreen /> : null}
+          {stage === "profile" && !privacy ? <ProfileSetup onSaveName={(name) => value.setName(name)} /> : null}
+          {stage === "reminder" && !privacy ? <ReminderPrompt onDone={() => undefined} /> : null}
+          {stage === "app" || privacy ? (
+            <div className={showTabs(pathname) ? "pb-[calc(5.7rem+env(safe-area-inset-bottom))] min-[900px]:pb-8" : "pb-[calc(1.25rem+env(safe-area-inset-bottom))]"}>
+              {privacy || XU_UNLOCK ? null : <PromoBanner premium={entitlement.premium} />}
+              {privacy ? null : <ReminderClock />}
+              {children}
+            </div>
+          ) : null}
+          {stage === "app" && showTabs(pathname) ? <TabBar pathname={pathname} /> : null}
+          {toast ? (
+            <div className="toast-pop pointer-events-none fixed bottom-28 left-1/2 z-40 rounded-full bg-ink px-4 py-2 text-sm font-extrabold text-gold">
+              {text(toast)}
+            </div>
+          ) : null}
+        </div>
+      </div>
+      <PwaRegister />
+    </LearningContext.Provider>
+  );
+}
+
+function showTabs(pathname: string) {
+  const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return ["/", "/noi/", "/kham-pha/", "/tro-chuyen/", "/toi/", "/viet/", "/chu-de/", "/di-lam/", "/mua-goi/", "/nhiem-vu/", "/xep-hang/"].includes(path);
+}
+
+const TABS = [
+  { href: "/", label: "Học tập", icon: House },
+  { href: "/noi/", label: "Luyện nói", icon: Mic },
+  { href: "/kham-pha/", label: "Khám phá", icon: Compass },
+  { href: "/tro-chuyen/", label: "Trò chuyện", icon: MessageCircle },
+  { href: "/toi/", label: "Cá nhân", icon: UserRound },
+];
+
+function DesktopNav({ pathname }: { pathname: string }) {
+  const text = useText();
+  const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return (
+    <nav className="desktop-nav" aria-label={text("Điều hướng")}>
+      <p className="px-3 text-lg font-extrabold text-cinnabar">Spanish SayHi</p>
+      <ul className="mt-4 space-y-1">
+        {TABS.map((tab) => {
+          const active = tab.href === "/" ? path === "/" : path.startsWith(tab.href);
+          const Icon = tab.icon;
+          return (
+            <li key={tab.href}>
+              <Link href={tab.href} className={`flex items-center gap-2 rounded-2xl px-3 py-2 text-sm font-extrabold hover:bg-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-cinnabar ${active ? "bg-white text-cinnabar" : "text-ink"}`}>
+                <Icon className="h-5 w-5" />
+                {text(tab.label)}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}
+
+function TabBar({ pathname }: { pathname: string }) {
+  const text = useText();
+  const path = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  return (
+    <nav className="tab-bar fixed bottom-0 left-1/2 z-30 w-full max-w-[480px] -translate-x-1/2 border-t border-line bg-cream/95 backdrop-blur" aria-label={text("Mục chính")}>
+      <ul className="grid grid-cols-5 px-1 pt-1 pb-[max(0.35rem,env(safe-area-inset-bottom))]">
+        {TABS.map((tab) => {
+          const active = tab.href === "/" ? path === "/" : path.startsWith(tab.href);
+          const Icon = tab.icon;
+          return (
+            <li key={tab.href}>
+              <Link href={tab.href} className={`flex flex-col items-center gap-0.5 rounded-2xl py-1 text-[10px] leading-tight font-bold ${active ? "text-cinnabar" : "text-soft"}`}>
+                <span className={`grid h-8 w-10 place-items-center rounded-full ${active ? "bg-[#ffe1d6]" : ""}`}>
+                  <Icon className="h-5 w-5" />
+                </span>
+                {text(tab.label)}
+              </Link>
+            </li>
+          );
+        })}
+      </ul>
+    </nav>
+  );
+}
+
+function PwaRegister() {
+  useEffect(() => {
+    if (process.env.NODE_ENV !== "production" || !("serviceWorker" in navigator)) return;
+    let refreshing = false;
+    navigator.serviceWorker.addEventListener("controllerchange", () => {
+      if (refreshing) return;
+      refreshing = true;
+      window.location.reload();
+    });
+    void navigator.serviceWorker.register(withBase("/sw.js"), { updateViaCache: "none", scope: withBase("/") });
+  }, []);
+  return null;
+}
+
+export function ScreenHeader({ title, back, historyBack = false, sticky = true }: { title: string; back: string; historyBack?: boolean; sticky?: boolean }) {
+  const text = useText();
+  const router = useRouter();
+  const className = "grid h-11 w-11 place-items-center rounded-full bg-white shadow-sm";
+  return (
+    <header className={`${sticky ? "sticky top-0 z-20" : ""} flex items-center gap-2 bg-paper/90 px-3 pt-[max(0.75rem,env(safe-area-inset-top))] pb-3 backdrop-blur`}>
+      {historyBack ? (
+        <button type="button" className={className} aria-label={text("Quay lại")} onClick={() => {
+          if (window.history.length > 1) router.back();
+          else window.location.assign(withBase(back));
+        }}>
+          <span className="text-xl leading-none">←</span>
+        </button>
+      ) : (
+        <Link href={back} className={className} aria-label={text("Quay lại")}>
+          <span className="text-xl leading-none">←</span>
+        </Link>
+      )}
+      <h1 className="min-w-0 flex-1 truncate text-lg font-extrabold">{text(title)}</h1>
+    </header>
+  );
+}
+
+export function EmptyState({ title, body }: { title: string; body: string }) {
+  const text = useText();
+  return (
+    <div className="card mx-4 mt-6 px-5 py-8 text-center">
+      <Mascot mood="think" className="mx-auto h-20 w-20" />
+      <h2 className="mt-2 text-lg font-extrabold">{text(title)}</h2>
+      <p className="mt-1 text-sm leading-6 text-soft">{text(body)}</p>
+    </div>
+  );
+}

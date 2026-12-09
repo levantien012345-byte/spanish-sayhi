@@ -1,0 +1,186 @@
+# word|pos|en|pt|fr — hand-written glosses for common words outside the lesson word lists
+el|det|the (masculine)|o|le
+la|det|the (feminine); her, it (object)|a|la
+los|det|the (masculine plural); them|os|les
+las|det|the (feminine plural); them|as|les
+un|det|a, an (masculine)|um|un
+una|det|a, an (feminine)|uma|une
+unos|det|some (masculine)|uns|des
+unas|det|some (feminine)|umas|des
+de|prep|of, from|de|de
+del|prep|of the, from the (de + el)|do|du
+a|prep|to, at|a, para|à
+al|prep|to the (a + el)|ao|au
+en|prep|in, on, at|em|dans, en, à
+por|prep|for, by, through|por|par, pour
+para|prep|for, in order to|para|pour
+sobre|prep|about, on|sobre|sur
+entre|prep|between|entre|entre
+hacia|prep|towards|em direção a|vers
+y|conj|and|e|et
+o|conj|or|ou|ou
+pero|conj|but|mas|mais
+que|conj|that, than; which|que|que
+porque|conj|because|porque|parce que
+cuando|conj|when|quando|quand
+si|conj|if|se|si
+así|adv|like this, so|assim|ainsi, comme ça
+no|adv|no, not|não|non, ne... pas
+sí|adv|yes|sim|oui
+muy|adv|very|muito|très
+también|adv|also, too|também|aussi
+solo|adv|only, just|só|seulement
+ya|adv|already; now|já|déjà
+bien|adv|well, fine|bem|bien
+mal|adv|badly|mal|mal
+más|adv|more|mais|plus
+todavía|adv|still, yet|ainda|encore
+hondo|adv|deeply|fundo|profondément
+bastante|adv|quite, enough|bastante|assez
+normalmente|adv|usually|normalmente|normalement
+me|pron|me, myself|me|me
+te|pron|you, yourself|te|te
+se|pron|himself, herself, themselves (reflexive)|se|se
+nos|pron|us|nos|nous
+le|pron|to him, to her, to you|lhe|lui
+les|pron|to them|lhes|leur
+lo|pron|it, him|o|le
+mí|pron|me (after a preposition)|mim|moi
+ti|pron|you (after a preposition)|ti, você|toi
+conmigo|pron|with me|comigo|avec moi
+contigo|pron|with you|contigo|avec toi
+nosotros|pron|we|nós|nous
+usted|pron|you (formal)|o senhor, a senhora|vous
+ustedes|pron|you (plural)|vocês|vous
+esto|pron|this|isto|ceci
+eso|pron|that|isso|cela
+mi|det|my|meu, minha|mon, ma
+tu|det|your|teu, tua|ton, ta
+su|det|his, her, their, your (formal)|seu, sua|son, sa, leur
+nuestro|det|our|nosso|notre
+este|det|this|este|ce
+esta|det|this (feminine)|esta|cette
+ese|det|that|esse|ce
+esa|det|that (feminine)|essa|cette
+otro|det|other, another|outro|autre
+qué|pron|what|o que|quoi, que
+quién|pron|who|quem|qui
+cómo|adv|how|como|comment
+cuál|pron|which, what|qual|quel
+cuándo|adv|when|quando|quand
+ser|v|to be (identity)|ser|être
+estar|v|to be (state, place)|estar|être
+haber|v|to have (auxiliary); there is|haver|avoir; il y a
+hay|v|there is, there are|há|il y a
+ir|v|to go|ir|aller
+hacer|v|to do, to make|fazer|faire
+tomar|v|to take; to drink|tomar|prendre
+pasar|v|to happen; to come in|acontecer; entrar|se passer; entrer
+traer|v|to bring|trazer|apporter
+jugar|v|to play|brincar, jogar|jouer
+intentar|v|to try|tentar|essayer
+lograr|v|to manage, to achieve|conseguir|réussir
+revisar|v|to check|verificar|vérifier
+cenar|v|to have dinner|jantar|dîner
+leer|v|to read|ler|lire
+escribir|v|to write|escrever|écrire
+levantar|v|to raise, to lift|levantar|lever
+pararse|v|to stand up|ficar de pé|se tenir debout
+preocuparse|v|to worry|preocupar-se|s'inquiéter
+cobrar|v|to charge|cobrar|faire payer
+despertar|v|to wake up|acordar|se réveiller
+acostar|v|to put to bed|deitar|coucher
+lavar|v|to wash|lavar|laver
+mirar|v|to look at|olhar|regarder
+pedir|v|to ask for, to order|pedir|demander, commander
+perdonar|v|to forgive|perdoar|pardonner
+sí|interj|yes|sim|oui
+vale|interj|OK|tá bom|d'accord
+genial|adj|great, awesome|ótimo, legal|génial
+guau|interj|wow|uau|waouh
+ay|interj|oh!|ai!|aïe!
+uy|interj|whoa!|opa!|oups!
+mmm|interj|mmm|hum|miam
+ah|interj|ah, oh|ah|ah
+oh|interj|oh|oh|oh
+mamá|n|mom|mamãe|maman
+papá|n|dad|papai|papa
+abuelo|n|grandfather|avô|grand-père
+abuela|n|grandmother|avó|grand-mère
+hermana|n|sister|irmã|sœur
+tío|n|uncle|tio|oncle
+señor|n|Mr., sir|senhor|monsieur
+señora|n|Mrs., madam|senhora|madame
+doctora|n|doctor (woman)|doutora|docteure
+profesora|n|teacher (woman)|professora|professeure
+entrenadora|n|coach (woman)|treinadora|entraîneuse
+jefa|n|boss (woman)|chefe|cheffe
+dibujo|n|drawing|desenho|dessin
+trozo|n|piece, slice|pedaço|morceau
+pizza|n|pizza|pizza|pizza
+persona|n|person|pessoa|personne
+cocina|n|kitchen|cozinha|cuisine
+pan|n|bread, toast|pão|pain
+diente|n|tooth|dente|dent
+prisa|n|hurry|pressa|hâte
+proyecto|n|project|projeto|projet
+plan|n|plan|plano|plan
+camiseta|n|T-shirt|camiseta|t-shirt
+gorra|n|cap|boné|casquette
+mercado|n|market|mercado|marché
+hermano|n|brother|irmão|frère
+sopa|n|soup|sopa|soupe
+cebolla|n|onion|cebola|oignon
+rollito|n|spring roll|rolinho|rouleau
+opción|n|option, choice|opção|choix
+elección|n|choice|escolha|choix
+vaso|n|glass|copo|verre
+suelo|n|floor|chão|sol
+sofá|n|sofa|sofá|canapé
+idea|n|idea|ideia|idée
+andén|n|platform|plataforma|quai
+mediodía|n|noon|meio-dia|midi
+fuente|n|fountain|fonte|fontaine
+café|n|coffee; café|café|café
+banco|n|bank|banco|banque
+tapete|n|mat|tapete|tapis
+pájaro|n|bird|pássaro|oiseau
+yoga|n|yoga|ioga|yoga
+parque|n|park|parque|parc
+garganta|n|throat|garganta|gorge
+cumpleaños|n|birthday|aniversário|anniversaire
+chocolate|n|chocolate|chocolate|chocolat
+galería|n|gallery|galeria|galerie
+línea|n|line|linha|ligne
+vista|n|view|vista|vue
+hecho|n|fact; done|fato; feito|fait
+tagalo|n|Tagalog|tagalo|tagalog
+molde|n|cutter, mold|forma|emporte-pièce
+baile|n|dance|dança|danse
+personal|n|staff|pessoal|personnel
+trato|n|deal|acordo|marché
+azul|adj|blue|azul|bleu
+rojo|adj|red|vermelho|rouge
+verde|adj|green|verde|vert
+simpático|adj|nice, friendly|simpático|sympathique
+corto|adj|short|curto|court
+correcto|adj|correct|correto|correct
+grave|adj|serious|grave|grave
+difícil|adj|difficult, hard|difícil|difficile
+divertido|adj|fun|divertido|amusant
+importante|adj|important|importante|important
+amable|adj|kind|gentil|aimable
+vietnamita|adj|Vietnamese|vietnamita|vietnamien
+otra|det|other, another (feminine)|outra|autre
+cada|det|each, every|cada|chaque
+seis|num|six|seis|six
+cinco|num|five|cinco|cinq
+siete|num|seven|sete|sept
+ocho|num|eight|oito|huit
+nueve|num|nine|nove|neuf
+doce|num|twelve|doze|douze
+veinte|num|twenty|vinte|vingt
+veinticinco|num|twenty-five|vinte e cinco|vingt-cinq
+media|adj|half (past the hour)|meia|demie
+jueves|n|Thursday|quinta-feira|jeudi
+mayo|n|May|maio|mai

@@ -1,0 +1,321 @@
+{
+"L2": [
+{
+"en": "Family and relatives",
+"pt": "Família e parentes",
+"fr": "Famille et proches"
+},
+{
+"en": "Home and household things",
+"pt": "Casa e objetos domésticos",
+"fr": "La maison et ses objets"
+},
+{
+"en": "Cooking and dishes",
+"pt": "Cozinha e pratos",
+"fr": "Cuisine et plats"
+},
+{
+"en": "Restaurants and cafés",
+"pt": "Restaurantes e cafés",
+"fr": "Restaurants et cafés"
+},
+{
+"en": "Markets and supermarkets",
+"pt": "Feiras e supermercados",
+"fr": "Marchés et supermarchés"
+},
+{
+"en": "Clothes and fashion",
+"pt": "Roupas e moda",
+"fr": "Vêtements et mode"
+},
+{
+"en": "Health and hospital",
+"pt": "Saúde e hospital",
+"fr": "Santé et hôpital"
+},
+{
+"en": "Sports",
+"pt": "Esportes",
+"fr": "Le sport"
+},
+{
+"en": "Travel and hotels",
+"pt": "Viagens e hotéis",
+"fr": "Voyages et hôtels"
+},
+{
+"en": "Airports and transport",
+"pt": "Aeroportos e transporte",
+"fr": "Aéroports et transports"
+},
+{
+"en": "Weather and seasons",
+"pt": "Tempo e estações",
+"fr": "Météo et saisons"
+},
+{
+"en": "Animals",
+"pt": "Animais",
+"fr": "Les animaux"
+},
+{
+"en": "Plants and nature",
+"pt": "Plantas e natureza",
+"fr": "Plantes et nature"
+},
+{
+"en": "School and subjects",
+"pt": "Escola e matérias",
+"fr": "L'école et les matières"
+},
+{
+"en": "Work and the office",
+"pt": "Trabalho e escritório",
+"fr": "Le travail et le bureau"
+},
+{
+"en": "Jobs",
+"pt": "Profissões",
+"fr": "Les métiers"
+},
+{
+"en": "Money and banks",
+"pt": "Dinheiro e bancos",
+"fr": "Argent et banques"
+},
+{
+"en": "Buying, selling and business",
+"pt": "Compra, venda e negócios",
+"fr": "Acheter, vendre, commercer"
+},
+{
+"en": "Technology",
+"pt": "Tecnologia",
+"fr": "La technologie"
+},
+{
+"en": "Social media and news",
+"pt": "Redes sociais e notícias",
+"fr": "Réseaux sociaux et actualités"
+},
+{
+"en": "Entertainment and the arts",
+"pt": "Entretenimento e artes",
+"fr": "Loisirs et arts"
+},
+{
+"en": "Friendship and love",
+"pt": "Amizade e amor",
+"fr": "Amitié et amour"
+},
+{
+"en": "Personality",
+"pt": "Personalidade",
+"fr": "La personnalité"
+},
+{
+"en": "Feelings and moods",
+"pt": "Sentimentos e humor",
+"fr": "Émotions et humeur"
+},
+{
+"en": "Daily habits",
+"pt": "Hábitos diários",
+"fr": "Habitudes quotidiennes"
+},
+{
+"en": "The city and traffic",
+"pt": "A cidade e o trânsito",
+"fr": "La ville et la circulation"
+},
+{
+"en": "Government and rules",
+"pt": "Governo e regras",
+"fr": "État et règles"
+},
+{
+"en": "The environment",
+"pt": "O meio ambiente",
+"fr": "L'environnement"
+},
+{
+"en": "Festivals and events",
+"pt": "Festas e eventos",
+"fr": "Fêtes et événements"
+},
+{
+"en": "Messages and letters",
+"pt": "Mensagens e cartas",
+"fr": "Messages et lettres"
+},
+{
+"en": "Comparing and describing",
+"pt": "Comparar e descrever",
+"fr": "Comparer et décrire"
+},
+{
+"en": "Change and growth",
+"pt": "Mudança e crescimento",
+"fr": "Changement et évolution"
+},
+{
+"en": "Problems and solutions",
+"pt": "Problemas e soluções",
+"fr": "Problèmes et solutions"
+},
+{
+"en": "Opinions and debate",
+"pt": "Opiniões e debate",
+"fr": "Opinions et débat"
+},
+{
+"en": "Telling past stories",
+"pt": "Contar histórias do passado",
+"fr": "Raconter le passé"
+}
+],
+"L3": [
+{
+"en": "Study and research",
+"pt": "Estudo e pesquisa",
+"fr": "Études et recherche"
+},
+{
+"en": "Science",
+"pt": "Ciência",
+"fr": "La science"
+},
+{
+"en": "Medicine",
+"pt": "Medicina",
+"fr": "La médecine"
+},
+{
+"en": "The economy",
+"pt": "A economia",
+"fr": "L'économie"
+},
+{
+"en": "Business and management",
+"pt": "Negócios e gestão",
+"fr": "Affaires et gestion"
+},
+{
+"en": "Markets and products",
+"pt": "Mercados e produtos",
+"fr": "Marchés et produits"
+},
+{
+"en": "Law and justice",
+"pt": "Lei e justiça",
+"fr": "Droit et justice"
+},
+{
+"en": "Politics and society",
+"pt": "Política e sociedade",
+"fr": "Politique et société"
+},
+{
+"en": "Culture and history",
+"pt": "Cultura e história",
+"fr": "Culture et histoire"
+},
+{
+"en": "Art and media",
+"pt": "Arte e mídia",
+"fr": "Art et médias"
+},
+{
+"en": "Technology and inventions",
+"pt": "Tecnologia e invenções",
+"fr": "Technologie et inventions"
+},
+{
+"en": "Environment and energy",
+"pt": "Meio ambiente e energia",
+"fr": "Environnement et énergie"
+},
+{
+"en": "Farming and food",
+"pt": "Agricultura e alimentos",
+"fr": "Agriculture et alimentation"
+},
+{
+"en": "Cities and architecture",
+"pt": "Cidades e arquitetura",
+"fr": "Villes et architecture"
+},
+{
+"en": "Education and careers",
+"pt": "Educação e carreiras",
+"fr": "Éducation et carrières"
+},
+{
+"en": "Mind and emotions",
+"pt": "Mente e emoções",
+"fr": "Esprit et émotions"
+},
+{
+"en": "Human relationships",
+"pt": "Relações humanas",
+"fr": "Relations humaines"
+},
+{
+"en": "Debating and persuading",
+"pt": "Debater e convencer",
+"fr": "Débattre et convaincre"
+},
+{
+"en": "Reports and figures",
+"pt": "Relatórios e números",
+"fr": "Rapports et chiffres"
+},
+{
+"en": "Cause and effect",
+"pt": "Causa e efeito",
+"fr": "Cause et effet"
+},
+{
+"en": "Time and progress",
+"pt": "Tempo e progresso",
+"fr": "Temps et progrès"
+},
+{
+"en": "Ability and limits",
+"pt": "Capacidade e limites",
+"fr": "Capacités et limites"
+},
+{
+"en": "Risk and safety",
+"pt": "Risco e segurança",
+"fr": "Risque et sécurité"
+},
+{
+"en": "Sport and endurance",
+"pt": "Esporte e resistência",
+"fr": "Sport et endurance"
+},
+{
+"en": "Travel and discovery",
+"pt": "Viagem e descoberta",
+"fr": "Voyage et découverte"
+},
+{
+"en": "Creativity and design",
+"pt": "Criatividade e design",
+"fr": "Créativité et design"
+},
+{
+"en": "The modern world",
+"pt": "O mundo moderno",
+"fr": "Le monde moderne"
+},
+{
+"en": "Review and speaking with confidence",
+"pt": "Revisão e falar com confiança",
+"fr": "Révision et parler avec assurance"
+}
+]
+}
