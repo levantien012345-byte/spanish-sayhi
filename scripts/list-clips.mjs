@@ -43,6 +43,15 @@ export const CLIP_FIRST_STILL = new Set<string>([
 ${enabled.map((id) => `  "${id}",`).join("\n")}
 ]);
 
+/** Topics that also have the first line's clip as its own file (public/bai-khoa/<id>-first.mp4). */
+export const CLIP_FIRST_MOTION = new Set<string>([
+${enabled.filter((id) => existsSync(join(dir, `${id}-first.mp4`))).map((id) => `  "${id}",`).join("\n")}
+]);
+
+export function firstMotionUrl(lessonId: string) {
+  return CLIP_FIRST_MOTION.has(lessonId) ? \`\${clipOrigin(lessonId)}/bai-khoa/\${lessonId}-first.mp4\` : "";
+}
+
 export function firstStillUrl(lessonId: string) {
   return CLIP_FIRST_STILL.has(lessonId) ? \`\${clipOrigin(lessonId)}/bai-khoa/\${lessonId}-first.webp\` : "";
 }

@@ -12,7 +12,8 @@ import { addPractice, removePractice } from "@/lib/intro-practice";
 import { CLIP_READY } from "@/lib/clip-ready";
 import { clipOrigin } from "@/lib/clip-id";
 import { isMotionUrl, loadClipPack } from "@/lib/clip-pack";
-import { firstStillUrl } from "@/lib/clip-first";
+import { firstMotionUrl, firstStillUrl } from "@/lib/clip-first";
+import { removeBootLayer } from "@/lib/boot-client";
 import { studioPack } from "@/lib/studio-pack";
 import { playCue, primeAudio, speakLine, stopSpeaking, unlockLessonAudio } from "@/lib/speech";
 import { scoreLevel1Reading } from "@/lib/l1-mic";
@@ -162,6 +163,7 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
   const token = useRef(0);
   const pausedRef = useRef(false);
   useEffect(() => bindMicWarmup(lessonId), [lessonId]);
+  useEffect(() => removeBootLayer(), []);
   const roleRef = useRef<Speaker | null>(null);
   const rateRef = useRef(RATES[1]);
   const mutedRef = useRef(progress.muted);
@@ -284,7 +286,11 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
       cancelled = true;
       cancelInner?.();
     };
-    if (CLIP_READY.has(lessonId)) {
+    if (CLIP_READY.has(lessonId) && next === 0 && firstStillUrl(lessonId) && firstMotionUrl(lessonId)) {
+      // First line: its still and clip are small separate files, so it starts without waiting for the whole bundle.
+      cancelInner = waitForPictures([firstStillUrl(lessonId), firstMotionUrl(lessonId)], 3000, begin);
+      loadClipPack(clipDir(lessonId)).then((map) => { if (!cancelled) setArt(map); });
+    } else if (CLIP_READY.has(lessonId)) {
       loadClipPack(clipDir(lessonId)).then((map) => {
         if (cancelled) return;
         setArt(map);
@@ -410,7 +416,7 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
         }}>{role == null ? text("Đóng vai") : speakerLabel(role)}</button>
         <SoundToggle />
       </div>
-      <Scene still={CLIP_READY.has(lessonId) ? artUrl(art, clipStill(lessonId, index)) || (index === 0 ? firstStillUrl(lessonId) : "") : ""} motion={CLIP_READY.has(lessonId) ? artUrl(art, clipMotion(lessonId, index)) : ""} run={clipRun} cueing={cueing} waiting={Boolean(firstStillUrl(lessonId)) && cueing} />
+      <Scene still={CLIP_READY.has(lessonId) ? (index === 0 && firstMotionUrl(lessonId) ? firstStillUrl(lessonId) : "") || artUrl(art, clipStill(lessonId, index)) || (index === 0 ? firstStillUrl(lessonId) : "") : ""} motion={CLIP_READY.has(lessonId) ? (index === 0 ? firstMotionUrl(lessonId) : "") || artUrl(art, clipMotion(lessonId, index)) : ""} run={clipRun} cueing={cueing} waiting={Boolean(firstStillUrl(lessonId)) && cueing} />
       </div>
       <div className="space-y-2 px-4 pt-3">
         {script.map((item, itemIndex) => {

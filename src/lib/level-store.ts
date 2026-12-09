@@ -4,6 +4,7 @@ import { useSyncExternalStore } from "react";
 import type { Gloss } from "@/i18n";
 import { lessonMeta } from "./course";
 import { withBase } from "@/lib/base-path";
+import { bootLessonRequest } from "./boot-client";
 
 export type RecycleTag = { hanzi: string; code: string };
 export type CourseLine = { id: string; hanzi: string; pinyin: string; meaning: Gloss; recycle?: RecycleTag[]; image?: string };
@@ -74,19 +75,28 @@ type LessonPack = { status: "loading" } | { status: "ready"; lesson: CourseLesso
 const LESSON_EMPTY: LessonPack = { status: "loading" };
 const lessonPacks = new Map<string, LessonPack>();
 
+function fetchLesson(id: string, low: boolean): Promise<CourseLesson> {
+  return fetch(withBase(`/course/${id}.json`), low ? ({ priority: "low" } as RequestInit) : undefined)
+    .then((response) => {
+      if (!response.ok) throw new Error(String(response.status));
+      return response.json() as Promise<{ lesson: CourseLesson }>;
+    })
+    .then((data) => data.lesson);
+}
+
 /** One topic's data: public/course/<id>.json (about 20 KB, 4 KB gzip). The whole-level file is only for review lists. */
 export function lessonSnapshot(id: string, low = false): LessonPack {
   const hit = lessonPacks.get(id);
   if (hit) return hit;
   const loading: LessonPack = { status: "loading" };
   lessonPacks.set(id, loading);
-  void fetch(withBase(`/course/${id}.json`), low ? ({ priority: "low" } as RequestInit) : undefined)
-    .then((response) => {
-      if (!response.ok) throw new Error(String(response.status));
-      return response.json() as Promise<{ lesson: CourseLesson }>;
-    })
-    .then((data) => {
-      lessonPacks.set(id, { status: "ready", lesson: data.lesson });
+  const early = bootLessonRequest(id) as Promise<CourseLesson> | null;
+  const request = early
+    ? early.catch(() => fetchLesson(id, low))
+    : fetchLesson(id, low);
+  void request
+    .then((lesson) => {
+      lessonPacks.set(id, { status: "ready", lesson });
       emit();
     })
     .catch(() => {

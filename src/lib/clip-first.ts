@@ -48,6 +48,54 @@ export const CLIP_FIRST_STILL = new Set<string>([
   "l1-40",
 ]);
 
+/** Topics that also have the first line's clip as its own file (public/bai-khoa/<id>-first.mp4). */
+export const CLIP_FIRST_MOTION = new Set<string>([
+  "l1-01",
+  "l1-02",
+  "l1-03",
+  "l1-04",
+  "l1-05",
+  "l1-06",
+  "l1-07",
+  "l1-08",
+  "l1-09",
+  "l1-10",
+  "l1-11",
+  "l1-12",
+  "l1-13",
+  "l1-14",
+  "l1-15",
+  "l1-16",
+  "l1-17",
+  "l1-18",
+  "l1-19",
+  "l1-20",
+  "l1-21",
+  "l1-22",
+  "l1-23",
+  "l1-24",
+  "l1-25",
+  "l1-26",
+  "l1-27",
+  "l1-28",
+  "l1-29",
+  "l1-30",
+  "l1-31",
+  "l1-32",
+  "l1-33",
+  "l1-34",
+  "l1-35",
+  "l1-36",
+  "l1-37",
+  "l1-38",
+  "l1-39",
+  "l1-40",
+]);
+
+export function firstMotionUrl(lessonId: string) {
+  return CLIP_FIRST_MOTION.has(lessonId) ? `${clipOrigin(lessonId)}/bai-khoa/${lessonId}-first.mp4` : "";
+}
+
 export function firstStillUrl(lessonId: string) {
   return CLIP_FIRST_STILL.has(lessonId) ? `${clipOrigin(lessonId)}/bai-khoa/${lessonId}-first.webp` : "";
 }

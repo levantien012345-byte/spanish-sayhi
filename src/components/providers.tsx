@@ -50,6 +50,7 @@ import {
 import { playChime, primeAudio, setAudioMuted, setMutedNotice, stopSpeaking } from "@/lib/speech";
 import { Mascot } from "./mascot";
 import { withBase } from "@/lib/base-path";
+import { removeBootLayer } from "@/lib/boot-client";
 
 const PROGRESS_KEY = "spanishsayhi.progress.v1";
 
@@ -353,6 +354,15 @@ export function Providers({ children }: { children: ReactNode }) {
 
   const stage = !SKIP_ONBOARDING && !chosen ? "language" : !profile ? "profile" : !SKIP_ONBOARDING && !reminders ? "reminder" : "app";
   const privacy = pathname === "/privacy" || pathname === "/privacy/";
+  useEffect(() => {
+    // The first-visit boot layer only stands in for the topic and Dialogue screens of a set-up learner.
+    // Before hydration reads storage the stage briefly looks like "language", so only a lasting non-app stage removes it.
+    if (stage !== "app") {
+      const timer = window.setTimeout(removeBootLayer, 2000);
+      return () => window.clearTimeout(timer);
+    }
+    if (!/^\/(bai\/hoc|bai-khoa)\/?$/.test(pathname)) removeBootLayer();
+  }, [stage, pathname]);
 
   return (
     <LearningContext.Provider value={value}>

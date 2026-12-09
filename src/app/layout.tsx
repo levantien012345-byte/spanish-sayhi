@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { LazyWordPopupHost } from "@/components/word-popup-lazy";
 import { Providers } from "@/components/providers";
 import { withBase } from "@/lib/base-path";
+import { BOOT_BODY, BOOT_HEAD, bootConfig } from "@/lib/boot";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -40,7 +41,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className="h-full antialiased">
       <head>
-        <style dangerouslySetInnerHTML={{ __html: `@font-face{font-family:"Noto Sans SC Subset";src:url("${withBase("/fonts/noto-sans-sc-subset.woff2")}") format("woff2");font-weight:400 700;font-display:swap}` }} />
+        <script dangerouslySetInnerHTML={{ __html: `${BOOT_HEAD}${JSON.stringify(bootConfig(process.env.NEXT_PUBLIC_BASE_PATH ?? ""))});` }} />
+        <style dangerouslySetInnerHTML={{ __html: `@font-face{font-family:"Noto Sans SC Subset";src:url("${withBase("/fonts/noto-sans-sc-subset.woff2")}") format("woff2");font-weight:400 700;font-display:swap;unicode-range:U+3000-9FFF,U+F900-FFEF}` }} />
         <link rel="apple-touch-startup-image" href={withBase("/splash/iphone-6.7.png?v=panda")} media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3)" />
         <link rel="apple-touch-startup-image" href={withBase("/splash/iphone-6.5.png?v=panda")} media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3)" />
       </head>
@@ -49,6 +51,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
           <LazyWordPopupHost />
         </Providers>
+        <script dangerouslySetInnerHTML={{ __html: BOOT_BODY }} />
       </body>
     </html>
   );

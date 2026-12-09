@@ -2,6 +2,8 @@
 
 import { Check, Lock } from "lucide-react";
 import { useEffect } from "react";
+import { useRouter } from "next/navigation";
+import { removeBootLayer, takeBootTap } from "@/lib/boot-client";
 import Link from "next/link";
 import { useLesson, type CourseLesson } from "@/lib/level-store";
 import { useQueryParam } from "@/lib/query";
@@ -142,6 +144,15 @@ export function LessonDetail() {
   const { lesson, node } = useGate(slug);
   const { progress, premium, today } = useLearning();
   useWarmReading(slug);
+  const router = useRouter();
+  const hasLesson = Boolean(lesson);
+  useEffect(() => {
+    if (!hasLesson) return;
+    // First visit: the boot layer painted this screen before the app loaded. A tap made on it opens now.
+    const tap = takeBootTap();
+    if (tap) router.push(tap);
+    else removeBootLayer();
+  }, [hasLesson, router]);
   if (!lesson || !slug) return node;
   const topic = lesson;
   const pack = flat(lesson);

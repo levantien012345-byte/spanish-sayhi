@@ -75,3 +75,19 @@ for folder in sorted(glob.glob(os.path.join(BK, "l[0-9]*-[0-9]*"))):
     open(out, "wb").write(data); made += 1
     print(f"{topic} {kind} q={q} {size//1000}KB")
 print(f"first stills: made {made}, kept {kept}")
+
+# First-line clip as its own small file (public/bai-khoa/<id>-first.mp4, a copy of line-01.mp4, ~30-40 KB): the dialogue
+# starts its first line from it at once instead of waiting for the whole <id>.bin bundle.
+import shutil
+clips = 0
+for folder in sorted(glob.glob(os.path.join(BK, "l[0-9]*-[0-9]*"))):
+    topic = os.path.basename(folder)
+    src = os.path.join(folder, "line-01.mp4")
+    if not os.path.isdir(folder) or not re.fullmatch(r"l\d+-\d+", topic) or not os.path.exists(src):
+        continue
+    if FIRST_STILL_TRIAL is not None and topic not in FIRST_STILL_TRIAL:
+        continue
+    out = os.path.join(BK, f"{topic}-first.mp4")
+    if not os.path.exists(out) or os.path.getsize(out) != os.path.getsize(src) or FORCE:
+        shutil.copyfile(src, out); clips += 1
+print(f"first clips: copied {clips}")
