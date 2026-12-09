@@ -42,7 +42,7 @@ for p in glob.glob(os.path.join(HERE, "l*-*.py")):
     m = re.search(r"^VOICES = (\{.*\})$", open(p).read(), re.M)
     if m:
         for k in __import__("ast").literal_eval(m.group(1)): names.update(re.findall(r"[A-ZÀ-Þ][a-zß-ɏḀ-ỿ]+", k))
-names |= {"Londres", "García", "Lee", "Tan", "Patel", "Amani", "Adeyemi", "Kwame", "Libby", "Izzy", "Salamat", "Verde", "Sofía", "Joe"}
+names |= {"Londres", "García", "Lee", "Tan", "Patel", "Amani", "Adeyemi", "Kwame", "Libby", "Izzy", "Salamat", "Verde", "Sofía", "Joe", "Sam", "Jalisco", "Tatoeba"}
 FORMS = json.load(open(os.path.join(DATA, "es-forms.json")))
 LEMMAS = json.load(open(os.path.join(DATA, "es-lemmas.json")))
 TAG = {  # tag -> (en, pt, fr)

@@ -1,12 +1,21 @@
-# Spanish SayHi plan: ~2000 most frequent Spanish lemmas (OpenSubtitles 2018 frequency list, lemmatised with Wiktionary/kaikki)
+# Spanish SayHi plan: exactly 3,999 Spanish words in total across all levels (owner requirement, 2026-12-09), most frequent lemmas first (OpenSubtitles 2018 frequency list, lemmatised with Wiktionary/kaikki)
 # -> 3 levels grouped by topic, same structure as English SayHi:
-# Level 1 = 40 topics (~15 words), Level 2 = 35 topics (~20), Level 3 = 28 topics (~25).
+# Owner's level plan (2026-12-09): 5 levels only, exactly 3,999 words in total:
+#   L1 ~600 (= whatever L1-1..40 ends at), L2 700, L3 800, L4 900, L5 = 3,999 - (L1 + 2,400) (~999).
+# LEVELS below still lists only the levels the app currently shows (L1 built; L2/L3 topic lists in plan-l23.json are
+# placeholders from the first plan and will be re-planned to fit 700/800 words; L4/L5 are added when their topics are planned).
 # Meanings / UI languages: en (USA), pt (Brazil), fr (France). Glosses keep the engine's `vi` slot = English fallback.
 LEVELS = [
  {"level": 1, "ranks": (1, 600), "title": {"en": "Getting started", "pt": "Primeiros passos", "fr": "Premiers pas"}},
  {"level": 2, "ranks": (601, 1300), "title": {"en": "Everyday conversation", "pt": "Conversa do dia a dia", "fr": "Conversation quotidienne"}},
- {"level": 3, "ranks": (1301, 2000), "title": {"en": "Confident use", "pt": "Uso com confiança", "fr": "Utilisation en confiance"}},
+ {"level": 3, "ranks": (1301, 2100), "title": {"en": "Confident use", "pt": "Uso com confiança", "fr": "Utilisation en confiance"}},
 ]
+TOTAL_WORDS = 3999
+LEVEL_COUNT = 5
+L1_WORDS = 600   # set to the exact Level 1 total once L1-1..40 are done
+WORD_TARGETS = {1: L1_WORDS, 2: 700, 3: 800, 4: 900}
+WORD_TARGETS[5] = TOTAL_WORDS - sum(WORD_TARGETS.values())   # remainder, ~999
+assert sum(WORD_TARGETS.values()) == TOTAL_WORDS and len(WORD_TARGETS) == LEVEL_COUNT
 L1 = """👋|Greetings and introductions|Cumprimentos e apresentações|Salutations et présentations
 👨‍👩‍👧|Family|Família|La famille
 🔢|Numbers and counting|Números e contagem|Les nombres et compter

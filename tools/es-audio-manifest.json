@@ -7824,6 +7824,3111 @@
 "voice": "es-US-PalomaNeural",
 "topic": 20
 },
+"74284d9dcbcc0992": {
+"text": "color",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"a59cfd2088d6ceb6": {
+"text": "color.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"fe2f5359577c0593": {
+"text": "¿De qué color es tu camiseta?",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"d2b4c87d8b68f3d8": {
+"text": "Me gusta este color.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"f59e28f8bb6499dd": {
+"text": "negro",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"5116526b1ae14a82": {
+"text": "negro.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"fea0c7ae99da4e08": {
+"text": "Uso una línea negra.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7c32b764bb2e4d44": {
+"text": "El negro es mío.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"d599668f93b812a8": {
+"text": "blanco",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"28831177f0189628": {
+"text": "blanco.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"6f2abc0d3953e37d": {
+"text": "Su sol es blanco.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"78d0b628e63ba591": {
+"text": "Es todo blanco.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"e07198ba050a3249": {
+"text": "amarillo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"154225933061565b": {
+"text": "amarillo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"47087cdbdac403ae": {
+"text": "El sol es amarillo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"627076c56b989bd6": {
+"text": "Tengo una camiseta amarilla.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"a4bd1d3a69aa0ea6": {
+"text": "azul",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"fbdcdc3d90d95136": {
+"text": "azul.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"e0ada799f61833bb": {
+"text": "Me gusta el cielo azul.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"756525e083fb8b64": {
+"text": "¿Por qué es azul el cielo?",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"49bfb8998b3fabca": {
+"text": "rojo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"2dc62e9176aa8156": {
+"text": "rojo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"0507a523b45a7d8c": {
+"text": "Tengo un lápiz rojo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7cc2bb3eb42b6db2": {
+"text": "El rojo es mejor.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"06905c32d239e58d": {
+"text": "línea",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"1228a714caa03d5b": {
+"text": "línea.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"b6d63719b0267e8d": {
+"text": "Dibuja una línea recta.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"42ae29abffc591c7": {
+"text": "Las líneas son negras.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"2ea56bd5b68c0a26": {
+"text": "redondo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"15e5b221030e07f7": {
+"text": "redondo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"918ee5ec1db8b6cc": {
+"text": "La mesa es redonda.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"85dd5ce862c0adb0": {
+"text": "Mi reloj es redondo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"a2a78ada26ac2cbf": {
+"text": "forma",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"ee61e684d69750b4": {
+"text": "forma.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"16c29ce4158f84a9": {
+"text": "¿Qué forma tiene?",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"e7eaeac1feb180f8": {
+"text": "El sol tiene forma redonda.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"4f593ba0d3927598": {
+"text": "lado",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"439c5006fd1c5b09": {
+"text": "lado.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"3ebcbe32a1d1c80a": {
+"text": "Un cuadrado tiene cuatro lados.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"fa08e49a513ecb96": {
+"text": "Siéntate a mi lado.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"bd6ad98f1a8f2e36": {
+"text": "arriba",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"56576b08f79917e6": {
+"text": "arriba.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"ff9c3b9ec45f965a": {
+"text": "Dibuja un sol arriba.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"a142d39606fd288c": {
+"text": "Mi cuarto está arriba.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"83aa9aa53bd3226e": {
+"text": "diseñar",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"cd2cb701e9db09f1": {
+"text": "diseñar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"5113463e59a152ab": {
+"text": "Hoy vamos a diseñar una camiseta.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"ba2b04c2bc9fca1f": {
+"text": "Me gusta diseñar ropa.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"417ef4ef281af888": {
+"text": "dibujar",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"6c293e035e8326d7": {
+"text": "dibujar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7ab79c2fcdff9534": {
+"text": "Me encanta dibujar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"07c0769f9fed66a6": {
+"text": "Me gustaría dibujar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7850454930a3573c": {
+"text": "mismo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"35bddb2d7692af78": {
+"text": "mismo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"9333d8859aa7d05c": {
+"text": "Tenemos el mismo color.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"aae9270bacabd806": {
+"text": "¡Sé tú mismo!",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7730dc207d07433e": {
+"text": "diferente",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"5d936869b64b77ca": {
+"text": "diferente.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"3ce63348ded7ae09": {
+"text": "Los colores son diferentes.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"75153aa3093380e1": {
+"text": "Mi diseño es diferente.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"feb30055d287319b": {
+"text": "parecido",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"790f7822a0381070": {
+"text": "parecido.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7a499c79e81184c9": {
+"text": "Tu diseño es parecido al mío.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"28344b37233375ec": {
+"text": "Tu problema es parecido al mío.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"35393056edfa04a0": {
+"text": "Tengo una camiseta blanca.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"d0af0c3085a52ad4": {
+"text": "Me gustan los zapatos negros.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"06bd14a0edee4641": {
+"text": "Priya tiene clase de arte con el profesor Thomas. Hoy los estudiantes diseñan una camiseta. Priya dibuja un sol grande y redondo arriba. Usa una línea negra para los lados. El diseño de su amigo es parecido, pero los colores son diferentes. El profesor Thomas les muestra muchos colores. Priya elige amarillo y naranja. Su camiseta es clara y alegre. ¡Al profesor le encanta!",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"f8fdbc7e0279d489": {
+"text": "color, negro, blanco, amarillo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"973cba19941d08cc": {
+"text": "negro, blanco, amarillo, azul",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"9b3372858a86d5b8": {
+"text": "blanco, amarillo, azul, rojo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"87db4005711f39b7": {
+"text": "amarillo, azul, rojo, línea",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"04cd3af22a053189": {
+"text": "azul, rojo, línea, redondo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"cd2cc4fefd5f2b55": {
+"text": "rojo, línea, redondo, forma",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"8707e1ed5e171f0c": {
+"text": "línea, redondo, forma, lado",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"0ff49ed9029b3be6": {
+"text": "redondo, forma, lado, arriba",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"ce7136e99ec559f6": {
+"text": "forma, lado, arriba, diseñar",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"0adff21f35277539": {
+"text": "lado, arriba, diseñar, dibujar",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"e5e199fff7f84eb8": {
+"text": "arriba, diseñar, dibujar, mismo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"4875774ce0918b17": {
+"text": "diseñar, dibujar, mismo, diferente",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"7391ae9d7a58facb": {
+"text": "dibujar, mismo, diferente, parecido",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"caf5842274b8558b": {
+"text": "mismo, diferente, parecido",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"61a8576870807af6": {
+"text": "diferente, parecido",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"5e815286bca59445": {
+"text": "persona",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"94eacbcfeb9c6075": {
+"text": "persona.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"f6c73b347db8d55b": {
+"text": "Cada persona tiene un papel.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"0ef529107ffd4786": {
+"text": "Es una buena persona.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"e5be6b2fc69cf45d": {
+"text": "gente",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"a75f3886cacffc72": {
+"text": "gente.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"2b0d68dbb46ea406": {
+"text": "Hay mucha gente aquí.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"a869779dac6528d4": {
+"text": "¿Qué hace esa gente?",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"977a5d6fec86899d": {
+"text": "joven",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"f7844bf0779460da": {
+"text": "joven.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"67f4d8311af8e297": {
+"text": "Soy muy joven.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"a18a98b1f8ee49bb": {
+"text": "Mi padre es joven.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"dd51a825d06aae52": {
+"text": "mayor",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"a94a9c9eef49c2d1": {
+"text": "mayor.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"8f72a8b8e68854ea": {
+"text": "Mi hermano es mayor que yo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"bfc564d308c87ab3": {
+"text": "Ella es mayor que él.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"7d07faa3b66263a3": {
+"text": "amable",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"67d73154385b961b": {
+"text": "amable.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"896979818d797e90": {
+"text": "La reina es amable.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"f52469cdef7d93bb": {
+"text": "Mi padre es muy amable.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"175d374a1e9f8545": {
+"text": "alto",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"003157bbccbebb92": {
+"text": "alto.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"7e2414cc7749668b": {
+"text": "Mi padre es alto.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"ac08262322ac3109": {
+"text": "¡Qué alto eres!",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"d6f71334015da4f4": {
+"text": "bajo",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"3087922c448c386c": {
+"text": "bajo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"807b1a29b875e308": {
+"text": "Soy baja, pero fuerte.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"5a13b332bd689c84": {
+"text": "Mi hermano es bajo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"9cbd50828265df38": {
+"text": "pelo",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"6ea34a1605b729c4": {
+"text": "pelo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"224086c8f20c9b4c": {
+"text": "Tiene el pelo largo y negro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"c6e1948a9d513dc0": {
+"text": "Me gusta tu pelo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"ae478792eae79c65": {
+"text": "personaje",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"10106a86f5e139fb": {
+"text": "personaje.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"a3d01071d9f84145": {
+"text": "Mi personaje es una reina.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"ad1c6ad4c1d195d6": {
+"text": "Es un personaje muy divertido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"fdc97875a4c7d086": {
+"text": "reina",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"5121d7784aef6a13": {
+"text": "reina.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"625f10933cdc4d7d": {
+"text": "Eres la reina vieja.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"f9ba8ea1a1b90261": {
+"text": "La reina vive en un castillo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"22708d959693fd93": {
+"text": "serio",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"58e0b0730b8a9ab4": {
+"text": "serio.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"cf266a29add64ba7": {
+"text": "El rey es muy serio.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"7187071eb76d1ded": {
+"text": "¿Hablas en serio?",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"3e1ab0f835e29fe5": {
+"text": "divertido",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"2173f4c1ba2318da": {
+"text": "divertido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"dfaf686bf08b52e4": {
+"text": "Mi amiga es muy divertida.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"d22b190e3cf89545": {
+"text": "No es divertido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"b0cfeb97ad3b2ca4": {
+"text": "difícil",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"5f28152a63225985": {
+"text": "difícil.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"27ce138541a7e590": {
+"text": "Es difícil, pero lo voy a intentar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"4f4fb5d153cb1314": {
+"text": "Sé que es difícil.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"f5c8dafd06bffca4": {
+"text": "fácil",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"581c793783c6715d": {
+"text": "fácil.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"3cf24162abb0d081": {
+"text": "El español no es fácil.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"005acfacbfc5d77f": {
+"text": "Es muy fácil.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"6fd65e154c9ac7eb": {
+"text": "cierto",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"42e8a640d836ded2": {
+"text": "cierto.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"919046957c943586": {
+"text": "¿Es cierto?",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"3e2864dcecd6d638": {
+"text": "Eso no es cierto.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"32fde89c99e615c0": {
+"text": "¿Cómo es tu profesora?",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"02dee390cd1bea33": {
+"text": "Es alta y muy amable.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"82c8219d10097aeb": {
+"text": "Mei está en la obra de teatro de la escuela. La profesora Michelle le da un papel a cada persona. El papel de Mei es una reina vieja. Es difícil, porque Mei es muy joven. La reina es una persona amable. Al principio, Mei piensa que dice mal sus frases. Lo intenta una y otra vez. Ahora habla como una reina de verdad. Toda la gente le aplaude.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"77fb4a56a6ef059a": {
+"text": "persona, gente, joven, mayor",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"d9903668eb6017ac": {
+"text": "gente, joven, mayor, amable",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"8f051ce7737ae8c3": {
+"text": "joven, mayor, amable, alto",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"071ca2b9e0255c0b": {
+"text": "mayor, amable, alto, bajo",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"2dd4bb922c95c8d7": {
+"text": "amable, alto, bajo, pelo",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"8fe8617cd35811e8": {
+"text": "alto, bajo, pelo, personaje",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"231d7e104734c0a9": {
+"text": "bajo, pelo, personaje, reina",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"394f0f639d981b74": {
+"text": "pelo, personaje, reina, serio",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"cdb7eb4bce6331d6": {
+"text": "personaje, reina, serio, divertido",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"4322755e4452f029": {
+"text": "reina, serio, divertido, difícil",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"b782e0a6aaf6b37f": {
+"text": "serio, divertido, difícil, fácil",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"38c1425b6c2d20a1": {
+"text": "divertido, difícil, fácil, cierto",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"a3b6cf57bd990cfb": {
+"text": "difícil, fácil, cierto",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"aacdcab1fbee57f6": {
+"text": "fácil, cierto",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"7fd42368b74b73fd": {
+"text": "tamaño",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"345da7de235c458b": {
+"text": "tamaño.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"7fd4473d30ae42d2": {
+"text": "¿De qué tamaño es la pecera?",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"ea78098e38669604": {
+"text": "Estas cajas son del mismo tamaño.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"2a0a132ef29ecdc4": {
+"text": "largo",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"e0a8f0eb8b96dc74": {
+"text": "largo.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"65671f3c5a282a76": {
+"text": "El pez es largo y azul.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"c99d62775afa8601": {
+"text": "Ella tiene el pelo largo.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"462d0ccb2d894a88": {
+"text": "corto",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"7bce7aca9448a850": {
+"text": "corto.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"a13b7f6f974f6be9": {
+"text": "Tengo el pelo corto.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"e63b6aba9cacb47f": {
+"text": "Es muy corto.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"3a40eca604f071e6": {
+"text": "ancho",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8d8b85f49a6a58f4": {
+"text": "ancho.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"6ef787effe347df0": {
+"text": "La calle es muy ancha.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"b312a1595c9872b3": {
+"text": "El río es ancho.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"5abe317bcd483e94": {
+"text": "más",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8ad86b6779b5da2a": {
+"text": "más.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"c67c0b3d36c4a229": {
+"text": "Necesito más agua.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"5da05fcabfa8d643": {
+"text": "¿Quieres más?",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"0705e4d613d04407": {
+"text": "menos",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"ce01a840f7dc0c87": {
+"text": "menos.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"6ebc4f0a92c0048e": {
+"text": "Este pez come menos.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"7d885d32c421ccaa": {
+"text": "Hoy hace menos frío.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"24bf0100e340222a": {
+"text": "demasiado",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"530c5d510fe7cba3": {
+"text": "demasiado.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8255ea35b756307b": {
+"text": "Es demasiado grande.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"44ef99c5d524fa73": {
+"text": "Comes demasiado.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"fa39b5c2b6fdbf69": {
+"text": "suficiente",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8728ed2ca35461f8": {
+"text": "suficiente.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"7cf8036ea2ec3d04": {
+"text": "Tres peces son suficientes.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"c2da4dc887a25209": {
+"text": "No es suficiente.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"819d4b0167a60cb7": {
+"text": "bastante",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"9496b4abb37c5353": {
+"text": "bastante.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8b11191372f01a66": {
+"text": "La pecera es bastante pequeña.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"07091d4a5ef1c63f": {
+"text": "No eres lo bastante rápido.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"3190d6058f53dd34": {
+"text": "varios",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"c3efcfcf5c32c31d": {
+"text": "varios.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"76a5ea210085abea": {
+"text": "Hay varios peces aquí.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"69f06c05b2b752c1": {
+"text": "Me quedaré aquí por varios días.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"34bf0d3fe65b2a56": {
+"text": "alguno",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"4f955e97aeb7698a": {
+"text": "alguno.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"5fe08e7eb68c8eb1": {
+"text": "¿Tienes algún pez?",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"dc0201deab128a78": {
+"text": "¿Tienes alguna pregunta?",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"5364f2f2fc4f54e9": {
+"text": "solo",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"ac275417cb66e017": {
+"text": "solo.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"62e88b9a554af192": {
+"text": "Solo quiero tres peces.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"ec27aa69676a3180": {
+"text": "No, solo una.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8f557ad09cfa3a28": {
+"text": "espacio",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"a6149822dfc85df6": {
+"text": "espacio.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"333166683d360bd8": {
+"text": "No tengo mucho espacio.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"292f6c629592da5f": {
+"text": "Yo necesito más espacio.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"472353467f2c5636": {
+"text": "pez",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8b7044f1aeb1ca9c": {
+"text": "pez.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"9536e4675c2325c9": {
+"text": "El pez nada muy rápido.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"5bbc112a9c33104e": {
+"text": "¿Este pez está vivo todavía?",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"3c3c2da604e28624": {
+"text": "pecera",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"bfda0ab8baa5969e": {
+"text": "pecera.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"edaa31f79141bbe2": {
+"text": "La pecera es pequeña.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"a049b075ee716c03": {
+"text": "Hay tres peces en la pecera.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"dc81098e3cd4ea0d": {
+"text": "Este pez es más grande que ese.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"e49f0c3ef35291b3": {
+"text": "Esta pecera es la más pequeña.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"ca931e2851d0f92e": {
+"text": "Zara va a una tienda de mascotas. Hay muchos peces en peceras grandes y pequeñas. Liam le muestra una pecera pequeña. No necesita mucho espacio. Unos pocos peces pequeños son suficientes. A Zara le gusta más un pez largo y azul. Pero necesita una pecera grande y mucha agua. Eso es más trabajo y más dinero. Zara elige la pecera pequeña, porque es menos trabajo.",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"6bbd9a1cbad07262": {
+"text": "tamaño, largo, corto, ancho",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"86a0cfa6243119b6": {
+"text": "largo, corto, ancho, más",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"8af464fbe9ce9cd9": {
+"text": "corto, ancho, más, menos",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"9ff1474c7ce7b252": {
+"text": "ancho, más, menos, demasiado",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"2e29cf71cf0e6908": {
+"text": "más, menos, demasiado, suficiente",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"986a8a0816e41d62": {
+"text": "menos, demasiado, suficiente, bastante",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"92151ab14fbdee62": {
+"text": "demasiado, suficiente, bastante, varios",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"2ecf61947eee5757": {
+"text": "suficiente, bastante, varios, alguno",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"45626cb574664d4a": {
+"text": "bastante, varios, alguno, solo",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"1e4cab770b4d0be0": {
+"text": "varios, alguno, solo, espacio",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"f4dcf47ef7ad9920": {
+"text": "alguno, solo, espacio, pez",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"c9a2bcd763b09bfb": {
+"text": "solo, espacio, pez, pecera",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"bee659ad2bf2a742": {
+"text": "espacio, pez, pecera",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"5375df3f70127e06": {
+"text": "pez, pecera",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"054e24635c6fcfa4": {
+"text": "grupo",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"7aed03f9a5983574": {
+"text": "grupo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"dfec75e890b6e09e": {
+"text": "Somos un grupo pequeño.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"9e66b67bfaccb59d": {
+"text": "No está en nuestro grupo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a05bf9fea0d40dd8": {
+"text": "miembro",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"bcd86f12d127e45d": {
+"text": "miembro.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"013409d1c974fe97": {
+"text": "¿Qué hacen los miembros?",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"b3f8cc8788a4573d": {
+"text": "Él es miembro del club de fútbol.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"ceeda0e109e9a7d6": {
+"text": "alguien",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"f97d07cb0fad5690": {
+"text": "alguien.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"f10547cd6cc226b3": {
+"text": "¿Hay alguien aquí?",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"6742d951590a3a63": {
+"text": "Alguien lo sabe.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"31f4440284e9e6a5": {
+"text": "nadie",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"286819110eb8b9d3": {
+"text": "nadie.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a7a198a76cff04ab": {
+"text": "No conozco a nadie.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"ff95da97b56c72b7": {
+"text": "Nadie sabe la respuesta.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"c63a855fcfec62cc": {
+"text": "otro",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"7153ac0be80c4717": {
+"text": "otro.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"499b5e951c6050a1": {
+"text": "¿Puedo ver otro robot?",
+"voice": "es-PE-AlexNeural",
+"topic": 24
+},
+"1d7ea6e3d9a1a0b2": {
+"text": "Él tiene otro hijo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"ad278b9cbc005034": {
+"text": "unirse",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"f07fb73339a44a3a": {
+"text": "unirse.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"99cb43d0fb215e05": {
+"text": "¿Quieres unirte a nuestro club?",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"5e2b606cde7a8866": {
+"text": "Quiero unirme al grupo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"9d778f9d0d9d1440": {
+"text": "apoyar",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"5754d1bad2735d1b": {
+"text": "apoyar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"4bfd7b566597ea30": {
+"text": "Siempre te vamos a apoyar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"51bc973eb44831b9": {
+"text": "Mis padres me apoyan.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"cc2585df74ecdb8b": {
+"text": "club",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a8eb46da496aeac4": {
+"text": "club.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"012db86badfcef96": {
+"text": "Hoy hay una feria de clubes.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a9f30279f088e4fa": {
+"text": "Mi club favorito es el de robótica.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"901557d80a4a5b3b": {
+"text": "compañero",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"d98f353d0644e506": {
+"text": "compañero.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"6f9cb4588f4ef3a0": {
+"text": "Es mi compañero de clase.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"7e1813a7af2c4c8a": {
+"text": "Mis compañeros son muy amables.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"9c7c55a835fe0939": {
+"text": "conocer",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"11c4c21d3c3eb23d": {
+"text": "conocer.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a41963d9f0744098": {
+"text": "Quiero conocer a tus amigos.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"66f97a449b9f6c3b": {
+"text": "Mi sueño es algún día conocer Japón.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"770eae3bd2d7b679": {
+"text": "invitar",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"ddda52c0bfc50830": {
+"text": "invitar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"3649493db28db81a": {
+"text": "Te invito a mi fiesta.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a5c3f7549f8e112f": {
+"text": "¿Vas a invitar a Jomo?",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"ddee656e4d772f5c": {
+"text": "aceptar",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"de49c883add4efc6": {
+"text": "aceptar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"60bcebb3b648d37f": {
+"text": "Acepto tu invitación.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"e2b07de7d8b82f64": {
+"text": "No puedo aceptar esto.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"fb888cceced3c505": {
+"text": "atención",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"4f57e8317dce6c86": {
+"text": "atención.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"84dd035918f7ebd8": {
+"text": "¡Le encanta la atención!",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"274f43d4f30a0c7c": {
+"text": "No le presté atención.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"c1ce6993ecfe5e6e": {
+"text": "relación",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"fcc31ad8c1616e71": {
+"text": "relación.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"881eeb4f6b9788b8": {
+"text": "Tengo una buena relación con mis compañeros.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"21520ba7e1163b52": {
+"text": "Tienen una buena relación.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"18d63be10ad544a0": {
+"text": "robot",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"40cc365c007f93be": {
+"text": "robot.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"44bf9bc0c2656c43": {
+"text": "El robot puede tomar una pelota.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"daa2103bf5b6bebf": {
+"text": "Mi robot es muy pequeño.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"e7db54afcd24df0e": {
+"text": "¿Conoces a alguien en el club?",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"f6ebc32538a82fae": {
+"text": "Invito a mis compañeros.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"c954d25f240abec1": {
+"text": "Jomo es nuevo en la escuela. Hoy hay una feria de clubes. Chris lo invita al grupo de robótica. Los miembros hacen robots con otros estudiantes. Jomo no conoce a nadie. Chris dice que siempre habrá alguien para apoyarlo. Los robots llaman mucho la atención. Jomo acepta la invitación y se une al grupo. Ahora tiene una buena relación con sus nuevos compañeros.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"da4aa09a87190bbb": {
+"text": "grupo, miembro, alguien, nadie",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"4b8aaa0eed0b4f44": {
+"text": "miembro, alguien, nadie, otro",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"9112139eeaabffe4": {
+"text": "alguien, nadie, otro, unirse",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"0bace6415f683613": {
+"text": "nadie, otro, unirse, apoyar",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"c8bd543aecb0d369": {
+"text": "otro, unirse, apoyar, club",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"b404cc27db05a84d": {
+"text": "unirse, apoyar, club, compañero",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"25a565485ceb7f1f": {
+"text": "apoyar, club, compañero, conocer",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"fb55de1700379303": {
+"text": "club, compañero, conocer, invitar",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"d94a1fb634712450": {
+"text": "compañero, conocer, invitar, aceptar",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"f1a042a814700ee2": {
+"text": "conocer, invitar, aceptar, atención",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"5554a4e38ccea03e": {
+"text": "invitar, aceptar, atención, relación",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a3747a9c16227ffb": {
+"text": "aceptar, atención, relación, robot",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"372d695888893340": {
+"text": "atención, relación, robot",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"7d1f5f1c61d1ae5a": {
+"text": "relación, robot",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"b9f58376bf3b360a": {
+"text": "jugar",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"ef0e547748bbc998": {
+"text": "jugar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"9ee8b9709bcd5ac5": {
+"text": "Jugamos fútbol los sábados.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"6337a67db3ced769": {
+"text": "¿Quieres jugar conmigo?",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"237ff46550f1287f": {
+"text": "partido",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"faff2106ac43b600": {
+"text": "partido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"f9f2cabe990e4293": {
+"text": "Hoy jugamos un partido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"0c91e63d21647e98": {
+"text": "Ganamos el partido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"de97b71a304e30e5": {
+"text": "ganar",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"a122f58339bda81e": {
+"text": "ganar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"dbe246f6678ea89e": {
+"text": "¡Vamos a ganar!",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"2a31fca7537c8795": {
+"text": "Ganar o perder no es la cuestión.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"23ae23718663053e": {
+"text": "perder",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"05db5120cb32a3c2": {
+"text": "perder.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"27ccd0cdc3dd961e": {
+"text": "¿Y si perdemos?",
+"voice": "es-UY-MateoNeural",
+"topic": 25
+},
+"240cb4f89e5e0e62": {
+"text": "No puedes perder.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"c1bd80f603395ba4": {
+"text": "deporte",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"f23dec8c41ec39c4": {
+"text": "deporte.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"2324ec8f1ff52e71": {
+"text": "¿Cuál es tu deporte favorito?",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"e9dd4da7be2992f9": {
+"text": "¿Qué deporte te gusta más?",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"666002eb986a6ab9": {
+"text": "fútbol",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"b3b946d288bb2b45": {
+"text": "fútbol.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"3b373a6b419cc393": {
+"text": "Me encanta el fútbol.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"57f1fc2f08041ce0": {
+"text": "A ella no le gusta el fútbol.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"962f4bfe003208a9": {
+"text": "pelota",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"715eae14ca5ba160": {
+"text": "pelota.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"8bd016286d0a4fe9": {
+"text": "Pásame la pelota.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"b73da7c5f3f7bdfc": {
+"text": "Denme la pelota.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"2270e73a86e507f7": {
+"text": "contra",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"c9cdc452dfaea4f7": {
+"text": "contra.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"1cdc213eb8f53abb": {
+"text": "Jugamos contra el equipo rojo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"baab6f850f3e5e61": {
+"text": "Yo estoy en contra.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"899dca38faebbc4e": {
+"text": "esfuerzo",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"091f03706f239c8b": {
+"text": "esfuerzo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"8cada400dc2e03b5": {
+"text": "Da tu mejor esfuerzo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"4043d7e388912a88": {
+"text": "Sin esfuerzo no se consigue nada.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"26ce006516b6c1a1": {
+"text": "regla",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"e675a9817024a37d": {
+"text": "regla.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"f725e34f6ba8697f": {
+"text": "Sigue las reglas.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"e0eb25162ad127dc": {
+"text": "Él me explicó la regla.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"70dd2d7b30cd7a0d": {
+"text": "posición",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"2497d3b08318a39e": {
+"text": "posición.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"05a1c43dca0d195e": {
+"text": "¿Cuál es mi posición?",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"249def4f3de1c505": {
+"text": "Cambia de posición.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"29930c9897468a23": {
+"text": "jugador",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"e2bb1af54e58c444": {
+"text": "jugador.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"cf5f817ef8b090ee": {
+"text": "Es un buen jugador.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"63a142264b5d7b51": {
+"text": "El jugador no atrapó la pelota.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"a0017acfdc2282bb": {
+"text": "oportunidad",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"2a588f1393b23e3e": {
+"text": "oportunidad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"e6010aeb2bcebbd4": {
+"text": "Busca una oportunidad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"d0d58be1b8bf2544": {
+"text": "Solo tuvimos una oportunidad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"854c6acf9b52c674": {
+"text": "entrenamiento",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"eb1379c244afa87d": {
+"text": "entrenamiento.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"e22070fb18c3cb1b": {
+"text": "El entrenamiento empieza a las cuatro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"f3597d22a65f4dc0": {
+"text": "Después del entrenamiento estoy cansado.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"294e54735e778036": {
+"text": "concentrarse",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"56b28fa6ad884ea1": {
+"text": "concentrarse.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"1bef875956950ab7": {
+"text": "Concéntrate en la pelota.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"fdf755754be8907a": {
+"text": "No puedo concentrarme.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"09855a36806092a0": {
+"text": "Juego fútbol con mis amigos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"44a1164684aabee4": {
+"text": "¿Juegas en el equipo de la escuela?",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"53f23e43796990e7": {
+"text": "Leo está en el equipo de fútbol de la escuela. Hoy hay un partido de entrenamiento contra el equipo rojo. La entrenadora Natasha le pide al equipo que se concentre. La posición de Leo es adelante. Tiene que controlar la pelota y buscar una oportunidad. Leo tiene miedo de perder. La entrenadora dice que el esfuerzo es muy importante. Los jugadores siguen las reglas y nunca se pelean. ¡Juegan muy bien y ganan!",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"a137196f24369353": {
+"text": "jugar, partido, ganar, perder",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"23543ee7675d142a": {
+"text": "partido, ganar, perder, deporte",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"fac8d6432a851f9d": {
+"text": "ganar, perder, deporte, fútbol",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"689e51b32b040a25": {
+"text": "perder, deporte, fútbol, pelota",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"cf4e66d0b8c3e737": {
+"text": "deporte, fútbol, pelota, contra",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"8b1f70c41ce60429": {
+"text": "fútbol, pelota, contra, esfuerzo",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"663a5cc7e803cc4d": {
+"text": "pelota, contra, esfuerzo, regla",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"8f972409c271d94b": {
+"text": "contra, esfuerzo, regla, posición",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"eff09484353518e0": {
+"text": "esfuerzo, regla, posición, jugador",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"76a8c574a8f6088c": {
+"text": "regla, posición, jugador, oportunidad",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"1d02621bde8f849b": {
+"text": "posición, jugador, oportunidad, entrenamiento",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"cb2e5976c208dbf3": {
+"text": "jugador, oportunidad, entrenamiento, concentrarse",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"87c834d4f1029b0e": {
+"text": "oportunidad, entrenamiento, concentrarse",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"3052645c7ee16444": {
+"text": "entrenamiento, concentrarse",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"88752b6636eab970": {
+"text": "música",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"8ae2795957fd060e": {
+"text": "música.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"f30e9fee320334ed": {
+"text": "Me gusta la música latina.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"fdf520f6721c1e7d": {
+"text": "Escucho música todos los días.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"5367db38d083e9df": {
+"text": "película",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"ba1333dd501e6113": {
+"text": "película.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"123f5fb9b7cdb8c3": {
+"text": "Vamos a ver una película.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"47578e3d3b3b9d5f": {
+"text": "¿Qué película viste?",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"fe9aeccb8583c34c": {
+"text": "canción",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"3ca860834283930e": {
+"text": "canción.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"5f09fdf4071603c1": {
+"text": "Es mi canción favorita.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"e9fb6da1b4ec9e52": {
+"text": "Todos conocían la canción.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"c8f1fc284cbcdf10": {
+"text": "cantar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"0d008bc1a284c549": {
+"text": "cantar.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"b2f01678c98930be": {
+"text": "Ella canta muy bien.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"0997eea93af71d5c": {
+"text": "Me gusta cantar.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"d1eeefe5edcb004c": {
+"text": "sonido",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"a4a6de712318d714": {
+"text": "sonido.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"b2f8f0295ea319f7": {
+"text": "¿Te gusta el sonido aquí?",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"8067b1d6e2e72473": {
+"text": "No me gusta ese sonido.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"08f00247a5451e48": {
+"text": "escenario",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"c26fd65244561182": {
+"text": "escenario.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"390331e1e04dcc3f": {
+"text": "La banda sale al escenario.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"5fa19258f6a8c0a0": {
+"text": "El escenario es muy grande.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"9873fc4269216d4e": {
+"text": "banda",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"f484e2de20128b16": {
+"text": "banda.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"0e5f9c9aa2b1bfbf": {
+"text": "Toco en una banda.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"68a3ccc737405173": {
+"text": "Es mi banda favorita.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"d32b90abcb03a1c2": {
+"text": "tocar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"226bcdf93c7d3b92": {
+"text": "tocar.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"a9073621b12f82aa": {
+"text": "Toco la guitarra.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"81bb7b443296ec8b": {
+"text": "Ella sabe tocar el piano.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"a0dd39558401509b": {
+"text": "guitarra",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"03b69a90dfdacb12": {
+"text": "guitarra.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"fca891d4d75b74c1": {
+"text": "Mi guitarra es nueva.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"1347b5abb47ffef1": {
+"text": "¿De quién es esta guitarra?",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"b0f85d3ba5bb3a56": {
+"text": "concierto",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"83d52825c020196a": {
+"text": "concierto.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"9472f5566f28615e": {
+"text": "El concierto es a las siete.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"04b22b91d195584c": {
+"text": "Más de 3.000 personas estuvieron en el concierto.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"85b2c01aa40185d9": {
+"text": "actuar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"6347b4b9a96f0f29": {
+"text": "actuar.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"caf2753591c7c1fb": {
+"text": "Quiero actuar en la película.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"147fd96bcec818c0": {
+"text": "Me gusta actuar.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"5a1e684cb7f0672d": {
+"text": "grabar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"5a7aa207055f41c4": {
+"text": "grabar.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"be955672a801a060": {
+"text": "¿Puedo grabar sus canciones?",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"e9900f3eda3dacc5": {
+"text": "Vamos a grabar un video.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"683284df7ab21707": {
+"text": "crear",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"8e487a94a2553f35": {
+"text": "crear.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"ffa9b5e149182bfe": {
+"text": "Creamos nuestra propia música.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"d0058e87e6e56526": {
+"text": "Quiero crear un videojuego.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"b1e3a9daf09ec7a6": {
+"text": "aparecer",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"b943b6850632a871": {
+"text": "aparecer.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"f743da3c9632f66d": {
+"text": "Su banda aparece en la película.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"6cd2c540bd3bca00": {
+"text": "Mi perro aparece en la foto.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"f9445fe1f84c7368": {
+"text": "cultura",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"921d1e7561c26861": {
+"text": "cultura.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"ff351970af93e5d0": {
+"text": "Me interesa la cultura de México.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"a786fa4ea2b61b3c": {
+"text": "Cada país tiene su propia cultura.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"c331a00e962fc2d9": {
+"text": "Connor toca la guitarra.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"998165a3bd29e523": {
+"text": "Mis amigos juegan fútbol.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"66cdd9ed86b4cd96": {
+"text": "Hay un gran festival de música y cine en el parque. Mucha gente viene a verlo. Emma trabaja allí como voluntaria. La banda de Connor sale al escenario a las siete. El sonido es genial. La banda crea su propia música. Emma graba sus canciones para una película. Su club hace la película. Es sobre la música y la cultura del pueblo. ¡Connor también quiere actuar en ella!",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"2a4360e9ab7d4280": {
+"text": "música, película, canción, cantar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"e2b392524b17a6ab": {
+"text": "película, canción, cantar, sonido",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"941dd89a83912aa9": {
+"text": "canción, cantar, sonido, escenario",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"9964bc573e00122e": {
+"text": "cantar, sonido, escenario, banda",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"ada2e6564b8f5022": {
+"text": "sonido, escenario, banda, tocar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"187b06c438bf524f": {
+"text": "escenario, banda, tocar, guitarra",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"140381292c9bae4c": {
+"text": "banda, tocar, guitarra, concierto",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"22fd3bb030204f99": {
+"text": "tocar, guitarra, concierto, actuar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"8cb7ecd8907c7eed": {
+"text": "guitarra, concierto, actuar, grabar",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"19a26e0bcc6d1fae": {
+"text": "concierto, actuar, grabar, crear",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"52208aabb00132a6": {
+"text": "actuar, grabar, crear, aparecer",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"4f51a4dbb9b1bb01": {
+"text": "grabar, crear, aparecer, cultura",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"c53a615db9299178": {
+"text": "crear, aparecer, cultura",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"f9cde1fe60cc0d16": {
+"text": "aparecer, cultura",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"c3ada42de2b824f5": {
+"text": "celular",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"c98dfb3d58359b2b": {
+"text": "celular.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"faa1b592bdf9bf6e": {
+"text": "Te llamo a tu celular.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"a08995ccfbd6eef7": {
+"text": "¿Dónde está el celular?",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"0c3f93b4c0001b94": {
+"text": "computadora",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"6537f656460c49b5": {
+"text": "computadora.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"6f2e2032232c106b": {
+"text": "Uso la computadora todos los días.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"58be150839cf4ff6": {
+"text": "Mi computadora es mi mejor amiga.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"33679d96919904e7": {
+"text": "información",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"e9b74c62762c2cec": {
+"text": "información.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"4d91fe20cfcb1ba3": {
+"text": "Necesito más información.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"4e03d7188859c9fe": {
+"text": "Gracias por la información.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"70502ff6bb853560": {
+"text": "sistema",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"5c0f2704aed8450e": {
+"text": "sistema.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"a3e96610beb4efb9": {
+"text": "El sistema es nuevo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"e9281257d6a70f2f": {
+"text": "El sistema no funciona.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"bfcf3351319f7ec2": {
+"text": "aplicación",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"43f0f11b49dee8e4": {
+"text": "aplicación.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"15868c8f1df7716e": {
+"text": "Abre esta aplicación.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"141c66b5f085fac7": {
+"text": "Esta aplicación es gratis.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"a2a8e09ed1e9ce95": {
+"text": "tecnología",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"eef88f0aea998d6b": {
+"text": "tecnología.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"5d941e856d4130c0": {
+"text": "La tecnología avanza muy rápido.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"21aa0e1c0a72e849": {
+"text": "¡Esta tecnología es una cosa increíble!",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"2477803baffb4b89": {
+"text": "datos",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"49a303dd4fb40374": {
+"text": "datos.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"9fb0643ecd96a5be": {
+"text": "Escribe tus datos aquí.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"d866f1ea0b788257": {
+"text": "Necesito tus datos.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"4ed33f91039191a5": {
+"text": "enviar",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"18a8563f5293bc11": {
+"text": "enviar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"0c3da257af2de9dc": {
+"text": "¿Puedo enviar mi proyecto?",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"daaf28c2b30e8f4f": {
+"text": "No se olvide de enviar la carta.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"74d137a72381b7d3": {
+"text": "recibir",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"c3a0d50339f280c5": {
+"text": "recibir.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"93e6887079312607": {
+"text": "Vas a recibir un mensaje.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"06cbd95aa1cbd407": {
+"text": "¿Recibiste mi mensaje?",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"2e69ecb0f9b3fb9d": {
+"text": "cuenta",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"eceed5cab97becb2": {
+"text": "cuenta.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"3b2c1a8470bdfab3": {
+"text": "¿Cómo abro una cuenta?",
+"voice": "es-VE-SebastianNeural",
+"topic": 27
+},
+"dce9095fb3697e22": {
+"text": "La cuenta, por favor.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"edf9cf90718610ee": {
+"text": "contraseña",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"30a1812c8df24d48": {
+"text": "contraseña.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"dd728597153d1a6c": {
+"text": "No recuerdo mi contraseña.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"160d9bc4d8a07bf8": {
+"text": "Cambia tu contraseña.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"5db3a6280610218a": {
+"text": "mensaje",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"569392ac79a57416": {
+"text": "mensaje.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"08f235f32e98f470": {
+"text": "Te mando un mensaje.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"f04b41c3dd490b86": {
+"text": "¿Escuchaste su mensaje?",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"3b0fe0d342e9fa16": {
+"text": "internet",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"9e1fb09b19f13f4e": {
+"text": "internet.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"4fe8db9d3d558975": {
+"text": "No hay internet en mi casa.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"e01a2a89ed7928cb": {
+"text": "No tengo Internet en casa.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"74b14b32882ca26d": {
+"text": "pantalla",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"960898b06eb0c0dd": {
+"text": "pantalla.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"23e8c6066dd27dc6": {
+"text": "La pantalla es muy grande.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"0552a539d0b5741e": {
+"text": "Mira la pantalla.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"0d6f33a298ca56d3": {
+"text": "escribir",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"3dcc827795d21536": {
+"text": "escribir.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"b533a0d52482b266": {
+"text": "Escribe tu nombre.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"89f8047d2cd98a46": {
+"text": "Escríbeme un mensaje.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"682fc84b94b3688b": {
+"text": "Abre la aplicación y escribe tu nombre.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"e53a2dfd89186407": {
+"text": "Haz clic aquí.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"1b3624701bb8277d": {
+"text": "Wayne tiene clase de computación con la profesora Asilia. La escuela tiene un nuevo sistema de computadoras. Primero, Wayne abre una aplicación. Luego, escribe sus datos para crear una cuenta. Ahora puede enviar su proyecto desde su celular. Recibe un mensaje del sistema. Wayne pregunta cómo procesa los datos el sistema. La tecnología avanza muy rápido. Wayne quiere trabajar en desarrollo de software algún día.",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"aeb858a9ddcaccfb": {
+"text": "celular, computadora, información, sistema",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"940a98adf9264dd1": {
+"text": "computadora, información, sistema, aplicación",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"0b2809c8043c64fa": {
+"text": "información, sistema, aplicación, tecnología",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"473ba520683f4d72": {
+"text": "sistema, aplicación, tecnología, datos",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"5c8a989e201fad0f": {
+"text": "aplicación, tecnología, datos, enviar",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"febf9117ee5caedc": {
+"text": "tecnología, datos, enviar, recibir",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"f59878c2dbc3c65f": {
+"text": "datos, enviar, recibir, cuenta",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"35a45098419a425f": {
+"text": "enviar, recibir, cuenta, contraseña",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"9c4850ccf59d2389": {
+"text": "recibir, cuenta, contraseña, mensaje",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"effac9c6888e3603": {
+"text": "cuenta, contraseña, mensaje, internet",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"94e28d82f8f55801": {
+"text": "contraseña, mensaje, internet, pantalla",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"d18a78f8df5914b6": {
+"text": "mensaje, internet, pantalla, escribir",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"7aecdab4c0c581b1": {
+"text": "internet, pantalla, escribir",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"31c68b949140755f": {
+"text": "pantalla, escribir",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"ebe8ce13dd023ecd": {
+"text": "naturaleza",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"c94e59e748b20295": {
+"text": "naturaleza.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"822262f12d83e7e2": {
+"text": "Me encanta la naturaleza.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"717fc12af2cff333": {
+"text": "Amo la naturaleza.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"72914aa9db52f89c": {
+"text": "aire",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"d0b2df6d9f73c29e": {
+"text": "aire.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"52cdd808104a1954": {
+"text": "Respira el aire fresco.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"21231a2b9bd18d26": {
+"text": "No podemos vivir sin aire.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"ab91a82d14cfc612": {
+"text": "animal",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"af208d67b22305c0": {
+"text": "animal.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"04fd1f6ec1b9c402": {
+"text": "¿Hay muchos animales aquí?",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a7a46391bf36a348": {
+"text": "No sé cómo se llama ese animal.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"9874e221c8a2c10c": {
+"text": "planta",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"52c9fe0da13ecb1e": {
+"text": "planta.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"83f344bd813d099a": {
+"text": "Las plantas necesitan agua.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"c7fa92257042b76a": {
+"text": "Riego las plantas.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a7a42630ce1932dd": {
+"text": "árbol",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"08e3c4458a78c740": {
+"text": "árbol.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"2f55a46e8ee63553": {
+"text": "Hay un pájaro en el árbol.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"891eec3fe7535cbd": {
+"text": "Esto es un árbol.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"dd3a4ef485a08a30": {
+"text": "pájaro",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a519663d9b6b3967": {
+"text": "pájaro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a03974bb2324f05b": {
+"text": "Los pájaros cantan por la mañana.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b41b662c69987d2b": {
+"text": "Oh, él come como un pájaro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"4919f53a959de9fb": {
+"text": "oso",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"f51be6ed81594177": {
+"text": "oso.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"164cf4bb42d53c3d": {
+"text": "El oso vive lejos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"3023c604bb2e51f7": {
+"text": "¿Cuánto tiempo duerme un oso?",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"35828c11f0b04604": {
+"text": "venado",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"2d2e66f42545673a": {
+"text": "venado.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"4b770a782f942b29": {
+"text": "Hay venados en ese campo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"7952b095304672a0": {
+"text": "El venado come hierba.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b1a593c350c2d80f": {
+"text": "campo",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"d5036221c4975bba": {
+"text": "campo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"cd7ff5c8bd4799ae": {
+"text": "Mis abuelos viven en el campo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"f141bdaa13062185": {
+"text": "Quiero vivir en el campo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"7f1fdbca3871894a": {
+"text": "tierra",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"3746010394ae1374": {
+"text": "tierra.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"eb9e6000c0c99092": {
+"text": "La tierra es muy rica.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"d152d54a8dcb9277": {
+"text": "Las plantas crecen en la tierra.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"89b5aa67742871e0": {
+"text": "suelo",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"1a2f9cced5735949": {
+"text": "suelo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b57e6ca47bfa3cc1": {
+"text": "Hay huellas en el suelo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"15cba317a15a78d2": {
+"text": "No te sientes en el suelo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"c6ce5f796115921a": {
+"text": "luz",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b29df5c5926112fd": {
+"text": "luz.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a376f7bfb84154f2": {
+"text": "Las plantas necesitan luz.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"28803a3b8274db26": {
+"text": "Puedo ver la luz.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"61e9b538f92cd5d8": {
+"text": "lluvia",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b7e7e5cc70e84287": {
+"text": "lluvia.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"2c7245b867570447": {
+"text": "Hoy hay mucha lluvia.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a4635209cb26b060": {
+"text": "Me quedé en casa por la lluvia.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"864e6e61526b9eb2": {
+"text": "crecer",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"e47d69d0a496683d": {
+"text": "crecer.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"333ff71ea2fa0fac": {
+"text": "Las plantas crecen rápido aquí.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"ee361f3fe03d3986": {
+"text": "Los niños crecen muy rápido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"d036968052cedfb0": {
+"text": "vida",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"09dff619f56d1d39": {
+"text": "vida.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"9911f6af77d902e7": {
+"text": "¡Aquí hay tanta vida!",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a1ace143edf8b58b": {
+"text": "Es mi vida.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a27fa3df138d858e": {
+"text": "Hay muchos animales en el parque.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"472ef68efdbf8677": {
+"text": "El parque está cerca de mi casa.",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"83d8f8e7e0279abf": {
+"text": "Emily visita un parque nacional con el guardabosques William. El aire es fresco y limpio. Hay muchos animales en los campos y en los árboles. Hay osos, pero viven lejos. Emily ve huellas de oso en el suelo. Las plantas crecen mucho porque la tierra es rica. Reciben mucha luz y lluvia. Algunos animales de aquí no viven en ningún otro lugar. ¡La naturaleza tiene mucha fuerza y mucha vida!",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"c02eb4af285abdf9": {
+"text": "naturaleza, aire, animal, planta",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"66239e1418f67d6b": {
+"text": "aire, animal, planta, árbol",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b2efbfc190ca4939": {
+"text": "animal, planta, árbol, pájaro",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"a20dbd11127bd3fb": {
+"text": "planta, árbol, pájaro, oso",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"02e28ab3364a48c5": {
+"text": "árbol, pájaro, oso, venado",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"134018587b1c3acf": {
+"text": "pájaro, oso, venado, campo",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"f40be17fb7eec7a6": {
+"text": "oso, venado, campo, tierra",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"c3b8388653e285b3": {
+"text": "venado, campo, tierra, suelo",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"21771c894d6d1855": {
+"text": "campo, tierra, suelo, luz",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"d67c8c40a4761007": {
+"text": "tierra, suelo, luz, lluvia",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"38f47ae5194a4502": {
+"text": "suelo, luz, lluvia, crecer",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"522fe2504f2a744b": {
+"text": "luz, lluvia, crecer, vida",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"b2c0f27f180495ae": {
+"text": "lluvia, crecer, vida",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"44151a7d15fdabc6": {
+"text": "crecer, vida",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
 "7ab92975c99be933": {
 "text": "¡Buenos días! Soy Minh.",
 "voice": "es-MX-JorgeNeural",
@@ -8838,5 +11943,405 @@
 "text": "Muévete despacio",
 "voice": "es-US-PalomaNeural",
 "topic": 20
+},
+"d453a275506a853c": {
+"text": "Hoy van a diseñar una camiseta. ¿Está claro?",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"452da82a3c20f47b": {
+"text": "¡Sí! ¿Puedo dibujar un sol arriba?",
+"voice": "es-US-PalomaNeural",
+"topic": 21
+},
+"282c8f9cdefd42f9": {
+"text": "Claro. Hazlo grande y redondo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"926996540fa4788c": {
+"text": "Voy a usar una línea negra para los lados.",
+"voice": "es-US-PalomaNeural",
+"topic": 21
+},
+"51d9fd8e33a19b7b": {
+"text": "Bien. Mira, el diseño de Sam es parecido al tuyo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"9273b034d419963e": {
+"text": "Sí, pero los colores son diferentes. ¿Cuál es la diferencia?",
+"voice": "es-US-PalomaNeural",
+"topic": 21
+},
+"c09324843285081c": {
+"text": "Su sol es blanco. Aquí tenemos muchos colores.",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"b9d3f818ba388016": {
+"text": "¡Entonces voy a elegir amarillo y naranja!",
+"voice": "es-US-PalomaNeural",
+"topic": 21
+},
+"db51f6c9aac33e9b": {
+"text": "El sol es amarillo",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"8af063efe01638e3": {
+"text": "Los colores son diferentes",
+"voice": "es-MX-JorgeNeural",
+"topic": 21
+},
+"3b396ed850f014e4": {
+"text": "¡Bienvenidos! Cada persona tiene un papel en nuestra obra.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"3e924e13e383aff0": {
+"text": "¿Cuál es mi papel, profesora Michelle?",
+"voice": "es-CO-SalomeNeural",
+"topic": 22
+},
+"5043a3a95be1c126": {
+"text": "Eres la reina vieja. Es amable, pero fuerte.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"e86d7f51f1862ecf": {
+"text": "¿Una reina vieja? ¡Pero soy joven! Es difícil.",
+"voice": "es-CO-SalomeNeural",
+"topic": 22
+},
+"0f54e20c89667144": {
+"text": "Es cierto, pero tú puedes hacerlo. Di tu primera frase.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"0d8c60f0cad3b336": {
+"text": "¡Pueblo mío, escúchenme! ¿Estuvo mal?",
+"voice": "es-CO-SalomeNeural",
+"topic": 22
+},
+"34aaca091323b8e8": {
+"text": "¡No, estuvo genial! Pareces una reina de verdad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"7a550a6219f0f9b0": {
+"text": "¿En serio? ¡Gracias! Voy a practicar mucho.",
+"voice": "es-CO-SalomeNeural",
+"topic": 22
+},
+"e8fa0314bee6b803": {
+"text": "La reina es amable",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"bf0369d70cbf3425": {
+"text": "Es difícil pero lo voy a intentar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"1733855697b6f984": {
+"text": "Es difícil pero lo voy a intentar",
+"voice": "es-MX-DaliaNeural",
+"topic": 22
+},
+"256eaf5c0e34715e": {
+"text": "¡Hola! Bienvenida a la tienda de mascotas. ¿En qué te puedo ayudar?",
+"voice": "es-CR-JuanNeural",
+"topic": 23
+},
+"f3a22f97de3d0e7b": {
+"text": "Quiero unos peces, pero mi departamento es pequeño.",
+"voice": "es-AR-ElenaNeural",
+"topic": 23
+},
+"7b2f32e0f771806b": {
+"text": "Esta pecera no es grande. No necesita mucho espacio.",
+"voice": "es-CR-JuanNeural",
+"topic": 23
+},
+"00681adb65ab037e": {
+"text": "¿Cuántos peces pueden vivir en ella?",
+"voice": "es-AR-ElenaNeural",
+"topic": 23
+},
+"73428b5fb69f05d8": {
+"text": "Solo unos pocos. Tres peces pequeños son suficientes.",
+"voice": "es-CR-JuanNeural",
+"topic": 23
+},
+"1b0160dbf228b089": {
+"text": "¿Y ese pez largo y azul? ¡Es el que más me gusta!",
+"voice": "es-AR-ElenaNeural",
+"topic": 23
+},
+"c8e20cf72031e2e6": {
+"text": "Necesita una pecera más grande y mucha agua.",
+"voice": "es-CR-JuanNeural",
+"topic": 23
+},
+"f95b26216c49d21f": {
+"text": "Eso es más trabajo. ¡Me llevo la pecera pequeña!",
+"voice": "es-AR-ElenaNeural",
+"topic": 23
+},
+"c960f5fdc356fee7": {
+"text": "Necesito más agua",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"3f1c441a67c8dc3e": {
+"text": "Tres peces son suficientes",
+"voice": "es-US-PalomaNeural",
+"topic": 23
+},
+"0ed31399c803c822": {
+"text": "¡Hola! ¿Quieres unirte a nuestro grupo de robótica?",
+"voice": "es-US-AlonsoNeural",
+"topic": 24
+},
+"527f9a1036a19232": {
+"text": "¡Tal vez! ¿Qué hacen los miembros?",
+"voice": "es-PE-AlexNeural",
+"topic": 24
+},
+"fe65d60cb0f2a2d0": {
+"text": "Hacemos robots con otros estudiantes. Todos participan.",
+"voice": "es-US-AlonsoNeural",
+"topic": 24
+},
+"e7dfc8c5209f7dde": {
+"text": "Soy nuevo aquí. No conozco a nadie.",
+"voice": "es-PE-AlexNeural",
+"topic": 24
+},
+"fb5b649b834e506f": {
+"text": "No pasa nada. Siempre habrá alguien para apoyarte.",
+"voice": "es-US-AlonsoNeural",
+"topic": 24
+},
+"1204890ecbb0ae2c": {
+"text": "¡Claro! Mira, puede tomar una pelota. ¡Le encanta la atención!",
+"voice": "es-US-AlonsoNeural",
+"topic": 24
+},
+"6b43562fdc9ce7d4": {
+"text": "¡Genial! Acepto tu invitación. ¡Me uno!",
+"voice": "es-PE-AlexNeural",
+"topic": 24
+},
+"da378fe8060fc790": {
+"text": "Quieres unirte a nuestro club.",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"a8188fea566a0e25": {
+"text": "Quieres unirte a nuestro club",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"7148fcb5db699d0f": {
+"text": "Acepto tu invitación",
+"voice": "es-MX-JorgeNeural",
+"topic": 24
+},
+"3bd004d191f93e11": {
+"text": "¡Bienvenidos al entrenamiento, equipo! Hoy jugamos un partido.",
+"voice": "es-VE-PaolaNeural",
+"topic": 25
+},
+"4e38ab8bae434c74": {
+"text": "¿Contra quién jugamos?",
+"voice": "es-UY-MateoNeural",
+"topic": 25
+},
+"bd5df15b8080e492": {
+"text": "Contra el equipo rojo. Concéntrense y jueguen en equipo.",
+"voice": "es-VE-PaolaNeural",
+"topic": 25
+},
+"a92e04fc3945d8b5": {
+"text": "¿Cuál es mi posición, entrenadora?",
+"voice": "es-UY-MateoNeural",
+"topic": 25
+},
+"ad6b30dfd325e489": {
+"text": "Vas adelante. Controla la pelota y busca una oportunidad.",
+"voice": "es-VE-PaolaNeural",
+"topic": 25
+},
+"856dfde4b9470e36": {
+"text": "No te preocupes. Da tu mejor esfuerzo y sigue las reglas.",
+"voice": "es-VE-PaolaNeural",
+"topic": 25
+},
+"b141fea30eac7205": {
+"text": "¡Muy bien! ¡A jugar y a ganar!",
+"voice": "es-UY-MateoNeural",
+"topic": 25
+},
+"3b64727ee92eb323": {
+"text": "Pásame la pelota",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"5fa73c36117bc4c3": {
+"text": "Jugamos contra el equipo rojo",
+"voice": "es-MX-DaliaNeural",
+"topic": 25
+},
+"37ee7c88f9f60295": {
+"text": "¡Hola! ¡Bienvenido al festival de música y cine!",
+"voice": "es-MX-DaliaNeural",
+"topic": 26
+},
+"e7b8251bf9d5e8f6": {
+"text": "¡Gracias! Toco en una banda. ¿A qué hora salimos al escenario?",
+"voice": "es-CO-GonzaloNeural",
+"topic": 26
+},
+"c09ba82500466cc3": {
+"text": "A las siete. ¿Te gusta el sonido aquí?",
+"voice": "es-MX-DaliaNeural",
+"topic": 26
+},
+"745f828013030b78": {
+"text": "¡Es genial! Creamos nuestra propia música.",
+"voice": "es-CO-GonzaloNeural",
+"topic": 26
+},
+"ebc6151e79a6e1c2": {
+"text": "¡Qué bien! ¿Puedo grabar sus canciones para nuestra película?",
+"voice": "es-MX-DaliaNeural",
+"topic": 26
+},
+"d3972c0ac909b4f7": {
+"text": "¡Claro! ¿Quién hace la película?",
+"voice": "es-CO-GonzaloNeural",
+"topic": 26
+},
+"8113c14a439ce25f": {
+"text": "Nuestro club. Es sobre la música y la cultura de nuestro pueblo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 26
+},
+"bb15fec09842324e": {
+"text": "¡Me encanta! ¡Yo también voy a actuar en ella!",
+"voice": "es-CO-GonzaloNeural",
+"topic": 26
+},
+"b99e7d2a0268f7fc": {
+"text": "Toco en una banda",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"3bec6d11f0ad47b3": {
+"text": "Puedo grabar sus canciones.",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"3fb5abfe41686468": {
+"text": "Puedo grabar sus canciones",
+"voice": "es-US-PalomaNeural",
+"topic": 26
+},
+"bbb62e60937ab58f": {
+"text": "¡Buenos días! Hoy usamos el nuevo sistema de computadoras.",
+"voice": "es-HN-KarlaNeural",
+"topic": 27
+},
+"cb89b463fdfa2ede": {
+"text": "Primero, abre esta aplicación. Luego, escribe tus datos.",
+"voice": "es-HN-KarlaNeural",
+"topic": 27
+},
+"ce943f728fa26a8c": {
+"text": "¡Listo! ¿Puedo enviar mi proyecto desde mi celular?",
+"voice": "es-VE-SebastianNeural",
+"topic": 27
+},
+"710f1d1dd3aac540": {
+"text": "Sí, ya se puede. Vas a recibir un mensaje.",
+"voice": "es-HN-KarlaNeural",
+"topic": 27
+},
+"7c22cf3b7f484bcf": {
+"text": "¿Cómo procesa el sistema todos los datos?",
+"voice": "es-VE-SebastianNeural",
+"topic": 27
+},
+"51d4f10457eed2dd": {
+"text": "¡Buena pregunta! La tecnología avanza rápido. Busquemos más información.",
+"voice": "es-HN-KarlaNeural",
+"topic": 27
+},
+"4924d1046014cab2": {
+"text": "¡Genial! ¡Quiero trabajar en desarrollo de software!",
+"voice": "es-VE-SebastianNeural",
+"topic": 27
+},
+"3998002ad71315b6": {
+"text": "Abre esta aplicación",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"6fb6e73cf31b50b4": {
+"text": "No recuerdo mi contraseña",
+"voice": "es-MX-JorgeNeural",
+"topic": 27
+},
+"af06a8c7dc4d644b": {
+"text": "¡Bienvenida al parque nacional! Respira el aire fresco.",
+"voice": "es-AR-TomasNeural",
+"topic": 28
+},
+"e58988e6403f5398": {
+"text": "¡Guau! ¿Hay muchos animales aquí?",
+"voice": "es-CL-CatalinaNeural",
+"topic": 28
+},
+"609bf8607777f0eb": {
+"text": "Sí. Hay venados en ese campo y pájaros en los árboles.",
+"voice": "es-AR-TomasNeural",
+"topic": 28
+},
+"40b5e99fde03fc60": {
+"text": "¿Hay osos en el parque?",
+"voice": "es-CL-CatalinaNeural",
+"topic": 28
+},
+"db55da7da4080980": {
+"text": "Sí, pero viven lejos. Mira, hay huellas de oso en el suelo.",
+"voice": "es-AR-TomasNeural",
+"topic": 28
+},
+"cd8f8dce5151f837": {
+"text": "¡Increíble! ¿Por qué las plantas crecen tanto aquí?",
+"voice": "es-CL-CatalinaNeural",
+"topic": 28
+},
+"3eaacc73051fb3a8": {
+"text": "La tierra es rica, y hay mucha luz y lluvia.",
+"voice": "es-AR-TomasNeural",
+"topic": 28
+},
+"9c427ea8f4a2d1d8": {
+"text": "¡Aquí hay tanta vida! ¡Me encanta!",
+"voice": "es-CL-CatalinaNeural",
+"topic": 28
+},
+"7737add36ae68afa": {
+"text": "Hay un pájaro en el árbol",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
+},
+"ecc410de9c66488c": {
+"text": "Las plantas necesitan luz",
+"voice": "es-MX-DaliaNeural",
+"topic": 28
 }
 }
