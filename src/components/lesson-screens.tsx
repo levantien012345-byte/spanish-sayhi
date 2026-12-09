@@ -1,6 +1,7 @@
 "use client";
 
 import { Check, Lock } from "lucide-react";
+import { useEffect } from "react";
 import Link from "next/link";
 import { useLesson, type CourseLesson } from "@/lib/level-store";
 import { useQueryParam } from "@/lib/query";
@@ -19,6 +20,9 @@ import { speakChinese, unlockLessonAudio } from "@/lib/speech";
 import { VOCAB_CLIP_LESSONS } from "@/lib/clip-id";
 import { isStudioLesson } from "@/lib/studio-pack";
 import { IntroDialogue, IntroGrammar } from "./intro-stage";
+import { CLIP_FIRST_STILL, firstStillUrl } from "@/lib/clip-first";
+import { loadClipPack } from "@/lib/clip-pack";
+import { clipOrigin } from "@/lib/clip-id";
 import { LessonScoreProvider } from "./lesson-score";
 import { withBase } from "@/lib/base-path";
 
@@ -123,6 +127,16 @@ export function LessonDetail() {
   const slug = useQueryParam("id");
   const { lesson, node } = useGate(slug);
   const { progress, premium, today } = useLearning();
+  // Trial topics: warm the Bài khóa bundle (low priority) while the learner is on the lesson page.
+  useEffect(() => {
+    if (!slug || !CLIP_FIRST_STILL.has(slug)) return;
+    // The small first still goes first so the big bundle does not queue ahead of it.
+    const start = () => void loadClipPack(`${clipOrigin(slug)}/bai-khoa/${slug}`, true);
+    const img = new Image();
+    img.onload = start;
+    img.onerror = start;
+    img.src = firstStillUrl(slug);
+  }, [slug]);
   if (!lesson || !slug) return node;
   const topic = lesson;
   const pack = flat(lesson);

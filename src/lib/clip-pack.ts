@@ -11,10 +11,11 @@ export function isMotionUrl(url: string) {
   return /\.mp4($|\?)/.test(url) || videoBlobs.has(url);
 }
 
-export function loadClipPack(dir: string): Promise<Map<string, string>> {
+/** `low`: background prefetch (fetch priority low); a later normal call reuses the same promise. */
+export function loadClipPack(dir: string, low = false): Promise<Map<string, string>> {
   let pending = packs.get(dir);
   if (!pending) {
-    pending = fetch(`${dir}.bin`)
+    pending = fetch(`${dir}.bin`, low ? ({ priority: "low" } as RequestInit) : undefined)
       .then((response) => (response.ok ? response.arrayBuffer() : Promise.reject(new Error(String(response.status)))))
       .then((buffer) => {
         const view = new DataView(buffer);

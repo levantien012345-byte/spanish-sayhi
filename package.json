@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev --hostname 0.0.0.0 --port 43123",
-    "prebuild": "python3 scripts/course-es/build.py && python3 scripts/course-es/build-es-gloss.py && node scripts/write-clip-ids.mjs && node scripts/list-clips.mjs && node scripts/pack-baikhoa.mjs && node scripts/fetch-twemoji.mjs",
+    "prebuild": "python3 scripts/course-es/build.py && python3 scripts/course-es/build-es-gloss.py && node scripts/write-clip-ids.mjs && python3 scripts/make-first-stills.py && node scripts/list-clips.mjs && node scripts/pack-baikhoa.mjs && node scripts/fetch-twemoji.mjs",
     "build": "next build",
     "postbuild": "node scripts/fix-shipstatic.mjs",
     "start": "next start --hostname 0.0.0.0 --port 43123",

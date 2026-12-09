@@ -12,6 +12,7 @@ import { addPractice, removePractice } from "@/lib/intro-practice";
 import { CLIP_READY } from "@/lib/clip-ready";
 import { clipOrigin } from "@/lib/clip-id";
 import { isMotionUrl, loadClipPack } from "@/lib/clip-pack";
+import { firstStillUrl } from "@/lib/clip-first";
 import { studioPack } from "@/lib/studio-pack";
 import { playCue, primeAudio, speakLine, stopSpeaking, unlockLessonAudio } from "@/lib/speech";
 import { scoreLevel1Reading } from "@/lib/l1-mic";
@@ -409,7 +410,7 @@ export function IntroDialogue({ onDone, lessonId = "l1-00" }: { onDone: () => vo
         }}>{role == null ? text("Đóng vai") : speakerLabel(role)}</button>
         <SoundToggle />
       </div>
-      <Scene still={CLIP_READY.has(lessonId) ? artUrl(art, clipStill(lessonId, index)) : ""} motion={CLIP_READY.has(lessonId) ? artUrl(art, clipMotion(lessonId, index)) : ""} run={clipRun} cueing={cueing} />
+      <Scene still={CLIP_READY.has(lessonId) ? artUrl(art, clipStill(lessonId, index)) || (index === 0 ? firstStillUrl(lessonId) : "") : ""} motion={CLIP_READY.has(lessonId) ? artUrl(art, clipMotion(lessonId, index)) : ""} run={clipRun} cueing={cueing} waiting={Boolean(firstStillUrl(lessonId)) && cueing} />
       </div>
       <div className="space-y-2 px-4 pt-3">
         {script.map((item, itemIndex) => {
@@ -473,8 +474,8 @@ function artUrl(art: Map<string, string> | null, url: string) {
   return art?.get(url) ?? (art ? url : "");
 }
 
-function Scene({ still, motion, run, cueing }: { still: string; motion: string; run: number | null; cueing: boolean }) {
-  return <ClipFrame key={`${still}|${motion}|${run ?? "idle"}`} still={still} motion={motion} playing={run != null} cueing={cueing} />;
+function Scene({ still, motion, run, cueing, waiting = false }: { still: string; motion: string; run: number | null; cueing: boolean; waiting?: boolean }) {
+  return <ClipFrame key={`${still}|${motion}|${run ?? "idle"}`} still={still} motion={motion} playing={run != null} cueing={cueing} waiting={waiting} />;
 }
 
 function ClipSpinner() {
@@ -482,14 +483,26 @@ function ClipSpinner() {
   return <span data-clip-wait className="absolute top-3 right-3 h-8 w-8 animate-spin rounded-full border-2 border-white/50 border-t-white" role="status" aria-label={text("Đang tải hình…")} />;
 }
 
-function ClipFrame({ still, motion, playing, cueing }: { still: string; motion: string; playing: boolean; cueing: boolean }) {
+/** Trial topics only: a visible "Đang tải" badge while the media bundle is still on its way. */
+function ClipWaitBadge() {
+  const text = useText();
+  return (
+    <span data-clip-loading role="status" className="absolute bottom-3 left-3 flex items-center gap-2 rounded-full bg-black/55 px-3 py-1.5 text-xs font-extrabold text-white">
+      <span className="h-4 w-4 animate-spin rounded-full border-2 border-white/40 border-t-white" />
+      {text("Đang tải…")}
+    </span>
+  );
+}
+
+function ClipFrame({ still, motion, playing, cueing, waiting = false }: { still: string; motion: string; playing: boolean; cueing: boolean; waiting?: boolean }) {
   const [view, setView] = useState(() => initialClip(still, motion, playing));
   useEffect(() => {
     const timer = window.setTimeout(() => setView((current) => resolveClip({ still, motion, playing, src: current.src, event: "timeout" })), 2500);
     return () => window.clearTimeout(timer);
   }, [motion, playing, still]);
   const spinner = view.loading || cueing ? <ClipSpinner /> : null;
-  if (!view.src) return <div className="relative mx-4 mt-2 aspect-video overflow-hidden rounded-3xl bg-[#d7f3e8]">{spinner}</div>;
+  const badge = waiting ? <ClipWaitBadge /> : null;
+  if (!view.src) return <div className="relative mx-4 mt-2 aspect-video overflow-hidden rounded-3xl bg-[#d7f3e8]">{spinner}{badge}</div>;
   return (
     <div className="relative mx-4 mt-2 aspect-video overflow-hidden rounded-3xl bg-[#d7f3e8]">
       {isMotionUrl(view.src) ? (
@@ -498,6 +511,7 @@ function ClipFrame({ still, motion, playing, cueing }: { still: string; motion: 
         <img key={`${playing ? "run" : "still"}-${view.src}`} src={view.src} alt="" className="h-full w-full object-cover" onLoad={() => setView((current) => resolveClip({ still, motion, playing, src: current.src, event: "load" }))} onError={() => setView((current) => resolveClip({ still, motion, playing, src: current.src, event: "error" }))} />
       )}
       {spinner}
+      {badge}
     </div>
   );
 }
