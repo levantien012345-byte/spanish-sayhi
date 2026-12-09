@@ -1,7 +1,7 @@
 # Spanish SayHi plan: exactly 3,999 Spanish words in total across all levels (owner requirement, 2026-12-09), most frequent lemmas first (OpenSubtitles 2018 frequency list, lemmatised with Wiktionary/kaikki)
 # -> 3 levels grouped by topic, same structure as English SayHi:
 # Owner's level plan (2026-12-09): 5 levels only, exactly 3,999 words in total:
-#   L1 ~600 (= whatever L1-1..40 ends at), L2 700, L3 800, L4 900, L5 = 3,999 - (L1 + 2,400) (~999).
+#   L1 = 603 (exact, L1-1..40 done 2026-12-09), L2 700, L3 800, L4 900, L5 = 3,999 - (603 + 2,400) = 996.
 # LEVELS below still lists only the levels the app currently shows (L1 built; L2/L3 topic lists in plan-l23.json are
 # placeholders from the first plan and will be re-planned to fit 700/800 words; L4/L5 are added when their topics are planned).
 # Meanings / UI languages: en (USA), pt (Brazil), fr (France). Glosses keep the engine's `vi` slot = English fallback.
@@ -12,9 +12,9 @@ LEVELS = [
 ]
 TOTAL_WORDS = 3999
 LEVEL_COUNT = 5
-L1_WORDS = 600   # set to the exact Level 1 total once L1-1..40 are done
+L1_WORDS = 603   # exact Level 1 total (L1-1..40 done, 2026-12-09)
 WORD_TARGETS = {1: L1_WORDS, 2: 700, 3: 800, 4: 900}
-WORD_TARGETS[5] = TOTAL_WORDS - sum(WORD_TARGETS.values())   # remainder, ~999
+WORD_TARGETS[5] = TOTAL_WORDS - sum(WORD_TARGETS.values())   # remainder = 996
 assert sum(WORD_TARGETS.values()) == TOTAL_WORDS and len(WORD_TARGETS) == LEVEL_COUNT
 L1 = """👋|Greetings and introductions|Cumprimentos e apresentações|Salutations et présentations
 👨‍👩‍👧|Family|Família|La famille

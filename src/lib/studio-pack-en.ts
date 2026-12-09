@@ -871,4 +871,100 @@ export const EN_PACKS: Record<string, StudioPack> = {
   arrangeMid: { tokens: ["nadar", "Sabes"], answer: "Sabes nadar", pinyin: "", vi: "Can you swim?" },
   arrangeEnd: { tokens: ["valiente", "Sé"], answer: "Sé valiente", pinyin: "", vi: "Be brave!" },
   },
+  "l1-37": {
+  lines: [
+    line("Dr. Prabhat", "¡Hola, James! ¿Cada cuánto te cepillas los dientes?", "", "Hello, James! How often do you brush your teeth?", "Hello, James! How often do you brush your teeth?␞Oi, James! Com que frequência você escova os dentes?␞Bonjour, James ! Tu te brosses les dents combien de fois ?"),
+    line("James", "Siempre me cepillo en la mañana, y normalmente también en la noche.", "", "I always brush in the morning, and I usually brush at night too.", "I always brush in the morning, and I usually brush at night too.␞Eu sempre escovo de manhã, e normalmente também à noite.␞Je me les brosse toujours le matin, et d'habitude le soir aussi."),
+    line("Dr. Prabhat", "Bien. ¿Comes dulces a menudo? ¿Tomas refresco alguna vez?", "", "Good. Do you often eat sweets? Do you ever drink soda?", "Good. Do you often eat sweets? Do you ever drink soda?␞Muito bem. Você come doce com frequência? Você toma refrigerante às vezes?␞Bien. Tu manges souvent des bonbons ? Il t'arrive de boire du soda ?"),
+    line("James", "A veces. Como chocolate una vez a la semana, sobre todo los domingos.", "", "Sometimes. I eat chocolate once a week, especially on Sundays.", "Sometimes. I eat chocolate once a week, especially on Sundays.␞Às vezes. Como chocolate uma vez por semana, principalmente aos domingos.␞Parfois. Je mange du chocolat une fois par semaine, surtout le dimanche."),
+    line("Dr. Prabhat", "¿Todavía te duele este diente? ¿O ya no?", "", "Does this tooth still hurt? Or has it stopped?", "Does this tooth still hurt? Or has it stopped?␞Este dente ainda dói? Ou já parou?␞Cette dent te fait encore mal ? Ou c'est passé ?"),
+    line("James", "Ya no me duele. Y ahora nunca tomo refresco.", "", "It doesn't hurt anymore. And I never drink soda now.", "It doesn't hurt anymore. And I never drink soda now.␞Já não dói mais. E agora eu nunca tomo refrigerante.␞Elle ne me fait plus mal. Et maintenant, je ne bois jamais de soda."),
+    line("Dr. Prabhat", "¡Excelente! Tus dientes están incluso más limpios que la última vez. Solo hay una manchita.", "", "Excellent! Your teeth are even cleaner than last time. There's just one small spot.", "Excellent! Your teeth are even cleaner than last time. There's just one small spot.␞Excelente! Seus dentes estão ainda mais limpos que da última vez. Só tem uma manchinha.␞Excellent ! Tes dents sont encore plus propres que la dernière fois. Il n'y a qu'une petite tache."),
+    line("James", "¿Solo una? ¡Genial! También voy a usar hilo dental todos los días. ¡Nos vemos!", "", "Only one? Great! I'll also floss every day. See you!", "Only one? Great! I'll also floss every day. See you!␞Só uma? Que ótimo! Também vou usar fio dental todos os dias. Até mais!␞Une seule ? Génial ! Je vais aussi utiliser du fil dentaire tous les jours. À bientôt !")
+  ],
+  chips: [
+    chip("¿Cada cuánto…?", { vi: "How often…?", th: "How often…?␞Com que frequência…?␞Tous les combien… ?" }, 0),
+    chip("Siempre…", { vi: "I always…", th: "I always…␞Eu sempre…␞Je … toujours" }, 1),
+    chip("A veces…", { vi: "Sometimes…", th: "Sometimes…␞Às vezes…␞Parfois…" }, 2),
+    chip("Ya no…", { vi: "Not anymore…", th: "Not anymore…␞Não … mais␞Ne … plus" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Normalmente camino a la escuela.", vi: "I usually walk to school.", th: "I usually walk to school.␞Normalmente eu vou a pé para a escola.␞D'habitude, je vais à l'école à pied.", image: "" },
+    { hanzi: "Todavía no tengo hambre.", vi: "I'm not hungry yet.", th: "I'm not hungry yet.␞Ainda não estou com fome.␞Je n'ai pas encore faim.", image: "" }
+  ],
+  arrangeMid: { tokens: ["mañana", "en", "me", "Siempre", "cepillo", "la"], answer: "Siempre me cepillo en la mañana", pinyin: "", vi: "I always brush in the morning." },
+  arrangeEnd: { tokens: ["al", "dos", "al", "Voy", "dentista", "veces", "año"], answer: "Voy al dentista dos veces al año", pinyin: "", vi: "I go to the dentist twice a year." },
+  },
+  "l1-38": {
+  lines: [
+    line("Luna", "Chilemba, necesitamos un plan. Vienen menos clientes.", "", "Chilemba, we need a plan. Fewer customers are coming.", "Chilemba, we need a plan. Fewer customers are coming.␞Chilemba, a gente precisa de um plano. Estão vindo menos clientes.␞Chilemba, il nous faut un plan. Il y a moins de clients."),
+    line("Chilemba", "Sugiero algo diferente. Vamos a mejorar el menú.", "", "I suggest a different approach. Let's improve the menu.", "I suggest a different approach. Let's improve the menu.␞Sugiro uma coisa diferente. Vamos melhorar o cardápio.␞Je propose quelque chose de différent. Améliorons le menu."),
+    line("Luna", "Buena idea. ¿Cuál es el problema principal?", "", "Good idea. What's the main problem?", "Good idea. What's the main problem?␞Boa ideia. Qual é o problema principal?␞Bonne idée. Quel est le problème principal ?"),
+    line("Chilemba", "Nuestra sopa es buena, pero el menú no incluye platos vegetarianos.", "", "Our soup is good, but the menu doesn't include any vegetarian dishes.", "Our soup is good, but the menu doesn't include any vegetarian dishes.␞A nossa sopa é boa, mas o cardápio não tem pratos vegetarianos.␞Notre soupe est bonne, mais le menu ne comprend aucun plat végétarien."),
+    line("Luna", "Eso es importante. ¿Es posible agregar dos esta semana?", "", "That's an important point. Is it possible to add two this week?", "That's an important point. Is it possible to add two this week?␞Isso é importante. Dá para acrescentar dois nesta semana?␞C'est important. C'est possible d'en ajouter deux cette semaine ?"),
+    line("Chilemba", "¡Sí! Tengo una receta especial: fideos picantes con tofu.", "", "Yes! I have one special recipe: spicy tofu noodles.", "Yes! I have one special recipe: spicy tofu noodles.␞Dá! Tenho uma receita especial: macarrão apimentado com tofu.␞Oui ! J'ai une recette spéciale : des nouilles épicées au tofu."),
+    line("Luna", "¡Qué rico! Ya lo decidí. Esta es nuestra oportunidad. ¡Empecemos hoy!", "", "Delicious! I've decided. This is our chance. Let's start today!", "Delicious! I've decided. This is our chance. Let's start today!␞Que delícia! Já decidi. Esta é a nossa chance. Vamos começar hoje!␞Délicieux ! C'est décidé. C'est notre chance. Commençons aujourd'hui !"),
+    line("Chilemba", "¡Gran decisión! El próximo mes vamos a ver los resultados.", "", "Great decision! Next month we'll see the results.", "Great decision! Next month we'll see the results.␞Ótima decisão! No mês que vem a gente vai ver os resultados.␞Excellente décision ! Le mois prochain, on verra les résultats.")
+  ],
+  chips: [
+    chip("Necesitamos…", { vi: "We need…", th: "We need…␞Precisamos de…␞Il nous faut…" }, 0),
+    chip("Sugiero…", { vi: "I suggest…", th: "I suggest…␞Sugiro…␞Je propose…" }, 1),
+    chip("Vamos a…", { vi: "Let's… / We're going to…", th: "Let's… / We're going to…␞Vamos…␞Allons… / On va…" }, 2),
+    chip("¿Es posible…?", { vi: "Is it possible…?", th: "Is it possible…?␞É possível…?␞C'est possible de… ?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Mañana vamos a cambiar el menú.", vi: "Tomorrow we're going to change the menu.", th: "Tomorrow we're going to change the menu.␞Amanhã a gente vai mudar o cardápio.␞Demain, on va changer le menu.", image: "" },
+    { hanzi: "¿Qué vas a hacer este fin de semana?", vi: "What are you going to do this weekend?", th: "What are you going to do this weekend?␞O que você vai fazer neste fim de semana?␞Qu'est-ce que tu vas faire ce week-end ?", image: "" }
+  ],
+  arrangeMid: { tokens: ["el", "a", "Vamos", "mejorar", "menú"], answer: "Vamos a mejorar el menú", pinyin: "", vi: "Let's improve the menu." },
+  arrangeEnd: { tokens: ["un", "Necesitamos", "plan"], answer: "Necesitamos un plan", pinyin: "", vi: "We need a plan." },
+  },
+  "l1-39": {
+  lines: [
+    line("Libby", "¡Vamos, Andrew! ¡Ya casi llegas!", "", "Come on, Andrew! You're almost there!", "Come on, Andrew! You're almost there!␞Vai, Andrew! Você está quase lá!␞Allez, Andrew ! Tu y es presque !"),
+    line("Andrew", "¡Mis piernas quieren parar! ¿Cuánto falta?", "", "My legs want to stop! How much further?", "My legs want to stop! How much further?␞Minhas pernas querem parar! Quanto falta?␞Mes jambes veulent s'arrêter ! Il reste combien ?"),
+    line("Libby", "Solo un kilómetro. No reduzcas la velocidad. ¡Continúa!", "", "Only one kilometer. Don't slow down. Keep going!", "Only one kilometer. Don't slow down. Keep going!␞Só um quilômetro. Não diminua a velocidade. Continue!␞Plus qu'un kilomètre. Ne ralentis pas. Continue !"),
+    line("Andrew", "¡Empecé demasiado rápido cuando comenzó la carrera!", "", "I started too fast when the race began!", "I started too fast when the race began!␞Comecei rápido demais quando a corrida começou!␞Je suis parti trop vite au début de la course !"),
+    line("Libby", "Cambia tu respiración y aumenta la velocidad. ¡El límite es de cuatro horas!", "", "Change your breathing and speed up. The time limit is four hours!", "Change your breathing and speed up. The time limit is four hours!␞Mude a respiração e aumente a velocidade. O limite é de quatro horas!␞Change ta respiration et accélère. La limite est de quatre heures !"),
+    line("Andrew", "¡Ya veo el final de la carrera!", "", "I can see the end of the race!", "I can see the end of the race!␞Já estou vendo o fim da corrida!␞Je vois déjà l'arrivée !"),
+    line("Libby", "¡Sigue! ¡No pares ahora!", "", "Keep going! Don't stop now!", "Keep going! Don't stop now!␞Continue! Não pare agora!␞Continue ! Ne t'arrête pas maintenant !"),
+    line("Andrew", "¡Lo logré! ¡Por fin terminé mi primer maratón!", "", "I did it! I finally finished my first marathon!", "I did it! I finally finished my first marathon!␞Consegui! Finalmente terminei a minha primeira maratona!␞J'ai réussi ! J'ai enfin fini mon premier marathon !")
+  ],
+  chips: [
+    chip("¡Vamos!", { vi: "Come on!", th: "Come on!␞Vai!␞Allez !" }, 0),
+    chip("¿Cuánto falta?", { vi: "How much further?", th: "How much further?␞Quanto falta?␞Il reste combien ?" }, 1),
+    chip("¡No pares!", { vi: "Don't stop!", th: "Don't stop!␞Não pare!␞Ne t'arrête pas !" }, 2),
+    chip("¡Lo logré!", { vi: "I did it!", th: "I did it!␞Consegui!␞J'ai réussi !" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Empecé a correr a las seis.", vi: "I started running at six.", th: "I started running at six.␞Comecei a correr às seis.␞J'ai commencé à courir à six heures.", image: "" },
+    { hanzi: "¡Sigue corriendo!", vi: "Keep running!", th: "Keep running!␞Continue correndo!␞Continue à courir !", image: "" }
+  ],
+  arrangeMid: { tokens: ["pares", "No", "ahora"], answer: "No pares ahora", pinyin: "", vi: "Don't stop now!" },
+  arrangeEnd: { tokens: ["fin", "Por", "terminé"], answer: "Por fin terminé", pinyin: "", vi: "I finally finished!" },
+  },
+  "l1-40": {
+  lines: [
+    line("Grandpa Roger", "¡Bienvenida a casa, Maisie! ¿Cómo te fue hoy?", "", "Welcome home, Maisie! How was your day?", "Welcome home, Maisie! How was your day?␞Bem-vinda de volta, Maisie! Como foi o seu dia?␞Bon retour à la maison, Maisie ! Comment s'est passée ta journée ?"),
+    line("Maisie", "¡Fue un día largo! Me levanté temprano y me puse mi uniforme nuevo.", "", "It was a long day! I got up early and put on my new uniform.", "It was a long day! I got up early and put on my new uniform.␞Foi um dia longo! Levantei cedo e coloquei o meu uniforme novo.␞C'était une longue journée ! Je me suis levée tôt et j'ai mis mon nouvel uniforme."),
+    line("Grandpa Roger", "¡Qué elegante! ¿La escuela fue fácil o difícil?", "", "Very smart! Was school easy or hard?", "Very smart! Was school easy or hard?␞Que elegante! A escola foi fácil ou difícil?␞Très chic ! L'école, c'était facile ou difficile ?"),
+    line("Maisie", "Matemáticas fue difícil, pero inglés fue fácil. Leímos un cuento muy bonito.", "", "Math was hard, but English was easy. We read a really nice story.", "Math was hard, but English was easy. We read a really nice story.␞Matemática foi difícil, mas inglês foi fácil. A gente leu uma história muito bonita.␞Les maths, c'était difficile, mais l'anglais, c'était facile. On a lu une très jolie histoire."),
+    line("Grandpa Roger", "¡Qué bien! Pero ¿por qué llegas tan tarde?", "", "Wonderful! But why are you so late?", "Wonderful! But why are you so late?␞Que bom! Mas por que você chegou tão tarde?␞Super ! Mais pourquoi tu rentres si tard ?"),
+    line("Maisie", "¡Tuve que esperar el autobús treinta minutos!", "", "I had to wait for the bus for thirty minutes!", "I had to wait for the bus for thirty minutes!␞Tive que esperar o ônibus por trinta minutos!␞J'ai dû attendre le bus trente minutes !"),
+    line("Grandpa Roger", "¡Ay, no! Ahora descansa. Aquí tienes una sopa caliente.", "", "Oh dear! Now get some rest. Here's some hot soup.", "Oh dear! Now get some rest. Here's some hot soup.␞Ah, não! Agora descanse. Aqui está uma sopa quentinha.␞Oh non ! Maintenant, repose-toi. Tiens, voilà une soupe chaude."),
+    line("Maisie", "¡Gracias, abuelo! Fue una buena experiencia. ¡Me encanta mi nueva escuela!", "", "Thanks, Grandpa! It was a good experience. I love my new school!", "Thanks, Grandpa! It was a good experience. I love my new school!␞Obrigada, vovô! Foi uma boa experiência. Adoro a minha escola nova!␞Merci, papi ! C'était une bonne expérience. J'adore ma nouvelle école !")
+  ],
+  chips: [
+    chip("¿Cómo te fue?", { vi: "How did it go?", th: "How did it go?␞Como foi?␞Comment ça s'est passé ?" }, 0),
+    chip("Me levanté…", { vi: "I got up…", th: "I got up…␞Eu me levantei…␞Je me suis levé(e)…" }, 1),
+    chip("Tuve que…", { vi: "I had to…", th: "I had to…␞Tive que…␞J'ai dû…" }, 2),
+    chip("¡Qué bien!", { vi: "Wonderful!", th: "Wonderful!␞Que legal!␞Trop bien !" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Me levanto temprano y me ducho.", vi: "I get up early and take a shower.", th: "I get up early and take a shower.␞Eu me levanto cedo e tomo banho.␞Je me lève tôt et je me douche.", image: "" },
+    { hanzi: "¿A qué hora te acuestas?", vi: "What time do you go to bed?", th: "What time do you go to bed?␞Que horas você vai dormir?␞Tu te couches à quelle heure ?", image: "" }
+  ],
+  arrangeMid: { tokens: ["las", "despierto", "Me", "a", "seis"], answer: "Me despierto a las seis", pinyin: "", vi: "I wake up at six." },
+  arrangeEnd: { tokens: ["experiencia", "una", "Fue", "buena"], answer: "Fue una buena experiencia", pinyin: "", vi: "It was a good experience." },
+  },
 };
