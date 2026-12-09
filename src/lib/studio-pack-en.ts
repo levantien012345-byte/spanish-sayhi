@@ -9,23 +9,23 @@ function line(speaker: string, hanzi: string, pinyin: string, vi: string, th: st
 export const EN_PACKS: Record<string, StudioPack> = {
   "l1-01": {
   lines: [
-    line("Minh", "¡Buenos días! Soy Minh.", "", "Good morning! I'm Minh.", "Good morning! I'm Minh.␞Olá, sou o Minh.␞Je suis Minh."),
-    line("Emma", "¡Hola, Minh! Me llamo Emma.", "", "Hi, Minh! My name is Emma.", "Hi, Minh! My name is Emma.␞Olá, Minh, o meu nome é Emma.␞Mon nom est Emma."),
-    line("Minh", "Encantado de conocerte, Emma.", "", "Nice to meet you, Emma.", "Nice to meet you, Emma.␞Prazer em conhecê-la, Emma.␞Ravi de vous rencontrer, Emma."),
-    line("Emma", "Encantada también.", "", "Nice to meet you too.", "Nice to meet you too.␞Eu também.␞Je suis ravie aussi."),
-    line("Minh", "¿Eres una estudiante nueva?", "", "Are you a new student?", "Are you a new student?␞És uma nova estudante?␞Vous êtes une nouvelle élève ?"),
+    line("Minh", "¡Buenos días! Soy Minh.", "", "Good morning! I'm Minh.", "Good morning! I'm Minh.␞Bom dia! Eu sou o Minh.␞Bonjour ! Je suis Minh."),
+    line("Emma", "¡Hola, Minh! Me llamo Emma.", "", "Hi, Minh! My name is Emma.", "Hi, Minh! My name is Emma.␞Oi, Minh! Meu nome é Emma.␞Salut, Minh ! Je m'appelle Emma."),
+    line("Minh", "Encantado de conocerte, Emma.", "", "Nice to meet you, Emma.", "Nice to meet you, Emma.␞Prazer em conhecer você, Emma.␞Ravi de te rencontrer, Emma."),
+    line("Emma", "Encantada también.", "", "Nice to meet you too.", "Nice to meet you too.␞Prazer também.␞Moi aussi, ravie."),
+    line("Minh", "¿Eres una estudiante nueva?", "", "Are you a new student?", "Are you a new student?␞Você é uma aluna nova?␞Tu es une nouvelle élève ?"),
     line("Emma", "Sí, soy nueva. Soy de Londres.", "", "Yes, I am. I'm from London.", "Yes, I am. I'm from London.␞Sim, sou nova, sou de Londres.␞Je suis nouvelle, je viens de Londres."),
-    line("Minh", "Ella es mi amiga Lan. Es muy simpática.", "", "This is my friend Lan. She is very nice.", "This is my friend Lan. She is very nice.␞Esta é a minha amiga Lan.␞C'est mon amie Lan, elle est très sympa."),
-    line("Emma", "¡Hola, Lan! Gracias, Minh.", "", "Hello, Lan! Thank you, Minh.", "Hello, Lan! Thank you, Minh.␞Olá, Lan! Obrigado, Minh.␞Je vous remercie.")
+    line("Minh", "Ella es mi amiga Lan. Es muy simpática.", "", "This is my friend Lan. She is very nice.", "This is my friend Lan. She is very nice.␞Esta é minha amiga Lan. Ela é muito simpática.␞C'est mon amie Lan, elle est très sympa."),
+    line("Emma", "¡Hola, Lan! Gracias, Minh.", "", "Hello, Lan! Thank you, Minh.", "Hello, Lan! Thank you, Minh.␞Olá, Lan! Obrigado, Minh.␞Bonjour, Lan ! Merci, Minh.")
   ],
   chips: [
     chip("Soy …", { vi: "I'm …", th: "I'm …␞Eu sou ...␞Je suis ..." }, 0),
-    chip("Me llamo …", { vi: "My name is …", th: "My name is …␞O meu nome é ...␞Je m’appelle …" }, 1),
+    chip("Me llamo …", { vi: "My name is …", th: "My name is …␞Meu nome é …␞Je m’appelle …" }, 1),
     chip("Encantado", { vi: "Nice to meet you", th: "Nice to meet you␞Prazer em conhecer␞Enchanté" }, 2),
     chip("Ella es …", { vi: "This is … / She is …", th: "This is … / She is …␞Ela é ...␞Elle est ..." }, 3)
   ],
   grammar: [
-    { hanzi: "Yo soy Minh. Tú eres Emma.", vi: "I am Minh. You are Emma.", th: "I am Minh. You are Emma.␞Sou o Minh, tu és a Emma.␞Je suis Minh, tu es Emma.", image: "" },
+    { hanzi: "Yo soy Minh. Tú eres Emma.", vi: "I am Minh. You are Emma.", th: "I am Minh. You are Emma.␞Eu sou o Minh. Você é a Emma.␞Je suis Minh, tu es Emma.", image: "" },
     { hanzi: "Ella es mi amiga.", vi: "She is my friend.", th: "She is my friend.␞Ela é minha amiga.␞Elle est mon amie.", image: "" }
   ],
   arrangeMid: { tokens: ["te", "Cómo", "llamas"], answer: "Cómo te llamas", pinyin: "", vi: "What's your name?" },
@@ -33,23 +33,23 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-02": {
   lines: [
-    line("Mai", "¡Mamá, papá, miren mi dibujo!", "", "Mom, Dad, look at my picture!", "Mom, Dad, look at my picture!␞Mãe, pai, olhem para o meu desenho!␞Maman, papa, regardez mon dessin !"),
-    line("Mom", "¡Oh, es nuestra familia!", "", "Oh, it's our family!", "Oh, it's our family!␞É a nossa família!␞C'est notre famille !"),
+    line("Mai", "¡Mamá, papá, miren mi dibujo!", "", "Mom, Dad, look at my picture!", "Mom, Dad, look at my picture!␞Mãe, pai, olhem meu desenho!␞Maman, papa, regardez mon dessin !"),
+    line("Mom", "¡Oh, es nuestra familia!", "", "Oh, it's our family!", "Oh, it's our family!␞Ah, é a nossa família!␞C'est notre famille !"),
     line("Dad", "¿Quién es este hombre?", "", "Who is this man?", "Who is this man?␞Quem é este homem?␞Qui est cet homme ?"),
-    line("Mai", "Eres tú, papá. Y esta mujer es mamá.", "", "That's you, Dad. And this woman is Mom.", "That's you, Dad. And this woman is Mom.␞És tu, pai, e esta mulher é a mãe.␞C'est toi, papa, et cette femme est maman."),
+    line("Mai", "Eres tú, papá. Y esta mujer es mamá.", "", "That's you, Dad. And this woman is Mom.", "That's you, Dad. And this woman is Mom.␞É você, papai. E esta mulher é a mamãe.␞C'est toi, papa, et cette femme est maman."),
     line("Mom", "¿Y quién es esta niña?", "", "And who is this little girl?", "And who is this little girl?␞E quem é esta menina?␞Et qui est cette fille ?"),
-    line("Mai", "¡Soy yo! Vivimos juntos en nuestra casa.", "", "It's me! We live together in our house.", "It's me! We live together in our house.␞Vivemos juntos na nossa casa.␞Nous vivons ensemble dans notre maison."),
-    line("Dad", "Es un dibujo muy bonito. Te queremos, Mai.", "", "It's a great picture. We love you, Mai.", "It's a great picture. We love you, Mai.␞É um esboço muito bonito.␞C'est un très beau dessin."),
+    line("Mai", "¡Soy yo! Vivimos juntos en nuestra casa.", "", "It's me! We live together in our house.", "It's me! We live together in our house.␞Sou eu! Moramos juntos na nossa casa.␞C'est moi ! Nous vivons ensemble dans notre maison."),
+    line("Dad", "Es un dibujo muy bonito. Te queremos, Mai.", "", "It's a great picture. We love you, Mai.", "It's a great picture. We love you, Mai.␞É um desenho muito bonito. Nós te amamos, Mai.␞C'est un très beau dessin. On t'aime, Mai."),
     line("Mai", "¡Yo también los quiero, mamá y papá!", "", "I love you too, Mom and Dad!", "I love you too, Mom and Dad!␞Também os amo, mãe e pai!␞Je vous aime aussi, maman et papa !")
   ],
   chips: [
-    chip("Este es mi …", { vi: "This is my …", th: "This is my …␞Este é o meu ...␞C' est mon ..." }, 0),
-    chip("Mi madre es …", { vi: "My mother is …", th: "My mother is …␞A minha mãe é ...␞Ma mère est ..." }, 1),
+    chip("Este es mi …", { vi: "This is my …", th: "This is my …␞Este é meu ...␞C'est mon …" }, 0),
+    chip("Mi madre es …", { vi: "My mother is …", th: "My mother is …␞Minha mãe é …␞Ma mère est ..." }, 1),
     chip("Vivimos juntos", { vi: "We live together", th: "We live together␞Vivemos juntos.␞Nous vivons ensemble" }, 2),
-    chip("Quiero a mi familia", { vi: "I love my family", th: "I love my family␞Eu quero a minha família.␞Je veux ma famille." }, 3)
+    chip("Quiero a mi familia", { vi: "I love my family", th: "I love my family␞Eu amo minha família␞J'aime ma famille" }, 3)
   ],
   grammar: [
-    { hanzi: "Esta es mi madre.", vi: "This is my mother.", th: "This is my mother.␞Esta é a minha mãe.␞C'est ma mère.", image: "" },
+    { hanzi: "Esta es mi madre.", vi: "This is my mother.", th: "This is my mother.␞Esta é minha mãe.␞C'est ma mère.", image: "" },
     { hanzi: "Su padre es médico.", vi: "Her father is a doctor.", th: "Her father is a doctor.␞Seu pai é médico.␞Son père est médecin.", image: "" }
   ],
   arrangeMid: { tokens: ["profesores", "padres", "Mis", "son"], answer: "Mis padres son profesores", pinyin: "", vi: "My parents are teachers." },
@@ -57,24 +57,24 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-03": {
   lines: [
-    line("Arjun", "¡Mira qué pizza tan grande!", "", "Wow, look at this big pizza!", "Wow, look at this big pizza!␞Olha para esta pizza tão grande!␞Regardez la taille de cette pizza !"),
-    line("Siti", "¿Cuántos trozos hay?", "", "How many slices are there?", "How many slices are there?␞Quantos pedaços há?␞Combien y a-t-il de pièces ?"),
-    line("Arjun", "Uno, dos, tres… ocho trozos en total.", "", "One, two, three... eight slices in total.", "One, two, three... eight slices in total.␞Um, dois, três... oito peças no total.␞Un, deux, trois... huit pièces au total."),
-    line("Siti", "Entonces la mitad de la pizza es para ti.", "", "So half of the pizza is for you.", "So half of the pizza is for you.␞Então metade da pizza é para ti.␞Alors la moitié de la pizza est pour toi."),
-    line("Arjun", "¡Genial! Cuatro trozos para mí, cuatro para ti.", "", "Great! Four slices for me, four for you.", "Great! Four slices for me, four for you.␞Quatro pedaços para mim, quatro para ti.␞Quatre pièces pour moi, quatre pour toi."),
-    line("Siti", "Es mi primera pizza aquí. ¡Está muy buena!", "", "This is my first pizza here. It's so good!", "This is my first pizza here. It's so good!␞É a minha primeira pizza aqui. É muito boa!␞C'est ma première pizza ici. Elle est très bonne !"),
+    line("Arjun", "¡Mira qué pizza tan grande!", "", "Wow, look at this big pizza!", "Wow, look at this big pizza!␞Olha só que pizza grande!␞Regardez la taille de cette pizza !"),
+    line("Siti", "¿Cuántos trozos hay?", "", "How many slices are there?", "How many slices are there?␞Quantos pedaços há?␞Combien y a-t-il de parts ?"),
+    line("Arjun", "Uno, dos, tres… ocho trozos en total.", "", "One, two, three... eight slices in total.", "One, two, three... eight slices in total.␞Um, dois, três… oito pedaços no total.␞Un, deux, trois… huit parts au total."),
+    line("Siti", "Entonces la mitad de la pizza es para ti.", "", "So half of the pizza is for you.", "So half of the pizza is for you.␞Então a metade da pizza é para você.␞Alors la moitié de la pizza est pour toi."),
+    line("Arjun", "¡Genial! Cuatro trozos para mí, cuatro para ti.", "", "Great! Four slices for me, four for you.", "Great! Four slices for me, four for you.␞Legal! Quatro pedaços para mim, quatro para você.␞Super ! Quatre parts pour moi, quatre pour toi."),
+    line("Siti", "Es mi primera pizza aquí. ¡Está muy buena!", "", "This is my first pizza here. It's so good!", "This is my first pizza here. It's so good!␞É minha primeira pizza aqui. Está muito boa!␞C'est ma première pizza ici. Elle est très bonne !"),
     line("Arjun", "El total es doce dólares.", "", "The total is twelve dollars.", "The total is twelve dollars.␞O total é de doze dólares.␞Le total est de douze dollars."),
-    line("Siti", "Seis dólares por persona. ¡Aquí tienes!", "", "Six dollars per person. Here you are!", "Six dollars per person. Here you are!␞Seis dólares por pessoa. Aqui tens!␞Six dollars par personne.")
+    line("Siti", "Seis dólares por persona. ¡Aquí tienes!", "", "Six dollars per person. Here you are!", "Six dollars per person. Here you are!␞Seis dólares por pessoa. Aqui está!␞Six dollars par personne. Voilà !")
   ],
   chips: [
-    chip("¿Cuántos …?", { vi: "How many …?", th: "How many …?␞Quantos...?␞Combien de personnes ?" }, 0),
+    chip("¿Cuántos …?", { vi: "How many …?", th: "How many …?␞Quantos...?␞Combien de … ?" }, 0),
     chip("Hay …", { vi: "There are …", th: "There are …␞Há ...␞Il y a ..." }, 1),
     chip("la mitad de …", { vi: "half of …", th: "half of …␞metade de ...␞la moitié de ..." }, 2),
     chip("… por persona", { vi: "… per person", th: "… per person␞... por pessoa␞... par personne" }, 3)
   ],
   grammar: [
     { hanzi: "¿Cuántas personas hay?", vi: "How many people are there?", th: "How many people are there?␞Quantas pessoas há?␞Combien y a-t-il de personnes ?", image: "" },
-    { hanzi: "Hay dos chicos y tres chicas.", vi: "There are two boys and three girls.", th: "There are two boys and three girls.␞Há dois rapazes e três raparigas.␞Il y a deux garçons et trois filles.", image: "" }
+    { hanzi: "Hay dos chicos y tres chicas.", vi: "There are two boys and three girls.", th: "There are two boys and three girls.␞Há dois meninos e três meninas.␞Il y a deux garçons et trois filles.", image: "" }
   ],
   arrangeMid: { tokens: ["en", "ocho", "Hay", "trozos", "total"], answer: "Hay ocho trozos en total", pinyin: "", vi: "There are eight slices in total." },
   arrangeEnd: { tokens: ["para", "mitad", "La", "es", "ti"], answer: "La mitad es para ti", pinyin: "", vi: "Half is for you." },
@@ -83,18 +83,18 @@ export const EN_PACKS: Record<string, StudioPack> = {
   lines: [
     line("Amy", "¡Leo, despierta! Es hora de ir a la escuela.", "", "Leo, wake up! It's time for school.", "Leo, wake up! It's time for school.␞Leo, acorda, é hora de ir para a escola.␞Leo, réveille-toi, il est temps d'aller à l'école."),
     line("Leo", "¿Qué hora es ahora?", "", "What time is it now?", "What time is it now?␞Que horas são agora?␞Quelle heure est-il à présent ?"),
-    line("Amy", "Son las siete. El autobús llega a las siete y media.", "", "It's seven o'clock. The bus comes at seven thirty.", "It's seven o'clock. The bus comes at seven thirty.␞São sete horas. O autocarro chega às sete e meia.␞Il est sept heures. Le bus arrive à sept heures et demie."),
-    line("Leo", "¡Ay, no! Anoche me acosté tarde.", "", "Oh no! I went to bed late last night.", "Oh no! I went to bed late last night.␞Oh, não, dormi tarde ontem à noite.␞Je me suis couché tard hier soir."),
-    line("Amy", "Come tu pan ahora. Tenemos veinte minutos.", "", "Eat your toast now. We have twenty minutes.", "Eat your toast now. We have twenty minutes.␞Come o teu pão agora. Temos 20 minutos.␞Mange ton pain maintenant. Nous avons 20 minutes."),
-    line("Leo", "¡Vale! Me lavo los dientes después del desayuno.", "", "OK! I'll brush my teeth after breakfast.", "OK! I'll brush my teeth after breakfast.␞Vou lavar os dentes depois do pequeno-almoço.␞Je me brosse les dents après le petit déjeuner."),
-    line("Amy", "¡Date prisa! ¡Solo cinco minutos!", "", "Hurry up! Just five minutes!", "Hurry up! Just five minutes!␞Depresas, só cinco minutos!␞Dépêchez-vous, il ne reste que cinq minutes."),
-    line("Leo", "¡Estoy listo! ¡Vamos!", "", "I'm ready! Let's go!", "I'm ready! Let's go!␞Estou pronto!␞Je suis prêt !")
+    line("Amy", "Son las siete. El autobús llega a las siete y media.", "", "It's seven o'clock. The bus comes at seven thirty.", "It's seven o'clock. The bus comes at seven thirty.␞São sete horas. O ônibus chega às sete e meia.␞Il est sept heures. Le bus arrive à sept heures et demie."),
+    line("Leo", "¡Ay, no! Anoche me acosté tarde.", "", "Oh no! I went to bed late last night.", "Oh no! I went to bed late last night.␞Ai, não! Ontem à noite eu me deitei tarde.␞Je me suis couché tard hier soir."),
+    line("Amy", "Come tu pan ahora. Tenemos veinte minutos.", "", "Eat your bread now. We have twenty minutes.", "Eat your bread now. We have twenty minutes.␞Come seu pão agora. Temos vinte minutos.␞Mange ton pain maintenant. Nous avons 20 minutes."),
+    line("Leo", "¡Vale! Me lavo los dientes después del desayuno.", "", "OK! I'll brush my teeth after breakfast.", "OK! I'll brush my teeth after breakfast.␞Tá bom! Eu escovo os dentes depois do café da manhã.␞Je me brosse les dents après le petit déjeuner."),
+    line("Amy", "¡Date prisa! ¡Solo cinco minutos!", "", "Hurry up! Just five minutes!", "Hurry up! Just five minutes!␞Anda logo! Só cinco minutos!␞Dépêche-toi ! Plus que cinq minutes !"),
+    line("Leo", "¡Estoy listo! ¡Vamos!", "", "I'm ready! Let's go!", "I'm ready! Let's go!␞Estou pronto! Vamos!␞Je suis prêt ! On y va !")
   ],
   chips: [
     chip("¿Qué hora es?", { vi: "What time is it?", th: "What time is it?␞Que horas são?␞Quelle heure est-il ?" }, 0),
-    chip("Son las …", { vi: "It's … o'clock", th: "It's … o'clock␞São as ...␞Ce sont les ..." }, 1),
-    chip("a las siete", { vi: "at seven", th: "at seven␞às sete .␞À six heures तूं" }, 2),
-    chip("en cinco minutos", { vi: "in five minutes", th: "in five minutes␞Em cinco minutos.␞Dans cinq minutes." }, 3)
+    chip("Son las …", { vi: "It's … o'clock", th: "It's … o'clock␞São as ...␞Il est … heure(s)" }, 1),
+    chip("a las siete", { vi: "at seven", th: "at seven␞às sete␞à sept heures" }, 2),
+    chip("en cinco minutos", { vi: "in five minutes", th: "in five minutes␞em cinco minutos␞dans cinq minutes" }, 3)
   ],
   grammar: [
     { hanzi: "Son las siete y media.", vi: "It's half past seven.", th: "It's half past seven.␞São sete e meia.␞Il est sept heures et demie.", image: "" },
@@ -107,22 +107,22 @@ export const EN_PACKS: Record<string, StudioPack> = {
   lines: [
     line("Priya", "Wei, ¿cuál es la fecha de hoy?", "", "Wei, what is the date today?", "Wei, what is the date today?␞Wei, qual é a data de hoje?␞Wei, quelle est la date aujourd'hui ?"),
     line("Wei", "Hoy es lunes, tres de mayo.", "", "Today is Monday, the third of May.", "Today is Monday, the third of May.␞Hoje é segunda-feira, 3 de maio.␞C'est lundi, le 3 mai."),
-    line("Priya", "¡Ay, no! Nuestro proyecto es para el próximo viernes.", "", "Oh no! Our project is due next Friday.", "Oh no! Our project is due next Friday.␞O nosso projeto é para a próxima sexta-feira.␞Notre projet est pour vendredi prochain."),
-    line("Wei", "No te preocupes. Tenemos una semana.", "", "Don't worry. We have one week.", "Don't worry. We have one week.␞Não te preocupes, temos uma semana.␞Ne t'inquiète pas, on a une semaine."),
+    line("Priya", "¡Ay, no! Nuestro proyecto es para el próximo viernes.", "", "Oh no! Our project is due next Friday.", "Oh no! Our project is due next Friday.␞Ai, não! Nosso projeto é para a próxima sexta-feira.␞Notre projet est pour vendredi prochain."),
+    line("Wei", "No te preocupes. Tenemos una semana.", "", "Don't worry. We have one week.", "Don't worry. We have one week.␞Não se preocupe, temos uma semana.␞Ne t'inquiète pas, on a une semaine."),
     line("Priya", "Bien. El martes podemos leer sobre el siglo pasado.", "", "OK. On Tuesday, we can read about the last century.", "OK. On Tuesday, we can read about the last century.␞Na terça-feira, podemos ler sobre o século passado.␞Mardi, on peut lire sur le siècle dernier."),
     line("Wei", "Luego podemos escribir el miércoles.", "", "Then we can write on Wednesday.", "Then we can write on Wednesday.␞Depois podemos escrever na quarta-feira.␞Puis on peut écrire mercredi."),
     line("Priya", "Y el jueves revisamos todo.", "", "And on Thursday, we check everything.", "And on Thursday, we check everything.␞E na quinta-feira revisamos tudo.␞Et le jeudi, on va tout vérifier."),
-    line("Wei", "¡Buen plan! Empecemos ahora.", "", "Great plan! Let's start now.", "Great plan! Let's start now.␞Bom plano, vamos começar agora.␞C'est une bonne idée.")
+    line("Wei", "¡Buen plan! Empecemos ahora.", "", "Great plan! Let's start now.", "Great plan! Let's start now.␞Bom plano, vamos começar agora.␞Bon plan ! Commençons maintenant.")
   ],
   chips: [
     chip("¿Cuál es la fecha de hoy?", { vi: "What is the date today?", th: "What is the date today?␞Qual é a data de hoje?␞Quelle est la date d'aujourd'hui ?" }, 0),
     chip("el lunes", { vi: "on Monday", th: "on Monday␞Segunda-feira␞le lundi" }, 1),
-    chip("en mayo", { vi: "in May", th: "in May␞em Maio␞en mai" }, 2),
-    chip("la próxima semana", { vi: "next week", th: "next week␞Na próxima semana.␞la semaine prochaine" }, 3)
+    chip("en mayo", { vi: "in May", th: "in May␞em maio␞en mai" }, 2),
+    chip("la próxima semana", { vi: "next week", th: "next week␞a próxima semana␞la semaine prochaine" }, 3)
   ],
   grammar: [
     { hanzi: "El martes leemos sobre el siglo pasado.", vi: "On Tuesday we read about the last century.", th: "On Tuesday we read about the last century.␞Na terça-feira lemos sobre o século passado.␞Le mardi, on lit sur le siècle dernier.", image: "" },
-    { hanzi: "Mi cumpleaños es en mayo.", vi: "My birthday is in May.", th: "My birthday is in May.␞O meu aniversário é em maio.␞Mon anniversaire est en mai.", image: "" }
+    { hanzi: "Mi cumpleaños es en mayo.", vi: "My birthday is in May.", th: "My birthday is in May.␞Meu aniversário é em maio.␞Mon anniversaire est en mai.", image: "" }
   ],
   arrangeMid: { tokens: ["próximo", "para", "proyecto", "El", "es", "el", "viernes"], answer: "El proyecto es para el próximo viernes", pinyin: "", vi: "The project is due next Friday." },
   arrangeEnd: { tokens: ["una", "Tenemos", "semana"], answer: "Tenemos una semana", pinyin: "", vi: "We have one week." },
@@ -130,18 +130,18 @@ export const EN_PACKS: Record<string, StudioPack> = {
   "l1-06": {
   lines: [
     line("Ms. Garcia", "¡Buenos días, clase! Abran sus libros, por favor.", "", "Good morning, class! Open your books, please.", "Good morning, class! Open your books, please.␞Bom dia, turma, abram os livros, por favor.␞Bonjour, classe, ouvrez vos livres, s'il vous plaît."),
-    line("Ken", "Profesora García, ¿puedo hacer una pregunta?", "", "Ms. Garcia, can I ask a question?", "Ms. Garcia, can I ask a question?␞Professor Garcia, posso fazer-lhe uma pergunta?␞Professeur Garcia, puis-je vous poser une question ?"),
-    line("Ms. Garcia", "Claro, Ken. ¿Qué pasa?", "", "Of course, Ken. What is it?", "Of course, Ken. What is it?␞Claro, Ken. O que se passa?␞Bien sûr, Ken. Qu'est ce qui se passe ?"),
+    line("Ken", "Profesora García, ¿puedo hacer una pregunta?", "", "Ms. Garcia, can I ask a question?", "Ms. Garcia, can I ask a question?␞Professora García, posso fazer uma pergunta?␞Professeur Garcia, puis-je vous poser une question ?"),
+    line("Ms. Garcia", "Claro, Ken. ¿Qué pasa?", "", "Of course, Ken. What is it?", "Of course, Ken. What is it?␞Claro, Ken. O que foi?␞Bien sûr, Ken. Qu'est-ce qu'il y a ?"),
     line("Ken", "¿Qué significa \"aprender\"?", "", "What does \"learn\" mean?", "What does \"learn\" mean?␞O que significa \"aprender\"?␞Que signifie \"apprendre\"?"),
-    line("Ms. Garcia", "¡Buena pregunta! En la escuela aprendemos cosas nuevas.", "", "Good question! We learn new things at school.", "Good question! We learn new things at school.␞Boa pergunta! Na escola aprendemos coisas novas.␞À l'école, on apprend des choses nouvelles."),
-    line("Lily", "Yo aprendo inglés y ciencias. ¡Son mis materias favoritas!", "", "I learn English and science. They are my favorite subjects!", "I learn English and science. They are my favorite subjects!␞Eu aprendo inglês e ciências. São as minhas matérias favoritas!␞J'apprends l'anglais et les sciences. Ce sont mes matières préférées!"),
-    line("Ms. Garcia", "¡Muy bien! Tenemos un examen el viernes.", "", "Great! We have a test on Friday.", "Great! We have a test on Friday.␞Temos um exame na sexta-feira.␞Très bien, nous avons un examen vendredi."),
+    line("Ms. Garcia", "¡Buena pregunta! En la escuela aprendemos cosas nuevas.", "", "Good question! We learn new things at school.", "Good question! We learn new things at school.␞Boa pergunta! Na escola aprendemos coisas novas.␞Bonne question ! À l'école, on apprend des choses nouvelles."),
+    line("Lily", "Yo aprendo inglés y ciencias. ¡Son mis materias favoritas!", "", "I learn English and science. They are my favorite subjects!", "I learn English and science. They are my favorite subjects!␞Eu aprendo inglês e ciências. São minhas matérias favoritas!␞J'apprends l'anglais et les sciences. Ce sont mes matières préférées!"),
+    line("Ms. Garcia", "¡Muy bien! Tenemos un examen el viernes.", "", "Great! We have a test on Friday.", "Great! We have a test on Friday.␞Muito bem! Temos uma prova na sexta-feira.␞Très bien ! Nous avons un contrôle vendredi."),
     line("Ken", "Estudio todos los días. ¡Estoy listo!", "", "I study every day. I'm ready!", "I study every day. I'm ready!␞Estudo todos os dias. Estou pronto!␞J'étudie tous les jours. Je suis prêt !")
   ],
   chips: [
     chip("¿Puedo hacer una pregunta?", { vi: "Can I ask a question?", th: "Can I ask a question?␞Posso fazer uma pergunta?␞Puis-je poser une question ?" }, 0),
     chip("Abran sus libros", { vi: "Open your books", th: "Open your books␞Abram os livros.␞Ouvrez vos livres" }, 1),
-    chip("Estudio …", { vi: "I study …", th: "I study …␞Estudo ...␞J' étudie ..." }, 2),
+    chip("Estudio …", { vi: "I study …", th: "I study …␞Estudo ...␞J'étudie …" }, 2),
     chip("Ella enseña …", { vi: "She teaches …", th: "She teaches …␞Ela ensina ...␞Elle enseigne ..." }, 3)
   ],
   grammar: [
@@ -154,18 +154,18 @@ export const EN_PACKS: Record<string, StudioPack> = {
   "l1-07": {
   lines: [
     line("Nora", "Abuelo, ¿qué es esta caja grande?", "", "Grandpa, what is this big box?", "Grandpa, what is this big box?␞Avô, o que é esta caixa grande?␞Grand-père, c'est quoi cette grosse boîte ?"),
-    line("Grandpa Joe", "Es una caja de cosas viejas. ¡Ábrela!", "", "It's a box of old things. Open it!", "It's a box of old things. Open it!␞É uma caixa de coisas velhas.␞C'est une boîte de vieux trucs. Ouvre-la !"),
-    line("Nora", "¡Guau! Hay una carta y dos fotos.", "", "Wow! There is a letter and two pictures.", "Wow! There is a letter and two pictures.␞Há uma carta e duas fotos.␞Il y a une lettre et deux photos."),
-    line("Grandpa Joe", "Esa carta es de tu abuela.", "", "That letter is from your grandma.", "That letter is from your grandma.␞Essa carta é da tua avó.␞Cette lettre vient de ta grand-mère."),
-    line("Nora", "¿Y qué es esta cosa?", "", "And what is this thing?", "And what is this thing?␞E o que é isto?␞Et c'est quoi cette chose ?"),
-    line("Grandpa Joe", "Es un avión de juguete. Lo hice con papel y madera.", "", "It's a model plane. I made it from paper and wood.", "It's a model plane. I made it from paper and wood.␞É um avião de brinquedo, feito com papel e madeira.␞C'est un avion jouet. Je l'ai fait avec du papier et du bois."),
-    line("Nora", "¿Puedo tenerlo? ¿Un poquito, para jugar?", "", "Can I have it? Just a bit, to play?", "Can I have it? Just a bit, to play?␞Posso ficar com ele, um pouco, para brincar?␞Je peux l'avoir un peu, pour jouer ?"),
-    line("Grandpa Joe", "¡Claro! Todo esto es para ti.", "", "Of course! Everything here is for you.", "Of course! Everything here is for you.␞Claro, tudo isto é para ti.␞Tout ça, c'est pour vous.")
+    line("Grandpa Joe", "Es una caja de cosas viejas. ¡Ábrela!", "", "It's a box of old things. Open it!", "It's a box of old things. Open it!␞É uma caixa de coisas velhas. Abra!␞C'est une boîte de vieux trucs. Ouvre-la !"),
+    line("Nora", "¡Guau! Hay una carta y dos fotos.", "", "Wow! There is a letter and two pictures.", "Wow! There is a letter and two pictures.␞Uau! Tem uma carta e duas fotos.␞Waouh ! Il y a une lettre et deux photos."),
+    line("Grandpa Joe", "Esa carta es de tu abuela.", "", "That letter is from your grandma.", "That letter is from your grandma.␞Essa carta é da sua avó.␞Cette lettre vient de ta grand-mère."),
+    line("Nora", "¿Y qué es esta cosa?", "", "And what is this thing?", "And what is this thing?␞E o que é esta coisa?␞Et c'est quoi cette chose ?"),
+    line("Grandpa Joe", "Es un avión de juguete. Lo hice con papel y madera.", "", "It's a model plane. I made it from paper and wood.", "It's a model plane. I made it from paper and wood.␞É um avião de brinquedo. Eu fiz com papel e madeira.␞C'est un avion en jouet. Je l'ai fabriqué avec du papier et du bois."),
+    line("Nora", "¿Puedo tenerlo? ¿Un poquito, para jugar?", "", "Can I have it? Just for a little while, to play?", "Can I have it? Just for a little while, to play?␞Posso ficar com ele? Só um pouquinho, para brincar?␞Je peux l'avoir ? Juste un peu, pour jouer ?"),
+    line("Grandpa Joe", "¡Claro! Todo esto es para ti.", "", "Of course! Everything here is for you.", "Of course! Everything here is for you.␞Claro! Tudo isto é para você.␞Bien sûr ! Tout ça, c'est pour toi.")
   ],
   chips: [
-    chip("un …", { vi: "a … (masculine)", th: "a … (masculine)␞Um ...␞Une ..." }, 0),
+    chip("un …", { vi: "a … (masculine)", th: "a … (masculine)␞Um ...␞un … (masculin)" }, 0),
     chip("una …", { vi: "a … (feminine)", th: "a … (feminine)␞Uma ...␞Une ..." }, 1),
-    chip("dos …s", { vi: "two …s", th: "two …s␞Dois...␞deux ... s तूं" }, 2),
+    chip("dos …s", { vi: "two …s", th: "two …s␞Dois...␞deux …s" }, 2),
     chip("todo", { vi: "everything", th: "everything␞Tudo␞tout" }, 3)
   ],
   grammar: [
@@ -178,70 +178,70 @@ export const EN_PACKS: Record<string, StudioPack> = {
   "l1-08": {
   lines: [
     line("Dewi", "Ahmad, ¡abre la puerta, por favor!", "", "Ahmad, open the door, please!", "Ahmad, open the door, please!␞Ahmad, abre a porta, por favor!␞Ahmad, ouvre la porte, s'il te plaît !"),
-    line("Ahmad", "¡Vale! Pasa. Pon la caja aquí.", "", "OK! Come in. Put the box here.", "OK! Come in. Put the box here.␞Põe a caixa aqui.␞Allez, passez, mettez la boîte ici."),
-    line("Dewi", "¿Dónde guardamos los libros?", "", "Where do we keep the books?", "Where do we keep the books?␞Onde guardamos os livros?␞Où gardons-nous les livres ?"),
-    line("Ahmad", "En el cuarto pequeño. Yo llevo esa caja.", "", "In the small room. I can hold that box.", "In the small room. I can hold that box.␞No quartozinho.␞Je porte cette boîte."),
+    line("Ahmad", "¡Vale! Pasa. Pon la caja aquí.", "", "OK! Come in. Put the box here.", "OK! Come in. Put the box here.␞Tá bom! Pode entrar. Coloque a caixa aqui.␞D'accord ! Entre. Pose le carton ici."),
+    line("Dewi", "¿Dónde guardamos los libros?", "", "Where do we keep the books?", "Where do we keep the books?␞Onde guardamos os livros?␞Où est-ce qu'on range les livres ?"),
+    line("Ahmad", "En el cuarto pequeño. Yo llevo esa caja.", "", "In the small room. I can hold that box.", "In the small room. I can hold that box.␞No quarto pequeno. Eu levo essa caixa.␞Dans la petite pièce. Je porte ce carton."),
     line("Dewi", "¡Cuidado! ¡No rompas los vasos!", "", "Be careful! Don't break the glasses!", "Be careful! Don't break the glasses!␞Cuidado, não quebre os copos!␞Attention à ne pas casser les verres !"),
-    line("Ahmad", "No te preocupes. Todo está bien.", "", "Don't worry. Everything is OK.", "Don't worry. Everything is OK.␞Não te preocupes, está tudo bem.␞Ne vous inquiétez pas, tout va bien."),
-    line("Dewi", "Vamos a sentarnos a descansar un poco.", "", "Let's sit down and rest a bit.", "Let's sit down and rest a bit.␞Vamos sentar-nos e descansar um pouco.␞Allons nous asseoir et nous reposer un peu."),
-    line("Ahmad", "Buena idea. ¡Ya tenemos nuestra propia casa!", "", "Great idea. Now we have our own home!", "Great idea. Now we have our own home!␞Boa ideia. Já temos a nossa casa!␞C'est une bonne idée. On a notre propre maison !")
+    line("Ahmad", "No te preocupes. Todo está bien.", "", "Don't worry. Everything is OK.", "Don't worry. Everything is OK.␞Não se preocupe. Está tudo bem.␞Ne t'inquiète pas. Tout va bien."),
+    line("Dewi", "Vamos a sentarnos a descansar un poco.", "", "Let's sit down and rest a bit.", "Let's sit down and rest a bit.␞Vamos nos sentar e descansar um pouco.␞Allons nous asseoir et nous reposer un peu."),
+    line("Ahmad", "Buena idea. ¡Ya tenemos nuestra propia casa!", "", "Great idea. Now we have our own home!", "Great idea. Now we have our own home!␞Boa ideia. Já temos a nossa própria casa!␞Bonne idée. On a enfin notre propre maison !")
   ],
   chips: [
-    chip("Abre …", { vi: "Open …", th: "Open …␞Abre ...␞Vous ouvrez ..." }, 0),
-    chip("Pon … aquí", { vi: "Put … here", th: "Put … here␞Põe ... aqui .␞Mets le ... तूं" }, 1),
-    chip("No …", { vi: "Don't …", th: "Don't …␞Não , não ...␞Je ne veux pas ..." }, 2),
-    chip("por favor", { vi: "please", th: "please␞Por favor.␞Je vous en prie." }, 3)
+    chip("Abre …", { vi: "Open …", th: "Open …␞Abre ...␞Ouvre …" }, 0),
+    chip("Pon … aquí", { vi: "Put … here", th: "Put … here␞Coloque … aqui␞Mets … ici" }, 1),
+    chip("No …", { vi: "Don't …", th: "Don't …␞Não …␞Ne … pas" }, 2),
+    chip("por favor", { vi: "please", th: "please␞Por favor.␞s'il te plaît" }, 3)
   ],
   grammar: [
     { hanzi: "Cierra la puerta, por favor.", vi: "Close the door, please.", th: "Close the door, please.␞Feche a porta, por favor.␞Ferme la porte, s'il te plait.", image: "" },
-    { hanzi: "¡No te sientes ahí!", vi: "Don't sit there!", th: "Don't sit there!␞Não te sentes aí!␞Ne t'assois pas là !", image: "" }
+    { hanzi: "¡No te sientes ahí!", vi: "Don't sit there!", th: "Don't sit there!␞Não se sente aí!␞Ne t'assois pas là !", image: "" }
   ],
   arrangeMid: { tokens: ["por", "la", "Abre", "puerta", "favor"], answer: "Abre la puerta por favor", pinyin: "", vi: "Open the door, please." },
   arrangeEnd: { tokens: ["vasos", "rompas", "No", "los"], answer: "No rompas los vasos", pinyin: "", vi: "Don't break the glasses!" },
   },
   "l1-09": {
   lines: [
-    line("Tuấn", "¡Hola! ¿Una mesa para dos? Aquí está el menú.", "", "Hello! A table for two? Here's the menu.", "Hello! A table for two? Here's the menu.␞Olá! Uma mesa para dois? Aqui está o menu.␞Bonjour, une table pour deux. Voici le menu."),
-    line("Jake", "¡Gracias! Guau, hay muchas opciones.", "", "Thanks! Wow, there are so many choices.", "Thanks! Wow, there are so many choices.␞Obrigado! Uau, há muitas opções.␞Il y a plein d'options."),
-    line("Tuấn", "¿Quieren pedir ahora?", "", "Would you like to order now?", "Would you like to order now?␞Querem pedir agora?␞Vous voulez commander maintenant ?"),
-    line("Jake", "Sí. Quisiera una sopa pho con carne, por favor.", "", "Yes. I'd like pho with beef, please.", "Yes. I'd like pho with beef, please.␞Quero uma sopa de pho com carne, por favor.␞Je voudrais une soupe de pho avec du bœuf, s'il vous plaît."),
-    line("Hana", "Yo quisiera pho sin cebolla. Y agua, por favor.", "", "I'd like pho without onions. And some water, please.", "I'd like pho without onions. And some water, please.␞Eu quero pho sem cebola.␞Je voudrais du pho sans oignon et de l'eau, s'il vous plaît."),
-    line("Tuấn", "¡Buena elección! ¿Quieren unos rollitos para compartir?", "", "Good choice! Would you like spring rolls to share?", "Good choice! Would you like spring rolls to share?␞Querem uns rolinhos para partilhar?␞Vous voulez des rouleaux à partager ?"),
-    line("Hana", "¡Sí, por favor! Mmm, esta comida está muy rica.", "", "Yes, please! Mmm, I enjoy this food so much.", "Yes, please! Mmm, I enjoy this food so much.␞Sim, por favor! Mmm, esta comida é muito boa.␞Oui, s'il vous plaît ! Mmm, ce repas est très bon."),
-    line("Jake", "Yo también. ¡Pero ahora estoy muy lleno!", "", "Me too. But now I'm so full!", "Me too. But now I'm so full!␞Eu também. Mas agora estou muito cheio!␞Moi aussi. Mais maintenant je suis trop plein !")
+    line("Tuấn", "¡Hola! ¿Una mesa para dos? Aquí está el menú.", "", "Hello! A table for two? Here's the menu.", "Hello! A table for two? Here's the menu.␞Olá! Uma mesa para dois? Aqui está o menu.␞Bonjour ! Une table pour deux ? Voici le menu."),
+    line("Jake", "¡Gracias! Guau, hay muchas opciones.", "", "Thanks! Wow, there are so many choices.", "Thanks! Wow, there are so many choices.␞Obrigado! Uau, há muitas opções.␞Merci ! Waouh, il y a plein de choix."),
+    line("Tuấn", "¿Quieren pedir ahora?", "", "Would you like to order now?", "Would you like to order now?␞Vocês querem pedir agora?␞Vous voulez commander maintenant ?"),
+    line("Jake", "Sí. Quisiera una sopa pho con carne, por favor.", "", "Yes. I'd like pho with beef, please.", "Yes. I'd like pho with beef, please.␞Sim. Eu gostaria de um pho com carne, por favor.␞Je voudrais une soupe de pho avec du bœuf, s'il vous plaît."),
+    line("Hana", "Yo quisiera pho sin cebolla. Y agua, por favor.", "", "I'd like pho without onions. And some water, please.", "I'd like pho without onions. And some water, please.␞Eu gostaria de pho sem cebola. E água, por favor.␞Je voudrais du pho sans oignon et de l'eau, s'il vous plaît."),
+    line("Tuấn", "¡Buena elección! ¿Quieren unos rollitos para compartir?", "", "Good choice! Would you like spring rolls to share?", "Good choice! Would you like spring rolls to share?␞Ótima escolha! Vocês querem uns rolinhos para dividir?␞Bon choix ! Vous voulez des nems à partager ?"),
+    line("Hana", "¡Sí, por favor! Mmm, esta comida está muy rica.", "", "Yes, please! Mmm, this food is so delicious!", "Yes, please! Mmm, this food is so delicious!␞Sim, por favor! Mmm, esta comida é muito boa.␞Oui, s'il vous plaît ! Mmm, ce repas est très bon."),
+    line("Jake", "Yo también. ¡Pero ahora estoy muy lleno!", "", "Me too. But now I'm so full!", "Me too. But now I'm so full!␞Eu também. Mas agora estou muito cheio!␞Moi aussi. Mais maintenant, je n'ai plus faim du tout !")
   ],
   chips: [
-    chip("Quisiera …", { vi: "I'd like …", th: "I'd like …␞Gostaria de ...␞Je veux ..." }, 0),
-    chip("¿Quieres …?", { vi: "Would you like …?", th: "Would you like …?␞Queres...?␞Vous voulez...?" }, 1),
+    chip("Quisiera …", { vi: "I'd like …", th: "I'd like …␞Gostaria de ...␞Je voudrais …" }, 0),
+    chip("¿Quieres …?", { vi: "Would you like …?", th: "Would you like …?␞Você quer …?␞Tu veux … ?" }, 1),
     chip("con / sin …", { vi: "with / without …", th: "with / without …␞com / sem ...␞avec / sans ..." }, 2),
-    chip("¡Qué rico!", { vi: "How delicious!", th: "How delicious!␞Que rico!␞Que c’est chouette !" }, 3)
+    chip("¡Qué rico!", { vi: "How delicious!", th: "How delicious!␞Que rico!␞Que c'est bon !" }, 3)
   ],
   grammar: [
     { hanzi: "Quisiera agua, por favor.", vi: "I'd like some water, please.", th: "I'd like some water, please.␞Gostaria de água, por favor.␞Je voudrais de l'eau, s'il vous plaît.", image: "" },
-    { hanzi: "¿Quieres un café?", vi: "Would you like a coffee?", th: "Would you like a coffee?␞Queres um café?␞Tu veux du café ?", image: "" }
+    { hanzi: "¿Quieres un café?", vi: "Would you like a coffee?", th: "Would you like a coffee?␞Você quer um café?␞Tu veux du café ?", image: "" }
   ],
   arrangeMid: { tokens: ["con", "una", "Quisiera", "sopa", "carne"], answer: "Quisiera una sopa con carne", pinyin: "", vi: "I'd like a soup with beef." },
   arrangeEnd: { tokens: ["rico", "Qué"], answer: "Qué rico", pinyin: "", vi: "How delicious!" },
   },
   "l1-10": {
   lines: [
-    line("Mr. Tan", "¡Buenos días! Hoy todo está en oferta.", "", "Good morning! Everything is on sale today.", "Good morning! Everything is on sale today.␞Bom dia, hoje tudo está à venda.␞Bonjour, tout est en vente aujourd'hui."),
-    line("Sofia", "¡Genial! ¿Cuánto cuesta esta camiseta azul?", "", "Great! How much is this blue T-shirt?", "Great! How much is this blue T-shirt?␞Óptimo, quanto custa esta camisola azul?␞Combien coûte ce t-shirt bleu ?"),
-    line("Mr. Tan", "Cuesta doce dólares. Pero hoy cuesta diez.", "", "It's twelve dollars. But today it costs ten.", "It's twelve dollars. But today it costs ten.␞Mas hoje custa dez.␞Ça coûte douze dollars, mais aujourd'hui, c'est dix."),
-    line("Sofia", "¡Buen precio! Es para mi hermano.", "", "Good price! It's for my brother.", "Good price! It's for my brother.␞Bom preço, é para o meu irmão.␞C'est pour mon frère."),
-    line("Mr. Tan", "¿Y una gorra? Las gorras son gratis con una camiseta.", "", "And how about a cap? The caps are free with a T-shirt.", "And how about a cap? The caps are free with a T-shirt.␞Os chapéus são grátis com uma camiseta.␞Les casquettes sont gratuites avec un T-shirt."),
-    line("Sofia", "¿De verdad? ¡Gracias! ¿Puedo pagar con tarjeta?", "", "Really? Thank you! Can I pay by card?", "Really? Thank you! Can I pay by card?␞Posso pagar com cartão?␞Je peux payer par carte ?"),
+    line("Mr. Tan", "¡Buenos días! Hoy todo está en oferta.", "", "Good morning! Everything is on sale today.", "Good morning! Everything is on sale today.␞Bom dia! Hoje está tudo em promoção.␞Bonjour ! Aujourd'hui, tout est en promo."),
+    line("Sofia", "¡Genial! ¿Cuánto cuesta esta camiseta azul?", "", "Great! How much is this blue T-shirt?", "Great! How much is this blue T-shirt?␞Que legal! Quanto custa esta camiseta azul?␞Combien coûte ce t-shirt bleu ?"),
+    line("Mr. Tan", "Cuesta doce dólares. Pero hoy cuesta diez.", "", "It's twelve dollars. But today it costs ten.", "It's twelve dollars. But today it costs ten.␞Custa doze dólares. Mas hoje custa dez.␞Il coûte douze dollars. Mais aujourd'hui, il coûte dix dollars."),
+    line("Sofia", "¡Buen precio! Es para mi hermano.", "", "Good price! It's for my brother.", "Good price! It's for my brother.␞Bom preço! É para meu irmão.␞Bon prix ! C'est pour mon frère."),
+    line("Mr. Tan", "¿Y una gorra? Las gorras son gratis con una camiseta.", "", "And how about a cap? The caps are free with a T-shirt.", "And how about a cap? The caps are free with a T-shirt.␞E um boné? Os bonés são grátis com uma camiseta.␞Les casquettes sont gratuites avec un T-shirt."),
+    line("Sofia", "¿De verdad? ¡Gracias! ¿Puedo pagar con tarjeta?", "", "Really? Thank you! Can I pay by card?", "Really? Thank you! Can I pay by card?␞É verdade? Obrigada! Posso pagar com cartão?␞Je peux payer par carte ?"),
     line("Mr. Tan", "Sí, claro. No cobro extra por la tarjeta.", "", "Yes, of course. I don't charge extra for cards.", "Yes, of course. I don't charge extra for cards.␞Sim, claro, não cobro nada extra pelo cartão.␞Oui, bien sûr, je ne prends pas de frais supplémentaires sur la carte."),
-    line("Sofia", "¡Gracias, señor Tan! ¡Hoy ahorré dinero!", "", "Thanks, Mr. Tan! I saved money today!", "Thanks, Mr. Tan! I saved money today!␞Obrigado, Sr. Tan, hoje poupei dinheiro!␞Merci, M. Tan, j'ai économisé de l'argent aujourd'hui !")
+    line("Sofia", "¡Gracias, señor Tan! ¡Hoy ahorré dinero!", "", "Thanks, Mr. Tan! I saved money today!", "Thanks, Mr. Tan! I saved money today!␞Obrigada, senhor Tan! Hoje economizei dinheiro!␞Merci, M. Tan, j'ai économisé de l'argent aujourd'hui !")
   ],
   chips: [
     chip("¿Cuánto cuesta …?", { vi: "How much is …?", th: "How much is …?␞Quanto custa...?␞Combien ça coûte ?" }, 0),
     chip("Cuesta …", { vi: "It costs …", th: "It costs …␞Isso custa ...␞Ça coûte ..." }, 1),
-    chip("con tarjeta", { vi: "by card", th: "by card␞com cartão␞avec carte" }, 2),
-    chip("en oferta", { vi: "on sale", th: "on sale␞em oferta␞à l'offre" }, 3)
+    chip("con tarjeta", { vi: "by card", th: "by card␞com cartão␞par carte" }, 2),
+    chip("en oferta", { vi: "on sale", th: "on sale␞em oferta␞en promo" }, 3)
   ],
   grammar: [
-    { hanzi: "¿Cuánto cuestan las gorras?", vi: "How much are the caps?", th: "How much are the caps?␞Quanto custam os bonés?␞Combien coûtent les chapeaux ?", image: "" },
+    { hanzi: "¿Cuánto cuestan las gorras?", vi: "How much are the caps?", th: "How much are the caps?␞Quanto custam os bonés?␞Combien coûtent les casquettes ?", image: "" },
     { hanzi: "Las camisetas cuestan diez dólares.", vi: "The T-shirts cost ten dollars.", th: "The T-shirts cost ten dollars.␞As camisetas custam dez dólares.␞Les T-shirts coûtent dix dollars.", image: "" }
   ],
   arrangeMid: { tokens: ["camiseta", "cuesta", "Cuánto", "esta"], answer: "Cuánto cuesta esta camiseta", pinyin: "", vi: "How much is this T-shirt?" },
@@ -250,19 +250,19 @@ export const EN_PACKS: Record<string, StudioPack> = {
   "l1-11": {
   lines: [
     line("Ms. Adeyemi", "¡Buenos días! Debes de ser Tom. ¡Bienvenido a la empresa!", "", "Good morning! You must be Tom. Welcome to the company!", "Good morning! You must be Tom. Welcome to the company!␞Bom dia! Você deve ser o Tom. Bem-vindo à empresa!␞Bonjour! Vous devez être Tom. Bienvenue à l'entreprise!"),
-    line("Tom", "¡Gracias! Estoy muy feliz de empezar mi nuevo trabajo.", "", "Thank you! I'm very happy to start my new job.", "Thank you! I'm very happy to start my new job.␞Estou muito feliz por começar o meu novo trabalho.␞Je suis très heureux de commencer mon nouvel emploi."),
-    line("Ms. Adeyemi", "Soy la jefa del equipo. Nuestro personal trabaja aquí.", "", "I'm the team leader. Our staff work here.", "I'm the team leader. Our staff work here.␞Sou a chefe da equipa, o nosso pessoal trabalha aqui.␞Je suis le chef d'équipe, notre personnel travaille ici."),
-    line("Tom", "¿Qué hace el equipo?", "", "What does the team do?", "What does the team do?␞O que faz a equipa?␞Que fait l'équipe ?"),
-    line("Ms. Adeyemi", "Damos servicio a los clientes. Y tenemos un proyecto nuevo.", "", "We provide service to customers. And we have a new project.", "We provide service to customers. And we have a new project.␞Servimos os clientes e temos um novo projeto.␞On sert les clients et on a un nouveau projet."),
-    line("Tom", "¡Genial! ¿Quién dirige el proyecto?", "", "Great! Who leads the project?", "Great! Who leads the project?␞Quem dirige o projeto?␞Qui dirige le projet ?"),
-    line("Ms. Adeyemi", "Yo. ¿Puedes escribir un informe corto el viernes?", "", "I do. Can you write a short report on Friday?", "I do. Can you write a short report on Friday?␞Eu. Podes escrever um breve relatório na sexta-feira?␞Tu peux écrire un petit rapport vendredi ?"),
-    line("Tom", "Sí, claro. ¡Trato hecho!", "", "Yes, of course. It's a deal!", "Yes, of course. It's a deal!␞Sim, claro. Está feito!␞Oui, bien sûr. C'est fait !")
+    line("Tom", "¡Gracias! Estoy muy feliz de empezar mi nuevo trabajo.", "", "Thank you! I'm very happy to start my new job.", "Thank you! I'm very happy to start my new job.␞Obrigado! Estou muito feliz por começar meu novo trabalho.␞Je suis très heureux de commencer mon nouvel emploi."),
+    line("Ms. Adeyemi", "Soy la jefa del equipo. Nuestro personal trabaja aquí.", "", "I'm the team leader. Our staff work here.", "I'm the team leader. Our staff work here.␞Sou a chefe da equipe. Nossa equipe trabalha aqui.␞Je suis la cheffe d'équipe. Notre personnel travaille ici."),
+    line("Tom", "¿Qué hace el equipo?", "", "What does the team do?", "What does the team do?␞O que a equipe faz?␞Que fait l'équipe ?"),
+    line("Ms. Adeyemi", "Damos servicio a los clientes. Y tenemos un proyecto nuevo.", "", "We provide service to customers. And we have a new project.", "We provide service to customers. And we have a new project.␞Nós atendemos os clientes. E temos um projeto novo.␞Nous nous occupons des clients. Et nous avons un nouveau projet."),
+    line("Tom", "¡Genial! ¿Quién dirige el proyecto?", "", "Great! Who leads the project?", "Great! Who leads the project?␞Ótimo! Quem dirige o projeto?␞Qui dirige le projet ?"),
+    line("Ms. Adeyemi", "Yo. ¿Puedes escribir un informe corto el viernes?", "", "I do. Can you write a short report on Friday?", "I do. Can you write a short report on Friday?␞Eu. Você pode escrever um relatório curto na sexta-feira?␞Moi. Tu peux écrire un petit rapport vendredi ?"),
+    line("Tom", "Sí, claro. ¡Trato hecho!", "", "Yes, of course. It's a deal!", "Yes, of course. It's a deal!␞Sim, claro. Combinado!␞Oui, bien sûr. Marché conclu !")
   ],
   chips: [
     chip("¿A qué te dedicas?", { vi: "What do you do?", th: "What do you do?␞Você trabalha com o quê?␞Que fais-tu dans la vie ?" }, 0),
     chip("Trabajo en …", { vi: "I work in …", th: "I work in …␞Trabalho em ...␞Je travaille à ..." }, 1),
     chip("Soy …", { vi: "I'm a …", th: "I'm a …␞Eu sou ...␞Je suis ..." }, 2),
-    chip("¿Puedes …?", { vi: "Can you …?", th: "Can you …?␞Podes...?␞Vous pouvezinsä...??" }, 3)
+    chip("¿Puedes …?", { vi: "Can you …?", th: "Can you …?␞Você pode …?␞Tu peux … ?" }, 3)
   ],
   grammar: [
     { hanzi: "Soy profesora.", vi: "I'm a teacher.", th: "I'm a teacher.␞Eu sou professora.␞Je suis professeur.", image: "" },
@@ -273,18 +273,18 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-12": {
   lines: [
-    line("Lena", "¡Perdón! ¿Es este el camino al tren del mar?", "", "Excuse me! Is this the way to the train to the sea?", "Excuse me! Is this the way to the train to the sea?␞Desculpe, é este o caminho para o comboio do mar?␞Excusez-moi, c'est le chemin du métro ?"),
-    line("Kofi", "Sí. Andén dos, el tren rojo.", "", "Yes, it is. Platform two, the red train.", "Yes, it is. Platform two, the red train.␞Avenida dois, o comboio vermelho.␞Oui, la piste deux, le train rouge."),
-    line("Lena", "¡Gracias! ¿Cuándo sale?", "", "Thank you! When does it leave?", "Thank you! When does it leave?␞Quando é que ele sai?␞Quand est-ce qu'il sort ?"),
-    line("Kofi", "Sale a las nueve. Tienes diez minutos.", "", "It leaves at nine. You have ten minutes.", "It leaves at nine. You have ten minutes.␞Sai às nove, tens dez minutos.␞Il sort à 9 h. Vous avez 10 minutes."),
-    line("Lena", "¡Genial! ¿A qué distancia está el mar?", "", "Great! How far is the sea from here?", "Great! How far is the sea from here?␞Óptimo, a que distância está o mar?␞Quelle distance y a-t-il jusqu'à la mer ?"),
-    line("Kofi", "Está lejos. El tren llega al mar al mediodía.", "", "It's far. The train reaches the sea at noon.", "It's far. The train reaches the sea at noon.␞O comboio chega ao mar ao meio-dia.␞Le train arrive à la mer à midi."),
-    line("Lena", "No conduzco, así que viajo en tren.", "", "I don't drive, so I travel by train.", "I don't drive, so I travel by train.␞Não conduzo, por isso viajo de comboio.␞Je ne conduis pas, donc je voyage en train."),
+    line("Lena", "¡Perdón! ¿Es este el camino al tren del mar?", "", "Excuse me! Is this the way to the train to the sea?", "Excuse me! Is this the way to the train to the sea?␞Com licença! É este o caminho para o trem que vai para o mar?␞Excusez-moi ! C'est par ici pour le train qui va à la mer ?"),
+    line("Kofi", "Sí. Andén dos, el tren rojo.", "", "Yes, it is. Platform two, the red train.", "Yes, it is. Platform two, the red train.␞Sim. Plataforma dois, o trem vermelho.␞Oui. Quai deux, le train rouge."),
+    line("Lena", "¡Gracias! ¿Cuándo sale?", "", "Thank you! When does it leave?", "Thank you! When does it leave?␞Obrigado! Quando ele sai?␞Merci ! Quand est-ce qu'il part ?"),
+    line("Kofi", "Sale a las nueve. Tienes diez minutos.", "", "It leaves at nine. You have ten minutes.", "It leaves at nine. You have ten minutes.␞Sai às nove. Você tem dez minutos.␞Il part à neuf heures. Vous avez dix minutes."),
+    line("Lena", "¡Genial! ¿A qué distancia está el mar?", "", "Great! How far is the sea from here?", "Great! How far is the sea from here?␞Ótimo! A que distância fica o mar?␞Super ! À quelle distance se trouve la mer ?"),
+    line("Kofi", "Está lejos. El tren llega al mar al mediodía.", "", "It's far. The train reaches the sea at noon.", "It's far. The train reaches the sea at noon.␞Fica longe. O trem chega ao mar ao meio-dia.␞Le train arrive à la mer à midi."),
+    line("Lena", "No conduzco, así que viajo en tren.", "", "I don't drive, so I travel by train.", "I don't drive, so I travel by train.␞Eu não dirijo, por isso viajo de trem.␞Je ne conduis pas, donc je voyage en train."),
     line("Kofi", "¡Buena elección! ¡Buen viaje!", "", "Good choice! Have a nice trip!", "Good choice! Have a nice trip!␞Boa escolha, boa viagem!␞Bon choix et bon voyage !")
   ],
   chips: [
-    chip("¿Cuándo sale …?", { vi: "When does … leave?", th: "When does … leave?␞Quando sai...?␞Quand est-ce qu'il est sorti ?" }, 0),
-    chip("Voy en …", { vi: "I go by …", th: "I go by …␞Eu vou em ...␞Je vais dans ..." }, 1),
+    chip("¿Cuándo sale …?", { vi: "When does … leave?", th: "When does … leave?␞Quando sai...?␞Quand est-ce que … part ?" }, 0),
+    chip("Voy en …", { vi: "I go by …", th: "I go by …␞Vou de …␞Je vais en …" }, 1),
     chip("Está lejos / cerca", { vi: "It's far / near", th: "It's far / near␞Está longe / perto␞Il est loin / près" }, 2),
     chip("¡Buen viaje!", { vi: "Have a nice trip!", th: "Have a nice trip!␞Boa viagem!␞Bon voyage !" }, 3)
   ],
@@ -299,18 +299,18 @@ export const EN_PACKS: Record<string, StudioPack> = {
   lines: [
     line("Yuki", "¡Perdón! ¿Dónde está la biblioteca pública?", "", "Excuse me! Where is the public library?", "Excuse me! Where is the public library?␞Desculpe, onde fica a biblioteca pública?␞Excusez-moi, où est la bibliothèque publique ?"),
     line("Carlos", "Está en el centro. No está lejos.", "", "It's in the city center. It's not far.", "It's in the city center. It's not far.␞Está no centro, não está longe.␞C'est au centre, pas loin."),
-    line("Yuki", "Tengo un mapa, pero no encuentro el lugar.", "", "I have a map, but I can't find the place.", "I have a map, but I can't find the place.␞Tenho um mapa, mas não consigo encontrar o local.␞J'ai une carte, mais je ne trouve pas l'endroit."),
-    line("Carlos", "Mira, estamos aquí. La biblioteca está allí.", "", "Look, we are here. The library is there.", "Look, we are here. The library is there.␞Olha, estamos aqui. A biblioteca está ali.␞La bibliothèque est là-bas."),
-    line("Yuki", "¿Está al lado de la fuente?", "", "Is it next to the fountain?", "Is it next to the fountain?␞Está ao lado da fonte?␞Il est près de la fontaine ?"),
-    line("Carlos", "¡Sí! Está enfrente del café, en la calle Verde.", "", "Yes! It's opposite the café, on Green Street.", "Yes! It's opposite the café, on Green Street.␞Está em frente ao café, na Rua Verde.␞Il est en face du café, rue Verte."),
-    line("Yuki", "¡Gracias! ¿Eres de aquí?", "", "Thank you! Are you a local?", "Thank you! Are you a local?␞Obrigado, é daqui?␞Vous êtes d'ici ?"),
-    line("Carlos", "Sí, vivo aquí. ¡Disfruta la ciudad!", "", "Yes, I live here. Enjoy the city!", "Yes, I live here. Enjoy the city!␞Sim, eu vivo aqui. Desfrute da cidade!␞Oui, j'habite ici. Profite de la ville !")
+    line("Yuki", "Tengo un mapa, pero no encuentro el lugar.", "", "I have a map, but I can't find the place.", "I have a map, but I can't find the place.␞Tenho um mapa, mas não consigo encontrar o lugar.␞J'ai une carte, mais je ne trouve pas l'endroit."),
+    line("Carlos", "Mira, estamos aquí. La biblioteca está allí.", "", "Look, we are here. The library is there.", "Look, we are here. The library is there.␞Olha, estamos aqui. A biblioteca está ali.␞Regarde, nous sommes ici. La bibliothèque est là-bas."),
+    line("Yuki", "¿Está al lado de la fuente?", "", "Is it next to the fountain?", "Is it next to the fountain?␞Está ao lado da fonte?␞Elle est à côté de la fontaine ?"),
+    line("Carlos", "¡Sí! Está enfrente del café, en la calle Verde.", "", "Yes! It's opposite the café, on Green Street.", "Yes! It's opposite the café, on Green Street.␞Sim! Fica em frente ao café, na Rua Verde.␞Oui ! Elle est en face du café, rue Verte."),
+    line("Yuki", "¡Gracias! ¿Eres de aquí?", "", "Thank you! Are you a local?", "Thank you! Are you a local?␞Obrigado! Você é daqui?␞Merci ! Tu es d'ici ?"),
+    line("Carlos", "Sí, vivo aquí. ¡Disfruta la ciudad!", "", "Yes, I live here. Enjoy the city!", "Yes, I live here. Enjoy the city!␞Sim, eu moro aqui. Aproveite a cidade!␞Oui, j'habite ici. Profite de la ville !")
   ],
   chips: [
     chip("¿Dónde está …?", { vi: "Where is …?", th: "Where is …?␞Onde está...?␞Où est ...?" }, 0),
-    chip("Está al lado de …", { vi: "It's next to …", th: "It's next to …␞Está ao lado de ...␞Il est à côté de ..." }, 1),
+    chip("Está al lado de …", { vi: "It's next to …", th: "It's next to …␞Está ao lado de ...␞Elle est à côté de …" }, 1),
     chip("enfrente de …", { vi: "opposite …", th: "opposite …␞Em frente ao ...␞En face de ..." }, 2),
-    chip("en la calle …", { vi: "on … Street", th: "on … Street␞na rua ...␞dans la rue ..." }, 3)
+    chip("en la calle …", { vi: "on … Street", th: "on … Street␞na rua ...␞dans la rue …" }, 3)
   ],
   grammar: [
     { hanzi: "La biblioteca está al lado de la plaza.", vi: "The library is next to the square.", th: "The library is next to the square.␞A biblioteca fica ao lado da praça.␞La bibliothèque est à côté de la place.", image: "" },
@@ -321,19 +321,19 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-14": {
   lines: [
-    line("Coach Amani", "¡Buenos días a todos! Párense en sus tapetes, por favor.", "", "Good morning, everyone! Please stand on your mats.", "Good morning, everyone! Please stand on your mats.␞Bom dia a todos, para os seus tapetes, por favor.␞Bonjour à tous, placez-vous sur vos tapis s'il vous plaît."),
-    line("Mei", "¡Buenos días, entrenadora! Estoy lista.", "", "Good morning, Coach! I'm ready.", "Good morning, Coach! I'm ready.␞Bom dia, treinadora, estou pronta.␞Je suis prête."),
-    line("Coach Amani", "Levanten las manos y miren el cielo.", "", "Raise your hands and look at the sky.", "Raise your hands and look at the sky.␞Levantem as mãos e olhem para o céu.␞Levez vos mains et regardez le ciel."),
+    line("Coach Amani", "¡Buenos días a todos! Párense en sus tapetes, por favor.", "", "Good morning, everyone! Please stand on your mats.", "Good morning, everyone! Please stand on your mats.␞Bom dia a todos! Fiquem em pé nos seus tapetes, por favor.␞Bonjour à tous ! Placez-vous sur vos tapis, s'il vous plaît."),
+    line("Mei", "¡Buenos días, entrenadora! Estoy lista.", "", "Good morning, Coach! I'm ready.", "Good morning, Coach! I'm ready.␞Bom dia, treinadora, estou pronta.␞Bonjour, coach ! Je suis prête."),
+    line("Coach Amani", "Levanten las manos y miren el cielo.", "", "Raise your hands and look at the sky.", "Raise your hands and look at the sky.␞Levantem as mãos e olhem para o céu.␞Levez les mains et regardez le ciel."),
     line("Mei", "¡El cielo está muy azul! Puedo ver un pájaro.", "", "The sky is so blue! I can see a bird.", "The sky is so blue! I can see a bird.␞O céu está muito azul! Posso ver um pássaro.␞Le ciel est très bleu ! Je peux voir un oiseau."),
-    line("Coach Amani", "Ahora párense en un pie. ¿Pueden hacerlo?", "", "Now stand on one foot. Can you do it?", "Now stand on one foot. Can you do it?␞Agora, fiquem de pé. Podem fazê-lo?␞Maintenant, mettez-vous debout sur un pied. Vous pouvez le faire ?"),
-    line("Mei", "¡Ay, no! Mi cuerpo todavía no es fuerte.", "", "Oh no! My body is not strong yet.", "Oh no! My body is not strong yet.␞O meu corpo ainda não está forte.␞Mon corps n'est pas encore assez fort."),
-    line("Coach Amani", "No te preocupes. Acuéstate y cierra los ojos.", "", "Don't worry. Lie down and close your eyes.", "Don't worry. Lie down and close your eyes.␞Não te preocupes, deita-te e fecha os olhos.␞Ne t'inquiète pas, couche-toi et ferme les yeux."),
-    line("Mei", "Oigo los pájaros. ¡Me siento genial!", "", "I can hear the birds. I feel great!", "I can hear the birds. I feel great!␞Ouço os pássaros. Sinto-me óptimo!␞J'entends les oiseaux. Je me sens bien !")
+    line("Coach Amani", "Ahora párense en un pie. ¿Pueden hacerlo?", "", "Now stand on one foot. Can you do it?", "Now stand on one foot. Can you do it?␞Agora fiquem em pé num pé só. Vocês conseguem?␞Maintenant, tenez-vous sur un pied. Vous y arrivez ?"),
+    line("Mei", "¡Ay, no! Mi cuerpo todavía no es fuerte.", "", "Oh no! My body is not strong yet.", "Oh no! My body is not strong yet.␞Ai, não! Meu corpo ainda não está forte.␞Mon corps n'est pas encore assez fort."),
+    line("Coach Amani", "No te preocupes. Acuéstate y cierra los ojos.", "", "Don't worry. Lie down and close your eyes.", "Don't worry. Lie down and close your eyes.␞Não se preocupe. Deite-se e feche os olhos.␞Ne t'inquiète pas, couche-toi et ferme les yeux."),
+    line("Mei", "Oigo los pájaros. ¡Me siento genial!", "", "I can hear the birds. I feel great!", "I can hear the birds. I feel great!␞Ouço os pássaros. Estou me sentindo ótimo!␞J'entends les oiseaux. Je me sens super bien !")
   ],
   chips: [
-    chip("Levanta …", { vi: "Raise …", th: "Raise …␞Levanta-te ...␞Levez-vous !" }, 0),
+    chip("Levanta …", { vi: "Raise …", th: "Raise …␞Levante …␞Lève …" }, 0),
     chip("Cierra los ojos", { vi: "Close your eyes", th: "Close your eyes␞Fecha os olhos.␞Ferme les yeux" }, 1),
-    chip("Tengo …", { vi: "I have …", th: "I have …␞Eu tenho ...␞Je suis ..." }, 2),
+    chip("Tengo …", { vi: "I have …", th: "I have …␞Eu tenho ...␞J'ai …" }, 2),
     chip("Me siento …", { vi: "I feel …", th: "I feel …␞Sinto-me ...␞Je me sens ..." }, 3)
   ],
   grammar: [
@@ -345,44 +345,44 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-15": {
   lines: [
-    line("Dr. Patel", "Buenos días, señor Lee. ¿Qué le pasa?", "", "Good morning, Mr. Lee. What's the matter?", "Good morning, Mr. Lee. What's the matter?␞Bom dia, Sr. Lee. O que se passa?␞Bonjour, M. Lee. Quel est votre problème ?"),
+    line("Dr. Patel", "Buenos días, señor Lee. ¿Qué le pasa?", "", "Good morning, Mr. Lee. What's the matter?", "Good morning, Mr. Lee. What's the matter?␞Bom dia, senhor Lee. O que o senhor tem?␞Bonjour, monsieur Lee. Qu'est-ce qui ne va pas ?"),
     line("Mr. Lee", "No me siento bien. Tengo mucha tos.", "", "I don't feel well. I have a bad cough.", "I don't feel well. I have a bad cough.␞Não me sinto bem, tenho uma tosse muito forte.␞Je ne me sens pas bien. J'ai une forte toux."),
-    line("Dr. Patel", "Voy a revisarlo. Respire hondo, por favor.", "", "Let me check. Please breathe in.", "Let me check. Please breathe in.␞Respira fundo, por favor.␞Je vais vérifier."),
-    line("Mr. Lee", "¿Es un problema grave, doctora?", "", "Is it a big problem, doctor?", "Is it a big problem, doctor?␞É um problema grave, doutor?␞C'est un problème sérieux, docteur ?"),
-    line("Dr. Patel", "No, usted está bien. Solo es un resfriado.", "", "No, your condition is fine. It's just a cold.", "No, your condition is fine. It's just a cold.␞Não, você está bem, é só uma constipação.␞C'est juste un rhume."),
-    line("Mr. Lee", "¡Qué bien! ¿Qué debo hacer?", "", "Good! What should I do?", "Good! What should I do?␞Que devo fazer?␞Que dois-je faire ?"),
-    line("Dr. Patel", "Debe descansar y beber agua caliente. No debe salir con frío.", "", "You should rest and drink warm water. You shouldn't go out in the cold.", "You should rest and drink warm water. You shouldn't go out in the cold.␞Tem de descansar e beber água quente.␞Vous devez vous reposer et boire de l'eau chaude."),
-    line("Mr. Lee", "Gracias, doctora. ¡Usted me cuida muy bien!", "", "Thank you, doctor. You take good care of me!", "Thank you, doctor. You take good care of me!␞Obrigado, doutor. Você cuida muito bem de mim!␞Merci, docteur. Vous m'avez bien soigné.")
+    line("Dr. Patel", "Voy a revisarlo. Respire hondo, por favor.", "", "Let me check. Please breathe in.", "Let me check. Please breathe in.␞Vou examinar o senhor. Respire fundo, por favor.␞Je vais vous examiner. Respirez profondément, s'il vous plaît."),
+    line("Mr. Lee", "¿Es un problema grave, doctora?", "", "Is it a big problem, doctor?", "Is it a big problem, doctor?␞É um problema grave, doutora?␞C'est un problème sérieux, docteur ?"),
+    line("Dr. Patel", "No, usted está bien. Solo es un resfriado.", "", "No, you're fine. It's just a cold.", "No, you're fine. It's just a cold.␞Não, o senhor está bem. É só um resfriado.␞Non, tout va bien. C'est juste un rhume."),
+    line("Mr. Lee", "¡Qué bien! ¿Qué debo hacer?", "", "Good! What should I do?", "Good! What should I do?␞Que bom! O que eu devo fazer?␞Que dois-je faire ?"),
+    line("Dr. Patel", "Debe descansar y beber agua caliente. No debe salir con frío.", "", "You should rest and drink warm water. You shouldn't go out in the cold.", "You should rest and drink warm water. You shouldn't go out in the cold.␞O senhor deve descansar e beber água morna. Não deve sair no frio.␞Vous devez vous reposer et boire de l'eau chaude. Vous ne devez pas sortir dans le froid."),
+    line("Mr. Lee", "Gracias, doctora. ¡Usted me cuida muy bien!", "", "Thank you, doctor. You take good care of me!", "Thank you, doctor. You take good care of me!␞Obrigado, doutora. A senhora cuida muito bem de mim!␞Merci, docteure. Vous prenez très bien soin de moi !")
   ],
   chips: [
-    chip("¿Qué le pasa?", { vi: "What's the matter?", th: "What's the matter?␞O que se passa com ele?␞Qu'est-ce qui ne va pas avec lui ?" }, 0),
-    chip("Me duele …", { vi: "My … hurts", th: "My … hurts␞Dói-me ...␞Ça me fait mal ..." }, 1),
-    chip("Tengo …", { vi: "I have …", th: "I have …␞Eu tenho ...␞Je suis ..." }, 2),
+    chip("¿Qué le pasa?", { vi: "What's the matter?", th: "What's the matter?␞O que você tem?␞Qu'est-ce qui ne va pas ?" }, 0),
+    chip("Me duele …", { vi: "My … hurts", th: "My … hurts␞Meu/minha … dói␞J'ai mal à …" }, 1),
+    chip("Tengo …", { vi: "I have …", th: "I have …␞Eu tenho ...␞J'ai …" }, 2),
     chip("Debe …", { vi: "You should …", th: "You should …␞Tem de ...␞Vous devez ..." }, 3)
   ],
   grammar: [
-    { hanzi: "Me duelen las piernas.", vi: "My legs hurt.", th: "My legs hurt.␞As pernas doem-me.␞Mes jambes me font mal.", image: "" },
-    { hanzi: "Deberías tomar agua.", vi: "You should drink water.", th: "You should drink water.␞Devias beber água.␞Tu devrais boire de l'eau.", image: "" }
+    { hanzi: "Me duelen las piernas.", vi: "My legs hurt.", th: "My legs hurt.␞Minhas pernas doem.␞Mes jambes me font mal.", image: "" },
+    { hanzi: "Deberías tomar agua.", vi: "You should drink water.", th: "You should drink water.␞Você deveria beber água.␞Tu devrais boire de l'eau.", image: "" }
   ],
   arrangeMid: { tokens: ["garganta", "duele", "Me", "la"], answer: "Me duele la garganta", pinyin: "", vi: "My throat hurts." },
   arrangeEnd: { tokens: ["resfriado", "es", "Solo", "un"], answer: "Solo es un resfriado", pinyin: "", vi: "It's just a cold." },
   },
   "l1-16": {
   lines: [
-    line("Chloe", "¡Sorpresa! ¡Feliz cumpleaños, Malik!", "", "Surprise! Happy birthday, Malik!", "Surprise! Happy birthday, Malik!␞Feliz aniversário, Malik!␞Une surprise, bonne fête, Malik !"),
-    line("Malik", "¡Guau! ¡No esperaba una fiesta!", "", "Wow! I didn't expect a party!", "Wow! I didn't expect a party!␞Não estava à espera de uma festa!␞Je ne m'attendais pas à une fête !"),
-    line("Chloe", "Esta mañana parecías bastante triste.", "", "You seemed quite sad this morning.", "You seemed quite sad this morning.␞Esta manhã parecias bastante triste.␞Vous aviez l'air plutôt triste ce matin."),
+    line("Chloe", "¡Sorpresa! ¡Feliz cumpleaños, Malik!", "", "Surprise! Happy birthday, Malik!", "Surprise! Happy birthday, Malik!␞Surpresa! Feliz aniversário, Malik!␞Surprise ! Joyeux anniversaire, Malik !"),
+    line("Malik", "¡Guau! ¡No esperaba una fiesta!", "", "Wow! I didn't expect a party!", "Wow! I didn't expect a party!␞Uau! Eu não esperava uma festa!␞Waouh ! Je ne m'attendais pas à une fête !"),
+    line("Chloe", "Esta mañana parecías bastante triste.", "", "You seemed quite sad this morning.", "You seemed quite sad this morning.␞Esta manhã você parecia bem triste.␞Ce matin, tu avais l'air plutôt triste."),
     line("Malik", "Estaba cansado. ¡Pero ahora estoy muy feliz!", "", "I was tired. But now I feel very happy!", "I was tired. But now I feel very happy!␞Estava cansado. Mas agora estou muito feliz!␞J'étais fatigué. Mais maintenant je suis très heureux!"),
-    line("Chloe", "Esto es para ti. Espero que te guste.", "", "This is for you. I hope you like it.", "This is for you. I hope you like it.␞Isto é para ti, espero que gostes.␞C'est pour toi, j'espère que tu l'aimes."),
-    line("Malik", "¡Un reloj nuevo! Es muy especial. ¡Gracias!", "", "A new watch! It's very special. Thank you!", "A new watch! It's very special. Thank you!␞Um relógio novo, é muito especial.␞Une montre neuve, c'est très spécial."),
-    line("Chloe", "¡Ahora necesitas pedir un deseo!", "", "Now you need to make a wish!", "Now you need to make a wish!␞Agora precisas de fazer um desejo!␞Maintenant, vous devez faire un vœu !"),
-    line("Malik", "Quiero tener un gran año con mis amigos.", "", "I want to have a great year with my friends.", "I want to have a great year with my friends.␞Quero ter um grande ano com os meus amigos.␞Je veux avoir une grande année avec mes amis.")
+    line("Chloe", "Esto es para ti. Espero que te guste.", "", "This is for you. I hope you like it.", "This is for you. I hope you like it.␞Isto é para você. Espero que você goste.␞C'est pour toi, j'espère que tu l'aimes."),
+    line("Malik", "¡Un reloj nuevo! Es muy especial. ¡Gracias!", "", "A new watch! It's very special. Thank you!", "A new watch! It's very special. Thank you!␞Um relógio novo! É muito especial. Obrigado!␞Une nouvelle montre ! C'est très spécial. Merci !"),
+    line("Chloe", "¡Ahora necesitas pedir un deseo!", "", "Now you need to make a wish!", "Now you need to make a wish!␞Agora você precisa fazer um pedido!␞Maintenant, tu dois faire un vœu !"),
+    line("Malik", "Quiero tener un gran año con mis amigos.", "", "I want to have a great year with my friends.", "I want to have a great year with my friends.␞Quero ter um ótimo ano com meus amigos.␞Je veux passer une super année avec mes amis.")
   ],
   chips: [
     chip("¿Cómo te sientes?", { vi: "How do you feel?", th: "How do you feel?␞Como você está se sentindo?␞Comment te sens-tu ?" }, 0),
     chip("Estoy …", { vi: "I'm … (feeling)", th: "I'm … (feeling)␞Estou ...␞Je suis ..." }, 1),
-    chip("Espero que …", { vi: "I hope …", th: "I hope …␞Espero que ...␞J , j ' espère que ..." }, 2),
-    chip("Necesito …", { vi: "I need …", th: "I need …␞Preciso de ...␞J'ai besoin besoin de ..." }, 3)
+    chip("Espero que …", { vi: "I hope …", th: "I hope …␞Espero que ...␞J'espère que …" }, 2),
+    chip("Necesito …", { vi: "I need …", th: "I need …␞Preciso de ...␞J'ai besoin de …" }, 3)
   ],
   grammar: [
     { hanzi: "Estoy muy feliz hoy.", vi: "I'm very happy today.", th: "I'm very happy today.␞Estou muito feliz hoje.␞Je suis très heureux aujourd'hui.", image: "" },
@@ -393,20 +393,20 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-17": {
   lines: [
-    line("Grace", "¿Qué piensas de este cuadro?", "", "What do you think of this painting?", "What do you think of this painting?␞O que achas deste quadro?␞Que pensez-vous de cette peinture ?"),
-    line("Daniel", "No sé. ¿Qué significa?", "", "I don't know. What does it mean?", "I don't know. What does it mean?␞Não sei. O que significa?␞Je ne sais pas."),
-    line("Grace", "Creo que es sobre el mar. Mira las líneas azules.", "", "I believe it's about the sea. Look at the blue lines.", "I believe it's about the sea. Look at the blue lines.␞Acho que é sobre o mar. Olha para as linhas azuis.␞Je pense que c'est au-dessus de la mer."),
-    line("Daniel", "Ah, ya entiendo. Es una buena idea.", "", "Oh, I see your point. That's a good idea.", "Oh, I see your point. That's a good idea.␞Já percebi, é uma boa ideia.␞Je vois, c'est une bonne idée."),
+    line("Grace", "¿Qué piensas de este cuadro?", "", "What do you think of this painting?", "What do you think of this painting?␞O que você acha deste quadro?␞Qu'est-ce que tu penses de ce tableau ?"),
+    line("Daniel", "No sé. ¿Qué significa?", "", "I don't know. What does it mean?", "I don't know. What does it mean?␞Não sei. O que significa?␞Je ne sais pas. Qu'est-ce que ça veut dire ?"),
+    line("Grace", "Creo que es sobre el mar. Mira las líneas azules.", "", "I believe it's about the sea. Look at the blue lines.", "I believe it's about the sea. Look at the blue lines.␞Acho que é sobre o mar. Olha para as linhas azuis.␞Je crois que ça parle de la mer. Regarde les lignes bleues."),
+    line("Daniel", "Ah, ya entiendo. Es una buena idea.", "", "Oh, I see your point. That's a good idea.", "Oh, I see your point. That's a good idea.␞Ah, agora entendi. É uma boa ideia.␞Ah, je comprends. C'est une bonne idée."),
     line("Grace", "De hecho, el artista vivía cerca del mar.", "", "In fact, the artist lived near the sea.", "In fact, the artist lived near the sea.␞Na verdade, o artista vivia perto do mar.␞En fait, l'artiste vivait près de la mer."),
-    line("Daniel", "¿De verdad? No lo sabía.", "", "Really? I didn't realize that.", "Really? I didn't realize that.␞Não sabia.␞Je ne le savais pas."),
-    line("Grace", "¿Recuerdas el nombre del artista?", "", "Do you remember the name of the artist?", "Do you remember the name of the artist?␞Lembras-te do nome do artista?␞Vous souvenez-vous du nom de l'artiste ?"),
+    line("Daniel", "¿De verdad? No lo sabía.", "", "Really? I didn't realize that.", "Really? I didn't realize that.␞Sério? Eu não sabia.␞Ah bon ? Je ne le savais pas."),
+    line("Grace", "¿Recuerdas el nombre del artista?", "", "Do you remember the name of the artist?", "Do you remember the name of the artist?␞Você lembra o nome do artista?␞Tu te souviens du nom de l'artiste ?"),
     line("Daniel", "No, pero estoy de acuerdo. ¡Es una vista muy bonita!", "", "No, but I agree. It's a beautiful view!", "No, but I agree. It's a beautiful view!␞Não, mas concordo. É uma vista muito bonita!␞Non, mais je suis d'accord. C'est une très belle vue !")
   ],
   chips: [
-    chip("¿Qué piensas de …?", { vi: "What do you think of …?", th: "What do you think of …?␞O que achas de...?␞Vous en pensez quoi ?" }, 0),
+    chip("¿Qué piensas de …?", { vi: "What do you think of …?", th: "What do you think of …?␞O que você acha de …?␞Qu'est-ce que tu penses de … ?" }, 0),
     chip("Creo que …", { vi: "I believe …", th: "I believe …␞Acho que ...␞Je crois que ..." }, 1),
     chip("Estoy de acuerdo", { vi: "I agree", th: "I agree␞Eu concordo.␞Je suis d'accord." }, 2),
-    chip("No lo sé", { vi: "I don't know", th: "I don't know␞Eu não sei.␞Je le sais तूं" }, 3)
+    chip("No lo sé", { vi: "I don't know", th: "I don't know␞Eu não sei.␞Je ne sais pas." }, 3)
   ],
   grammar: [
     { hanzi: "Pienso que es una buena idea.", vi: "I think it's a good idea.", th: "I think it's a good idea.␞Acho que é uma boa ideia.␞Je pense que c'est une bonne idée.", image: "" },
@@ -417,24 +417,24 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-18": {
   lines: [
-    line("Ravi", "¡Hola a todos! Hoy hablo con Isabel.", "", "Hello, everyone! Today I'm talking to Isabel.", "Hello, everyone! Today I'm talking to Isabel.␞Hoje vou falar com a Isabel.␞Je vais parler à Isabelle aujourd'hui."),
-    line("Isabel", "¡Hola! Por favor, llámame Izzy.", "", "Hi! Please call me Izzy.", "Hi! Please call me Izzy.␞Por favor, chame-me Izzy.␞Je vous en prie, appelez-moi Izzy."),
-    line("Ravi", "Izzy, ¿cuántos idiomas hablas?", "", "Izzy, how many languages do you speak?", "Izzy, how many languages do you speak?␞Izzy, quantas línguas falas?␞Izzy, combien de langues parles-tu ?"),
+    line("Ravi", "¡Hola a todos! Hoy hablo con Isabel.", "", "Hello, everyone! Today I'm talking to Isabel.", "Hello, everyone! Today I'm talking to Isabel.␞Olá a todos! Hoje vou conversar com a Isabel.␞Bonjour à tous ! Aujourd'hui, je parle avec Isabel."),
+    line("Isabel", "¡Hola! Por favor, llámame Izzy.", "", "Hi! Please call me Izzy.", "Hi! Please call me Izzy.␞Oi! Por favor, me chame de Izzy.␞Salut ! S'il te plaît, appelle-moi Izzy."),
+    line("Ravi", "Izzy, ¿cuántos idiomas hablas?", "", "Izzy, how many languages do you speak?", "Izzy, how many languages do you speak?␞Izzy, quantas línguas você fala?␞Izzy, combien de langues parles-tu ?"),
     line("Isabel", "Hablo tres: tagalo, inglés y un poco de español.", "", "I speak three: Tagalog, English and a little Spanish.", "I speak three: Tagalog, English and a little Spanish.␞Eu falo três: tagalo, inglês e um pouco de espanhol.␞Je parle trois langues: tagalo, anglais et un peu d'espagnol."),
-    line("Ravi", "¡Guau! ¿Puedes decirnos una palabra en tagalo?", "", "Wow! Can you tell us a word in Tagalog?", "Wow! Can you tell us a word in Tagalog?␞Podes dizer-nos uma palavra em tagalo?␞Pouvez-vous nous dire un mot en tagalo ?"),
+    line("Ravi", "¡Guau! ¿Puedes decirnos una palabra en tagalo?", "", "Wow! Can you tell us a word in Tagalog?", "Wow! Can you tell us a word in Tagalog?␞Uau! Você pode nos dizer uma palavra em tagalo?␞Waouh ! Tu peux nous dire un mot en tagalog ?"),
     line("Isabel", "¡Sí! \"Salamat\". Significa gracias.", "", "Yes! \"Salamat.\" It means thank you.", "Yes! \"Salamat.\" It means thank you.␞Sim! \"Salamat\". Significa obrigado.␞Oui ! \"Salamat\". Ça veut dire merci."),
     line("Ravi", "Gracias por explicar. ¡Todos, escuchen y repitan conmigo!", "", "Thank you for explaining. Everyone, listen and say it with me!", "Thank you for explaining. Everyone, listen and say it with me!␞Obrigado pela explicação. Todos, ouçam e repitam comigo!␞Merci d'avoir expliqué. Tout le monde, écoutez et répétez avec moi !"),
-    line("Isabel", "¡Salamat a todos! Gracias por escuchar.", "", "Salamat, everyone! Thank you for listening.", "Salamat, everyone! Thank you for listening.␞Obrigada por ouvir.␞Merci de m'avoir écouté.")
+    line("Isabel", "¡Salamat a todos! Gracias por escuchar.", "", "Salamat, everyone! Thank you for listening.", "Salamat, everyone! Thank you for listening.␞Salamat a todos! Obrigada por ouvirem.␞Salamat à tous ! Merci de nous avoir écoutés.")
   ],
   chips: [
-    chip("¿Cuántos idiomas hablas?", { vi: "How many languages do you speak?", th: "How many languages do you speak?␞Quantas línguas você fala?␞Combien de langues parlez-vous ?" }, 0),
-    chip("Hablo …", { vi: "I speak …", th: "I speak …␞Estou a falar ...␞Je parle ..." }, 1),
-    chip("¿Qué significa …?", { vi: "What does … mean?", th: "What does … mean?␞O que significa...?␞Qu'est ce que cela signifie ?" }, 2),
+    chip("¿Cuántos idiomas hablas?", { vi: "How many languages do you speak?", th: "How many languages do you speak?␞Quantas línguas você fala?␞Combien de langues parles-tu ?" }, 0),
+    chip("Hablo …", { vi: "I speak …", th: "I speak …␞Eu falo …␞Je parle ..." }, 1),
+    chip("¿Qué significa …?", { vi: "What does … mean?", th: "What does … mean?␞O que significa...?␞Qu'est-ce que … veut dire ?" }, 2),
     chip("Gracias por …", { vi: "Thank you for …", th: "Thank you for …␞Obrigado por ...␞Merci pour ..." }, 3)
   ],
   grammar: [
-    { hanzi: "Hablo con mi amiga.", vi: "I'm talking with my friend.", th: "I'm talking with my friend.␞Estou a falar com a minha amiga.␞Je parle à ma copine.", image: "" },
-    { hanzi: "Le digo la respuesta.", vi: "I tell him the answer.", th: "I tell him the answer.␞Eu digo-lhe a resposta.␞Je vais vous donner la réponse.", image: "" }
+    { hanzi: "Hablo con mi amiga.", vi: "I'm talking with my friend.", th: "I'm talking with my friend.␞Estou conversando com minha amiga.␞Je parle avec mon amie.", image: "" },
+    { hanzi: "Le digo la respuesta.", vi: "I tell him the answer.", th: "I tell him the answer.␞Eu digo a resposta para ele.␞Je lui dis la réponse.", image: "" }
   ],
   arrangeMid: { tokens: ["idiomas", "Cuántos", "hablas"], answer: "Cuántos idiomas hablas", pinyin: "", vi: "How many languages do you speak?" },
   arrangeEnd: { tokens: ["por", "Gracias", "escuchar"], answer: "Gracias por escuchar", pinyin: "", vi: "Thank you for listening." },
@@ -442,17 +442,17 @@ export const EN_PACKS: Record<string, StudioPack> = {
   "l1-19": {
   lines: [
     line("Grandpa Kwame", "Ada, ¡vamos a hacer galletas hoy!", "", "Ada, let's make cookies today!", "Ada, let's make cookies today!␞Ada, vamos fazer biscoitos hoje!␞Ada, nous allons faire des biscuits aujourd'hui !"),
-    line("Ada", "¡Sí! ¿Qué hago primero, abuelo?", "", "Yes! What do I do first, Grandpa?", "Yes! What do I do first, Grandpa?␞O que faço primeiro, avô?␞Que dois-je faire en premier, grand-père ?"),
-    line("Grandpa Kwame", "Trae los huevos y dámelos.", "", "Get the eggs and give them to me.", "Get the eggs and give them to me.␞Traz os ovos e dá-me-os.␞Apporte les œufs et donne-les-moi."),
-    line("Ada", "Aquí tienes. ¿Puedo usar la cuchara grande?", "", "Here you are. Can I use the big spoon?", "Here you are. Can I use the big spoon?␞Aqui tens. Posso usar a colher grande?␞Je peux utiliser la grande cuillère ?"),
-    line("Grandpa Kwame", "Claro. Te muestro cómo mezclar.", "", "Of course. I'll show you how to mix it.", "Of course. I'll show you how to mix it.␞Eu mostro-te como misturar.␞Je vais vous montrer comment mélanger."),
-    line("Ada", "¡No encuentro el molde de estrella!", "", "I can't find the star cutter!", "I can't find the star cutter!␞Não consigo encontrar o molde da estrela!␞Je ne trouve pas le modèle d'étoile !"),
-    line("Grandpa Kwame", "Está aquí. Ahora pongamos el reloj.", "", "It's here. Now let's set the timer.", "It's here. Now let's set the timer.␞Agora vamos pôr o relógio.␞Il est là. Maintenant, mettons la montre."),
-    line("Ada", "¿Puedo probar una cuando estén listas?", "", "Can I try one when they're ready?", "Can I try one when they're ready?␞Posso experimentar uma quando estiverem prontos?␞Puis-je en goûter une quand vous êtes prêts ?")
+    line("Ada", "¡Sí! ¿Qué hago primero, abuelo?", "", "Yes! What do I do first, Grandpa?", "Yes! What do I do first, Grandpa?␞Sim! O que eu faço primeiro, vovô?␞Que dois-je faire en premier, grand-père ?"),
+    line("Grandpa Kwame", "Trae los huevos y dámelos.", "", "Get the eggs and give them to me.", "Get the eggs and give them to me.␞Pegue os ovos e me dê.␞Apporte les œufs et donne-les-moi."),
+    line("Ada", "Aquí tienes. ¿Puedo usar la cuchara grande?", "", "Here you are. Can I use the big spoon?", "Here you are. Can I use the big spoon?␞Aqui está. Posso usar a colher grande?␞Voilà. Je peux utiliser la grande cuillère ?"),
+    line("Grandpa Kwame", "Claro. Te muestro cómo mezclar.", "", "Of course. I'll show you how to mix it.", "Of course. I'll show you how to mix it.␞Claro. Eu te mostro como misturar.␞Bien sûr. Je vais te montrer comment mélanger."),
+    line("Ada", "¡No encuentro el molde de estrella!", "", "I can't find the star cutter!", "I can't find the star cutter!␞Não encontro o cortador de estrela!␞Je ne trouve pas l'emporte-pièce en forme d'étoile !"),
+    line("Grandpa Kwame", "Está aquí. Ahora pongamos el reloj.", "", "It's here. Now let's set the timer.", "It's here. Now let's set the timer.␞Está aqui. Agora vamos ligar o timer.␞Il est là. Maintenant, réglons le minuteur."),
+    line("Ada", "¿Puedo probar una cuando estén listas?", "", "Can I try one when they're ready?", "Can I try one when they're ready?␞Posso experimentar um quando estiverem prontos?␞Je peux en goûter un quand ils seront prêts ?")
   ],
   chips: [
     chip("¿Puedo …?", { vi: "Can I …?", th: "Can I …?␞Posso...?␞Je peux...?" }, 0),
-    chip("Dame …", { vi: "Give me …", th: "Give me …␞Dá-me ...␞Donne-moi une ..." }, 1),
+    chip("Dame …", { vi: "Give me …", th: "Give me …␞Me dá …␞Donne-moi …" }, 1),
     chip("Vamos a …", { vi: "Let's …", th: "Let's …␞Vamos ...␞On va ..." }, 2),
     chip("¿Qué hago primero?", { vi: "What do I do first?", th: "What do I do first?␞O que faço primeiro?␞Que dois-je faire en premier ?" }, 3)
   ],
@@ -465,23 +465,23 @@ export const EN_PACKS: Record<string, StudioPack> = {
   },
   "l1-20": {
   lines: [
-    line("Ms. Libby", "¡Pasa, Marco! Hoy tenemos un baile nuevo.", "", "Come in, Marco! Today we have a new dance.", "Come in, Marco! Today we have a new dance.␞Venha, Marco, hoje temos um novo baile.␞Nous avons une nouvelle danse aujourd'hui."),
-    line("Marco", "¡Genial! ¿Qué hago primero?", "", "Great! What do I do first?", "Great! What do I do first?␞O que faço primeiro?␞Quelle est la première chose à faire ?"),
-    line("Ms. Libby", "Sígueme. Camina hacia adelante y luego da un paso atrás.", "", "Follow me. Walk forward, then take one step back.", "Follow me. Walk forward, then take one step back.␞Anda para a frente e dá um passo para trás.␞Suivez-moi, marchez en avant, puis faites un pas en arrière."),
-    line("Marco", "¿Así? ¿Adelante y atrás?", "", "Like this? Forward and back?", "Like this? Forward and back?␞Assim, para a frente e para trás?␞C'est comme ça, devant et derrière ?"),
-    line("Ms. Libby", "¡Sí! Ahora gira y sube los brazos.", "", "Yes! Now turn around and put your arms up.", "Yes! Now turn around and put your arms up.␞Agora vira-te e levanta os braços.␞Tournez-vous et levez les bras."),
-    line("Marco", "¡Uy! ¡Me estoy cayendo!", "", "Whoa! I'm falling down!", "Whoa! I'm falling down!␞Estou a cair!␞Je tombe !"),
-    line("Ms. Libby", "¿Estás bien? Levántate e inténtalo otra vez. Muévete despacio.", "", "Are you OK? Get up and try again. Move slowly.", "Are you OK? Get up and try again. Move slowly.␞Levanta-te e tenta outra vez.␞Levez-vous et essayez à nouveau."),
-    line("Marco", "¡Lo logré! ¿Podemos hacerlo otra vez?", "", "I did it! Can we go again?", "I did it! Can we go again?␞Conseguimos fazê-lo outra vez?␞On peut recommencer ?")
+    line("Ms. Libby", "¡Pasa, Marco! Hoy tenemos un baile nuevo.", "", "Come in, Marco! Today we have a new dance.", "Come in, Marco! Today we have a new dance.␞Entre, Marco! Hoje temos uma dança nova.␞Entre, Marco ! Aujourd'hui, on a une nouvelle danse."),
+    line("Marco", "¡Genial! ¿Qué hago primero?", "", "Great! What do I do first?", "Great! What do I do first?␞Que legal! O que eu faço primeiro?␞Super ! Qu'est-ce que je fais en premier ?"),
+    line("Ms. Libby", "Sígueme. Camina hacia adelante y luego da un paso atrás.", "", "Follow me. Walk forward, then take one step back.", "Follow me. Walk forward, then take one step back.␞Me siga. Caminhe para a frente e depois dê um passo para trás.␞Suis-moi. Marche vers l'avant, puis fais un pas en arrière."),
+    line("Marco", "¿Así? ¿Adelante y atrás?", "", "Like this? Forward and back?", "Like this? Forward and back?␞Assim, para a frente e para trás?␞Comme ça ? En avant et en arrière ?"),
+    line("Ms. Libby", "¡Sí! Ahora gira y sube los brazos.", "", "Yes! Now turn around and put your arms up.", "Yes! Now turn around and put your arms up.␞Isso! Agora gire e levante os braços.␞Oui ! Maintenant, tourne et lève les bras."),
+    line("Marco", "¡Uy! ¡Me estoy cayendo!", "", "Whoa! I'm falling down!", "Whoa! I'm falling down!␞Epa! Estou caindo!␞Oh là là ! Je tombe !"),
+    line("Ms. Libby", "¿Estás bien? Levántate e inténtalo otra vez. Muévete despacio.", "", "Are you OK? Get up and try again. Move slowly.", "Are you OK? Get up and try again. Move slowly.␞Você está bem? Levante-se e tente de novo. Mexa-se devagar.␞Ça va ? Lève-toi et réessaie. Bouge lentement."),
+    line("Marco", "¡Lo logré! ¿Podemos hacerlo otra vez?", "", "I did it! Can we go again?", "I did it! Can we go again?␞Consegui! Podemos fazer de novo?␞J'ai réussi ! On peut recommencer ?")
   ],
   chips: [
-    chip("Sígueme", { vi: "Follow me", th: "Follow me␞Segue-me.␞Suivez-moi !" }, 0),
-    chip("Camina …", { vi: "Walk …", th: "Walk …␞Ele anda ...␞Il marche ..." }, 1),
-    chip("Estoy …-ando", { vi: "I'm …-ing", th: "I'm …-ing␞Estou a...␞Je suis ..." }, 2),
+    chip("Sígueme", { vi: "Follow me", th: "Follow me␞Me siga␞Suis-moi" }, 0),
+    chip("Camina …", { vi: "Walk …", th: "Walk …␞Caminhe …␞Marche …" }, 1),
+    chip("Estoy …-ando", { vi: "I'm …-ing", th: "I'm …-ing␞Estou …-ando␞Je suis en train de …" }, 2),
     chip("otra vez", { vi: "again", th: "again␞Outra vez.␞Encore une fois" }, 3)
   ],
   grammar: [
-    { hanzi: "Estamos bailando.", vi: "We are dancing.", th: "We are dancing.␞Estamos a dançar.␞On est en train de danser.", image: "" },
+    { hanzi: "Estamos bailando.", vi: "We are dancing.", th: "We are dancing.␞Estamos dançando.␞On est en train de danser.", image: "" },
     { hanzi: "Marco está corriendo.", vi: "Marco is running.", th: "Marco is running.␞Marco está correndo.␞Marco est en train de courir.", image: "" }
   ],
   arrangeMid: { tokens: ["hacia", "Camina", "adelante"], answer: "Camina hacia adelante", pinyin: "", vi: "Walk forward." },
