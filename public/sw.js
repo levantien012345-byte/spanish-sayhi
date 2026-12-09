@@ -1,6 +1,6 @@
 // Spanish SayHi service worker: makes repeat visits fast. Own cache name/prefix: the English app shares this origin and its
 // worker deletes only "englishsayhi-*" caches, and this one deletes only "spanishsayhi-*" ones.
-const CACHE = "spanishsayhi-v2";
+const CACHE = "spanishsayhi-v3";
 // Served from a sub-path on GitHub Pages: derive the base from the registration scope ("/spanish-sayhi/" -> "/spanish-sayhi").
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
 
