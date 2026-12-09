@@ -3,13 +3,15 @@
 import Link from "next/link";
 import { useState } from "react";
 import { ScreenHeader } from "@/components/providers";
-import { useText } from "@/i18n/locale";
+import { useLocale, useText } from "@/i18n/locale";
+import { DIAMOND_PRICE, price } from "@/lib/prices";
 import { DIAMOND_PACKS, ROOM_ENTRY_DIAMONDS, useDiamonds } from "@/lib/diamonds";
 import { XU_UNLOCK } from "@/lib/unlock";
 import { PURCHASES_AVAILABLE } from "@/lib/purchase";
 import { useQueryParam } from "@/lib/query";
 
 export default function Page() {
+  const locale = useLocale();
   const text = useText();
   const need = useQueryParam("need");
   const diamonds = useDiamonds();
@@ -29,7 +31,7 @@ export default function Page() {
     <div>
       <ScreenHeader title={text("Kim cương")} back="/tro-chuyen/chu-de/" />
       <div className="px-4">
-        <p className="text-sm leading-6 text-soft">{text("Người đã mua gói học vào phòng miễn phí. Chưa mua gói thì mỗi lần vào tốn 20 kim cương (20.000đ). Kim cương chỉ nạp bằng tiền, bản này không trừ tiền thật.")}</p>
+        <p className="text-sm leading-6 text-soft">{text("Người đã mua gói học vào phòng miễn phí. Chưa mua gói thì mỗi lần vào tốn 20 kim cương ({d20}). Kim cương chỉ nạp bằng tiền, bản này không trừ tiền thật.", { d20: price(locale, "diamonds20") })}</p>
         <p className="mt-3 text-2xl font-extrabold">{text("Số dư: {n} kim cương", { n: diamonds.balance })}</p>
         {need ? <p className="mt-2 text-sm font-bold text-cinnabar">{text("Cần 20 kim cương để vào. Bản thử không trừ tiền.")}</p> : null}
         <ul className="mt-4 space-y-2">
@@ -44,7 +46,7 @@ export default function Page() {
                 }}
               >
                 <span className="font-extrabold">{pack.diamonds} {text("Kim cương")}</span>
-                <span className="font-extrabold text-cinnabar">{pack.priceLabel}</span>
+                <span className="font-extrabold text-cinnabar">{price(locale, DIAMOND_PRICE[pack.id])}</span>
               </button>
             </li>
           ))}

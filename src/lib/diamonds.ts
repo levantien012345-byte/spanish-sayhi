@@ -2,15 +2,15 @@
 
 import { useSyncExternalStore } from "react";
 
-/** 1 kim cương = 1.000đ. One 4-person room entry costs 20.000đ. */
+/** Display prices live in lib/prices.ts (per UI language). */
 export const DIAMOND_VND = 1000;
 export const ROOM_ENTRY_DIAMONDS = 20;
 export const ROOM_ENTRY_VND = ROOM_ENTRY_DIAMONDS * DIAMOND_VND;
 
 export const DIAMOND_PACKS = [
-  { id: "entry", diamonds: 20, priceLabel: "20.000đ" },
-  { id: "small", diamonds: 60, priceLabel: "50.000đ" },
-  { id: "large", diamonds: 150, priceLabel: "120.000đ" },
+  { id: "entry", diamonds: 20, priceLabel: "$0.99" },
+  { id: "small", diamonds: 60, priceLabel: "$1.99" },
+  { id: "large", diamonds: 150, priceLabel: "$4.99" },
 ] as const;
 
 const KEY = "spanishsayhi.diamonds.v1";

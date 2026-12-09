@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import { nodesInLevel, visualState } from "@/lib/course";
 import { UNLOCK_ALL } from "@/lib/unlock";
 import { createVoiceBackend, type VoiceSession } from "@/lib/voice-room";
-import { useText } from "@/i18n/locale";
+import { useLocale, useText } from "@/i18n/locale";
+import { price } from "@/lib/prices";
 import { flagEmoji } from "@/lib/countries";
 import { XU_UNLOCK } from "@/lib/unlock";
 import { PURCHASES_AVAILABLE } from "@/lib/purchase";
@@ -18,6 +19,7 @@ function secondsLeft(session: VoiceSession) {
 }
 
 export function VoiceMatch() {
+  const locale = useLocale();
   const text = useText();
   const player = usePlayerProfile();
   const { progress, premium } = useLearning();
@@ -49,12 +51,12 @@ export function VoiceMatch() {
     const next = await backend.extend(session);
     setSession(next);
     setLeft(secondsLeft(next));
-    setNote(PURCHASES_AVAILABLE ? "Thêm 15 phút với cùng một người. Bản thử không trừ 30.000đ." : "Thêm 15 phút với cùng một người.");
+    setNote(PURCHASES_AVAILABLE ? text("Thêm 15 phút với cùng một người. Bản thử không trừ {p}.", { p: price(locale, "extend15") }) : text("Thêm 15 phút với cùng một người."));
   }
 
   async function flower() {
     if (!session) return;
-    setNote(await backend.sendFlower(session));
+    setNote((await backend.sendFlower(session)).replace("{p}", price(locale, "flower")));
   }
 
   const clock = `${String(Math.floor(left / 60)).padStart(2, "0")}:${String(left % 60).padStart(2, "0")}`;
@@ -80,8 +82,8 @@ export function VoiceMatch() {
             <p className="mt-2 text-4xl font-extrabold tabular-nums">{clock}</p>
             <p className="mt-2 text-sm text-soft">{text(PURCHASES_AVAILABLE ? "Micro hai chiều chưa nối. Cần LIVEKIT_URL, LIVEKIT_API_KEY và LIVEKIT_API_SECRET trên máy chủ, rồi NEXT_PUBLIC_VOICE_ROOM_URL trỏ tới endpoint phát token." : "Đây là phòng nói mô phỏng, chưa có người thật. Bạn vẫn có thể tập nói theo.")}</p>
             <div className="mt-4 grid grid-cols-2 gap-2">
-              <button type="button" className="rounded-2xl bg-white py-3 text-sm font-extrabold" onClick={() => void extend()}>{PURCHASES_AVAILABLE ? text("+15 phút · 30.000đ") : text("+15 phút")}</button>
-              <button type="button" className="rounded-2xl bg-white py-3 text-sm font-extrabold" onClick={() => void flower()}>{PURCHASES_AVAILABLE ? "Tặng hoa · 10.000đ" : text("Tặng hoa")}</button>
+              <button type="button" className="rounded-2xl bg-white py-3 text-sm font-extrabold" onClick={() => void extend()}>{PURCHASES_AVAILABLE ? text("+15 phút · {p}", { p: price(locale, "extend15") }) : text("+15 phút")}</button>
+              <button type="button" className="rounded-2xl bg-white py-3 text-sm font-extrabold" onClick={() => void flower()}>{PURCHASES_AVAILABLE ? text("Tặng hoa · {p}", { p: price(locale, "flower") }) : text("Tặng hoa")}</button>
             </div>
           </div>
         )}

@@ -7,9 +7,9 @@ const KEY = "spanishsayhi.promo.v1";
 const EVENT = "spanishsayhi-promo";
 
 export const PROMO_PRICES = {
-  thang: { original: "150.000đ", sale: "135.000đ" },
-  nam: { original: "500.000đ", sale: "450.000đ" },
-  doi: { original: "2.000.000đ", sale: "1.800.000đ" },
+  thang: { original: "$4.99", sale: "$4.49" },
+  nam: { original: "$29.99", sale: "$26.99" },
+  doi: { original: "$79.99", sale: "$71.99" },
 } as const;
 
 export function promoActive(startedAt: number | null, now = Date.now()) {

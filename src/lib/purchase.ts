@@ -6,7 +6,7 @@ export type ProductId = PackageId | "goi-day-du";
 export const PRODUCT = {
   id: PRODUCT_ID,
   title: "Gói học đầy đủ",
-  priceLabel: "149.000đ",
+  priceLabel: "$79.99",
   priceNote: "Mua một lần · dùng trên máy này",
   summary: "Mở mọi bài Giao tiếp đi làm, từ họp và email tới xưởng, ca kíp, lương và báo sự cố.",
   bullets: [

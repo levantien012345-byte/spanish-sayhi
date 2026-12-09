@@ -4,16 +4,17 @@ import Link from "next/link";
 import { useState } from "react";
 import { PACKAGES } from "@/lib/economy";
 import { PURCHASES_AVAILABLE } from "@/lib/purchase";
-import { PROMO_PRICES } from "@/lib/promo";
 import { usePromoClock } from "./promo-banner";
 import { Mascot } from "./mascot";
 import { useLearning } from "./providers";
 import { UnlockCard } from "./unlock-card";
 import { XU_UNLOCK } from "@/lib/unlock";
-import { useText } from "@/i18n/locale";
+import { useLocale, useText } from "@/i18n/locale";
+import { PLAN_PRICE, price } from "@/lib/prices";
 import { Button } from "./ui/button";
 
 export function Paywall({ topicTitle, blurb, slug }: { topicTitle?: string; blurb?: string; slug?: string }) {
+  const locale = useLocale();
   const text = useText();
   const promo = usePromoClock();
   const { premium, buy, restore } = useLearning();
@@ -87,8 +88,8 @@ export function Paywall({ topicTitle, blurb, slug }: { topicTitle?: string; blur
                     <span className="text-xs text-soft">{text(pack.blurb)}</span>
                   </span>
                   <span className="text-right font-extrabold text-cinnabar">
-                    {sale ? <span className="mr-2 text-xs font-bold text-soft line-through">{PROMO_PRICES[pack.id].original}</span> : null}
-                    {sale ? PROMO_PRICES[pack.id].sale : pack.priceLabel}
+                    {sale ? <span className="mr-2 text-xs font-bold text-soft line-through">{price(locale, PLAN_PRICE[pack.id].normal)}</span> : null}
+                    {sale ? price(locale, PLAN_PRICE[pack.id].sale) : price(locale, PLAN_PRICE[pack.id].normal)}
                   </span>
                 </button>
               </li>

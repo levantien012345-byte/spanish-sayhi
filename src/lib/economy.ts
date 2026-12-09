@@ -19,9 +19,9 @@ export const INTRO_MISS_XU = 5;
 export const INTRO_GREAT_XU = 1;
 
 export const PACKAGES = [
-  { id: "thang", title: "1 tháng", priceLabel: "150.000đ", days: 30, blurb: "Mở mọi cấp trong 30 ngày." },
-  { id: "nam", title: "12 tháng", priceLabel: "500.000đ", days: 365, blurb: "Mở mọi cấp trong một năm." },
-  { id: "doi", title: "Trọn đời", priceLabel: "2.000.000đ", days: null, blurb: "Mở mọi cấp, không hết hạn." },
+  { id: "thang", title: "1 tháng", priceLabel: "$4.99", days: 30, blurb: "Mở mọi cấp trong 30 ngày." },
+  { id: "nam", title: "12 tháng", priceLabel: "$29.99", days: 365, blurb: "Mở mọi cấp trong một năm." },
+  { id: "doi", title: "Trọn đời", priceLabel: "$79.99", days: null, blurb: "Mở mọi cấp, không hết hạn." },
 ] as const;
 
 export type PackageId = (typeof PACKAGES)[number]["id"];

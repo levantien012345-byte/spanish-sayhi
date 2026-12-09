@@ -15,7 +15,8 @@ import { Mascot } from "./mascot";
 import { Paywall } from "./paywall";
 import { ScreenHeader, useLearning } from "./providers";
 import { SpeakBox, SpeakButton } from "./speak-box";
-import { useText } from "@/i18n/locale";
+import { useLocale, useText } from "@/i18n/locale";
+import { price } from "@/lib/prices";
 import { Button } from "./ui/button";
 
 function lockedHref(slug: string) {
@@ -301,6 +302,8 @@ function LineTurn({ line, onAdvance }: { line: DialogueLine; onAdvance: (scored:
 }
 
 export function RoomScreen() {
+  const text = useText();
+  const locale = useLocale();
   const { progress, premium, finishDialogue } = useLearning();
   const rooms = useSyncExternalStore(subscribeRooms, readRoomList, emptyRooms);
   const [transport, setTransport] = useState<RoomTransport | null>(null);
@@ -313,11 +316,11 @@ export function RoomScreen() {
   if (!level3Open) {
     return (
       <div>
-        <ScreenHeader title="Ghép nhóm" back="/tro-chuyen/" />
+        <ScreenHeader title={text("Ghép nhóm")} back="/tro-chuyen/" />
         <div className="px-4">
-          <p className="text-sm leading-6">{XU_UNLOCK ? "Phòng nói 15 phút mở sau khi bạn học xong cấp 3." : "Phòng nói 15 phút mở sau khi bạn học xong cấp 3. Cấp 3 trở đi cần gói trả phí. Thêm 15 phút với cùng một người là 30.000đ, một bông hoa tặng là 10.000đ — sẽ gắn thanh toán thật sau."}</p>
-          <p className="mt-3 text-sm text-soft">Cần máy chủ thời gian thực (WebRTC + signaling, tài khoản người học). Có thể dùng LiveKit hoặc Daily.co. Chưa có khóa nên phòng chỉ hiện giao diện.</p>
-          {XU_UNLOCK ? null : <a href="/mua-goi/" className="mt-4 inline-flex h-12 items-center rounded-full bg-cinnabar px-5 font-extrabold text-white">Xem gói</a>}
+          <p className="text-sm leading-6">{XU_UNLOCK ? text("Phòng nói 15 phút mở sau khi bạn học xong cấp 3.") : text("Phòng nói 15 phút mở sau khi bạn học xong cấp 3. Cấp 3 trở đi cần gói trả phí. Thêm 15 phút với cùng một người là {p15}, một bông hoa tặng là {pf} — sẽ gắn thanh toán thật sau.", { p15: price(locale, "extend15"), pf: price(locale, "flower") })}</p>
+          <p className="mt-3 text-sm text-soft">{text("Cần máy chủ thời gian thực (WebRTC + signaling, tài khoản người học). Có thể dùng LiveKit hoặc Daily.co. Chưa có khóa nên phòng chỉ hiện giao diện.")}</p>
+          {XU_UNLOCK ? null : <a href="/mua-goi/" className="mt-4 inline-flex h-12 items-center rounded-full bg-cinnabar px-5 font-extrabold text-white">{text("Xem gói")}</a>}
         </div>
       </div>
     );

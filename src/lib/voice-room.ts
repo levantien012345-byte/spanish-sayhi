@@ -38,7 +38,7 @@ export class LocalVoiceBackend implements VoiceRoomBackend {
 
   async sendFlower() {
     await wait(300);
-    return PURCHASES_AVAILABLE ? "Đã gửi 1 bông hoa. Bản thử không trừ 10.000đ." : "Đã gửi 1 bông hoa.";
+    return PURCHASES_AVAILABLE ? "Đã gửi 1 bông hoa. Bản thử không trừ {p}." : "Đã gửi 1 bông hoa.";
   }
 }
 

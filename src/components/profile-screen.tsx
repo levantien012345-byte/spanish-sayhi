@@ -6,6 +6,7 @@ import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
 import { Volume2, VolumeX } from "lucide-react";
 import { rankFor } from "@/lib/economy";
+import { price } from "@/lib/prices";
 import { recentDays, studyMinutesToday, studyMinutesTotal, wordsLearned } from "@/lib/learn";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "./ui/dialog";
 import { useLearning } from "./providers";
@@ -66,7 +67,7 @@ export function ProfileScreen() {
       {premium || XU_UNLOCK ? null : (
         <Link href="/mua-goi/" className="mt-4 block rounded-3xl p-4 text-white" style={{ background: "#2a1b14" }}>
           <p className="text-xs font-bold text-gold">{text("Gói đang mở")}</p>
-          <p className="font-extrabold">{promo.active ? <><span className="mr-2 text-xs line-through opacity-70">150.000đ</span>135.000đ · <span className="mr-2 text-xs line-through opacity-70">500.000đ</span>450.000đ · <span className="mr-2 text-xs line-through opacity-70">2.000.000đ</span>1.800.000đ</> : text("1 tháng 150.000đ · 12 tháng 500.000đ · trọn đời 2.000.000đ")}</p>
+          <p className="font-extrabold">{promo.active ? <><span className="mr-2 text-xs line-through opacity-70">{price(locale, "month")}</span>{price(locale, "monthSale")} · <span className="mr-2 text-xs line-through opacity-70">{price(locale, "year")}</span>{price(locale, "yearSale")} · <span className="mr-2 text-xs line-through opacity-70">{price(locale, "lifetime")}</span>{price(locale, "lifetimeSale")}</> : text("1 tháng {m} · 12 tháng {y} · trọn đời {l}", { m: price(locale, "month"), y: price(locale, "year"), l: price(locale, "lifetime") })}</p>
           {promo.active ? <p className="mt-1 text-xs font-bold text-gold">{text("Giảm 10% cho người mới")} · {text("Còn {time}", { time: promo.left })}</p> : null}
         </Link>
       )}
