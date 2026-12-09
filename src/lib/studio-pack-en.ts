@@ -679,4 +679,196 @@ export const EN_PACKS: Record<string, StudioPack> = {
   arrangeMid: { tokens: ["árbol", "en", "un", "Hay", "pájaro", "el"], answer: "Hay un pájaro en el árbol", pinyin: "", vi: "There's a bird in the tree." },
   arrangeEnd: { tokens: ["luz", "plantas", "Las", "necesitan"], answer: "Las plantas necesitan luz", pinyin: "", vi: "Plants need light." },
   },
+  "l1-29": {
+  lines: [
+    line("Ms. Imani", "¡Bienvenido al museo de historia! Esta sala es sobre el mundo.", "", "Welcome to the history museum! This room is about the world.", "Welcome to the history museum! This room is about the world.␞Bem-vindo ao museu de história! Esta sala é sobre o mundo.␞Bienvenue au musée d'histoire ! Cette salle parle du monde."),
+    line("Sam", "¡Guau! ¿Cuántos países hay en el mundo?", "", "Wow! How many countries are there in the world?", "Wow! How many countries are there in the world?␞Uau! Quantos países existem no mundo?␞Waouh ! Combien de pays y a-t-il dans le monde ?"),
+    line("Ms. Imani", "Casi doscientos. Cada uno tiene su propia bandera nacional.", "", "Almost two hundred. Each one has its own national flag.", "Almost two hundred. Each one has its own national flag.␞Quase duzentos. Cada um tem a sua própria bandeira nacional.␞Presque deux cents. Chacun a son propre drapeau national."),
+    line("Sam", "¿Y para qué era este mapa viejo?", "", "And what was this old map for?", "And what was this old map for?␞E para que servia este mapa antigo?␞Et à quoi servait cette vieille carte ?"),
+    line("Ms. Imani", "Era de una gran guerra, de hace mucho tiempo.", "", "It was from a big war, a long time ago.", "It was from a big war, a long time ago.␞Era de uma grande guerra, de muito tempo atrás.␞Elle date d'une grande guerre, il y a longtemps."),
+    line("Sam", "Qué triste. ¿Por qué hubo una guerra?", "", "That's sad. Why was there a war?", "That's sad. Why was there a war?␞Que triste. Por que teve uma guerra?␞C'est triste. Pourquoi il y a eu une guerre ?"),
+    line("Ms. Imani", "Había muchos problemas políticos. Ahora la mayoría de los países trabajan juntos.", "", "There were many political problems. Now most countries work together.", "There were many political problems. Now most countries work together.␞Havia muitos problemas políticos. Hoje a maioria dos países trabalha junta.␞Il y avait beaucoup de problèmes politiques. Aujourd'hui, la plupart des pays travaillent ensemble."),
+    line("Sam", "¡Me encanta la historia! Es mi materia favorita.", "", "I love history! It's my favorite subject.", "I love history! It's my favorite subject.␞Eu adoro história! É a minha matéria favorita.␞J'adore l'histoire ! C'est ma matière préférée.")
+  ],
+  chips: [
+    chip("¿Cuántos … hay?", { vi: "How many … are there?", th: "How many … are there?␞Quantos … existem?␞Combien de … y a-t-il ?" }, 0),
+    chip("Había…", { vi: "There was / There were…", th: "There was / There were…␞Havia…␞Il y avait…" }, 1),
+    chip("hace mucho tiempo", { vi: "a long time ago", th: "a long time ago␞há muito tempo␞il y a longtemps" }, 2),
+    chip("Qué triste", { vi: "That's sad", th: "That's sad␞Que triste␞C'est triste" }, 3)
+  ],
+  grammar: [
+    { hanzi: "El mapa era muy viejo.", vi: "The map was very old.", th: "The map was very old.␞O mapa era muito velho.␞La carte était très ancienne.", image: "" },
+    { hanzi: "Había muchos países en guerra.", vi: "There were many countries at war.", th: "There were many countries at war.␞Havia muitos países em guerra.␞Il y avait beaucoup de pays en guerre.", image: "" }
+  ],
+  arrangeMid: { tokens: ["eres", "qué", "De", "país"], answer: "De qué país eres", pinyin: "", vi: "What country are you from?" },
+  arrangeEnd: { tokens: ["países", "casi", "Hay", "doscientos"], answer: "Hay casi doscientos países", pinyin: "", vi: "There are almost two hundred countries." },
+  },
+  "l1-30": {
+  lines: [
+    line("Clara", "Ezinne, ¿tienes alguna noticia para el periódico de la escuela?", "", "Ezinne, do you have any news for the school paper?", "Ezinne, do you have any news for the school paper?␞Ezinne, você tem alguma notícia para o jornal da escola?␞Ezinne, tu as une nouvelle pour le journal de l'école ?"),
+    line("Ezinne", "¡Sí! Esta mañana pasó algo en el huerto.", "", "Yes! Something happened in the garden this morning.", "Yes! Something happened in the garden this morning.␞Tenho! Hoje de manhã aconteceu uma coisa na horta.␞Oui ! Ce matin, il s'est passé quelque chose dans le potager."),
+    line("Clara", "¿Qué pasó? Cuéntame la historia.", "", "What happened? Tell me the story.", "What happened? Tell me the story.␞O que aconteceu? Me conta a história.␞Qu'est-ce qui s'est passé ? Raconte-moi."),
+    line("Ezinne", "¡No quedó ni un tomate! Algunos estudiantes dicen que un zorro se los llevó.", "", "All the tomatoes were gone! Some students say a fox took them.", "All the tomatoes were gone! Some students say a fox took them.␞Não sobrou nem um tomate! Alguns alunos dizem que uma raposa levou.␞Il ne reste plus une seule tomate ! Des élèves disent qu'un renard les a prises."),
+    line("Clara", "¿Encontraste alguna prueba?", "", "Did you find any evidence?", "Did you find any evidence?␞Você encontrou alguma prova?␞Tu as trouvé une preuve ?"),
+    line("Ezinne", "Sí. Investigué un poco. ¡Mira mis notas!", "", "Yes, I did. I did some research. Look at my notes!", "Yes, I did. I did some research. Look at my notes!␞Encontrei. Investiguei um pouco. Olha as minhas anotações!␞Oui. J'ai fait une petite enquête. Regarde mes notes !"),
+    line("Clara", "¡En realidad, estas huellas son de un pájaro!", "", "Actually, these prints are from a bird!", "Actually, these prints are from a bird!␞Na verdade, estas pegadas são de um pássaro!␞En fait, ces traces sont celles d'un oiseau !"),
+    line("Ezinne", "¡Caso cerrado! ¡Es nuestra noticia principal!", "", "Case closed! That's our top story!", "Case closed! That's our top story!␞Caso encerrado! É a nossa notícia principal!␞Affaire classée ! C'est notre article principal !")
+  ],
+  chips: [
+    chip("¿Qué pasó?", { vi: "What happened?", th: "What happened?␞O que aconteceu?␞Qu'est-ce qui s'est passé ?" }, 0),
+    chip("Cuéntame…", { vi: "Tell me…", th: "Tell me…␞Me conta…␞Raconte-moi…" }, 1),
+    chip("En realidad…", { vi: "Actually…", th: "Actually…␞Na verdade…␞En fait…" }, 2),
+    chip("¡Caso cerrado!", { vi: "Case closed!", th: "Case closed!␞Caso encerrado!␞Affaire classée !" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Ayer pasó algo raro.", vi: "Something strange happened yesterday.", th: "Something strange happened yesterday.␞Ontem aconteceu uma coisa estranha.␞Hier, il s'est passé quelque chose de bizarre.", image: "" },
+    { hanzi: "Ezinne investigó el caso.", vi: "Ezinne investigated the case.", th: "Ezinne investigated the case.␞A Ezinne investigou o caso.␞Ezinne a enquêté sur l'affaire.", image: "" }
+  ],
+  arrangeMid: { tokens: ["pasó", "Qué"], answer: "Qué pasó", pinyin: "", vi: "What happened?" },
+  arrangeEnd: { tokens: ["periódico", "para", "un", "Escribo", "artículo", "el"], answer: "Escribo un artículo para el periódico", pinyin: "", vi: "I'm writing an article for the paper." },
+  },
+  "l1-31": {
+  lines: [
+    line("Molly", "¡Bienvenidos! Esta noche nuestra comunidad va a votar por un parque nuevo.", "", "Welcome, everyone! Tonight our community will vote on a new park.", "Welcome, everyone! Tonight our community will vote on a new park.␞Sejam bem-vindos! Hoje à noite a nossa comunidade vai votar um parque novo.␞Bienvenue à tous ! Ce soir, notre communauté vote pour un nouveau parc."),
+    line("Elimu", "¡Qué buena idea! ¿Nos va a ayudar el gobierno?", "", "Great idea! Will the government help us?", "Great idea! Will the government help us?␞Que ótima ideia! O governo vai ajudar a gente?␞Quelle bonne idée ! Le gouvernement va nous aider ?"),
+    line("Molly", "Sí, va a pagar la mitad. La ley exige un diseño seguro.", "", "Yes, it will pay for half. The law requires a safe design.", "Yes, it will pay for half. The law requires a safe design.␞Vai, sim, vai pagar a metade. A lei exige um projeto seguro.␞Oui, il va payer la moitié. La loi exige une conception sûre."),
+    line("Elimu", "¿Tenemos que seguir alguna norma especial?", "", "Do we have to follow any special rules?", "Do we have to follow any special rules?␞A gente tem que seguir alguma regra especial?␞On doit respecter des règles particulières ?"),
+    line("Molly", "Sí. Hay que poner una cerca. No se permiten perros en los juegos.", "", "Yes. We must put up a fence. Dogs aren't allowed in the playground.", "Yes. We must put up a fence. Dogs aren't allowed in the playground.␞Sim. É preciso colocar uma cerca. Cachorros não podem entrar no parquinho.␞Oui. Il faut installer une clôture. Les chiens ne sont pas admis sur l'aire de jeux."),
+    line("Elimu", "Me parece justo. Un parque es un beneficio para todos.", "", "That's fair. A park is a benefit for everyone.", "That's fair. A park is a benefit for everyone.␞Acho justo. Um parque é um benefício para todos.␞Ça me paraît juste. Un parc, c'est un avantage pour tout le monde."),
+    line("Molly", "Así es. Aquí valoramos a las familias. ¡Ahora, a votar!", "", "That's right. We value families here. Now, let's vote!", "That's right. We value families here. Now, let's vote!␞Isso mesmo. Aqui a gente valoriza as famílias. Agora, vamos votar!␞Exactement. Ici, les familles comptent. Maintenant, votons !"),
+    line("Elimu", "¡Yo voto que sí! Esto es bueno para nuestra sociedad.", "", "I vote yes! This is good for our society.", "I vote yes! This is good for our society.␞Eu voto sim! Isso é bom para a nossa sociedade.␞Je vote oui ! C'est bon pour notre société.")
+  ],
+  chips: [
+    chip("Hay que…", { vi: "We have to…", th: "We have to…␞É preciso…␞Il faut…" }, 0),
+    chip("No se permite…", { vi: "… isn't allowed", th: "… isn't allowed␞Não é permitido…␞… n'est pas permis" }, 1),
+    chip("Me parece justo", { vi: "That seems fair", th: "That seems fair␞Acho justo␞Ça me paraît juste" }, 2),
+    chip("Voto que sí", { vi: "I vote yes", th: "I vote yes␞Eu voto sim␞Je vote oui" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Hay que poner una cerca.", vi: "We have to put up a fence.", th: "We have to put up a fence.␞É preciso colocar uma cerca.␞Il faut installer une clôture.", image: "" },
+    { hanzi: "Está prohibido correr aquí.", vi: "Running isn't allowed here.", th: "Running isn't allowed here.␞É proibido correr aqui.␞Il est interdit de courir ici.", image: "" }
+  ],
+  arrangeMid: { tokens: ["perros", "se", "No", "permiten"], answer: "No se permiten perros", pinyin: "", vi: "Dogs aren't allowed." },
+  arrangeEnd: { tokens: ["parece", "Me", "justo"], answer: "Me parece justo", pinyin: "", vi: "That seems fair to me." },
+  },
+  "l1-32": {
+  lines: [
+    line("Yan", "¡Luke, ayúdame! Mi gatita no está en su cama.", "", "Luke, help! My kitten isn't in her bed.", "Luke, help! My kitten isn't in her bed.␞Luke, me ajuda! Minha gatinha não está na caminha dela.␞Luke, aide-moi ! Ma petite chatte n'est pas dans son lit."),
+    line("Luke", "No te preocupes. ¿Está debajo de la mesa?", "", "Don't worry. Is she under the table?", "Don't worry. Is she under the table?␞Não se preocupe. Ela está embaixo da mesa?␞Ne t'inquiète pas. Elle est sous la table ?"),
+    line("Yan", "No. Y tampoco está detrás de las flores.", "", "No. And she's not behind the flowers either.", "No. And she's not behind the flowers either.␞Não. E também não está atrás das flores.␞Non. Et elle n'est pas non plus derrière les fleurs."),
+    line("Luke", "¡Mira! Hay huellas junto a la reja.", "", "Look! There are paw prints by the fence.", "Look! There are paw prints by the fence.␞Olha! Tem pegadas perto da grade.␞Regarde ! Il y a des traces près de la grille."),
+    line("Yan", "Van a través del pasto, hacia el árbol.", "", "They go across the grass, toward the tree.", "They go across the grass, toward the tree.␞Elas atravessam o gramado, em direção à árvore.␞Elles traversent la pelouse, vers l'arbre."),
+    line("Luke", "¡Ahí está! ¡Está en una rama, encima de nuestras cabezas!", "", "There she is! She's on a branch, above our heads!", "There she is! She's on a branch, above our heads!␞Olha ela ali! Está num galho, em cima da nossa cabeça!␞La voilà ! Elle est sur une branche, au-dessus de nos têtes !"),
+    line("Yan", "¡Baja, pequeña! ¡Salta a mis brazos!", "", "Come down, little one! Jump into my arms!", "Come down, little one! Jump into my arms!␞Desce, pequena! Pula nos meus braços!␞Descends, ma petite ! Saute dans mes bras !"),
+    line("Luke", "¡Saltó de la rama! ¡Buena atrapada!", "", "She jumped off the branch! Good catch!", "She jumped off the branch! Good catch!␞Ela pulou do galho! Boa pegada!␞Elle a sauté de la branche ! Bien attrapée !")
+  ],
+  chips: [
+    chip("¿Está debajo de…?", { vi: "Is it under…?", th: "Is it under…?␞Está embaixo de…?␞C'est sous… ?" }, 0),
+    chip("¡Ahí está!", { vi: "There it is!", th: "There it is!␞Ali está!␞Le voilà !" }, 1),
+    chip("Está encima de…", { vi: "It's on top of…", th: "It's on top of…␞Está em cima de…␞C'est sur…" }, 2),
+    chip("¡Ayúdame!", { vi: "Help me!", th: "Help me!␞Me ajuda!␞Aide-moi !" }, 3)
+  ],
+  grammar: [
+    { hanzi: "El gato está encima de la cama.", vi: "The cat is on top of the bed.", th: "The cat is on top of the bed.␞O gato está em cima da cama.␞Le chat est sur le lit.", image: "" },
+    { hanzi: "Las llaves están dentro del cajón.", vi: "The keys are inside the drawer.", th: "The keys are inside the drawer.␞As chaves estão dentro da gaveta.␞Les clés sont dans le tiroir.", image: "" }
+  ],
+  arrangeMid: { tokens: ["la", "debajo", "Está", "de", "mesa"], answer: "Está debajo de la mesa", pinyin: "", vi: "Is she under the table?" },
+  arrangeEnd: { tokens: ["brazos", "a", "Salta", "mis"], answer: "Salta a mis brazos", pinyin: "", vi: "Jump into my arms!" },
+  },
+  "l1-33": {
+  lines: [
+    line("Rosa", "¡Buenos días! ¿En qué te puedo ayudar?", "", "Good morning! What can I do for you?", "Good morning! What can I do for you?␞Bom dia! Em que posso te ajudar?␞Bonjour ! Qu'est-ce que je peux faire pour toi ?"),
+    line("Thomas", "Perdí mi mochila azul, pero no estoy seguro dónde.", "", "I lost my blue backpack, but I'm not sure where.", "I lost my blue backpack, but I'm not sure where.␞Perdi a minha mochila azul, mas não tenho certeza de onde.␞J'ai perdu mon sac à dos bleu, mais je ne sais pas trop où."),
+    line("Rosa", "No te preocupes. ¿Cuándo la tuviste por última vez?", "", "Don't worry. When did you last have it?", "Don't worry. When did you last have it?␞Não se preocupe. Quando você estava com ela pela última vez?␞Ne t'inquiète pas. Quand l'as-tu eu pour la dernière fois ?"),
+    line("Thomas", "Tal vez en el tren. Quizás todavía está ahí.", "", "Maybe on the train. Perhaps it's still there.", "Maybe on the train. Perhaps it's still there.␞Talvez no trem. Quem sabe ainda está lá.␞Peut-être dans le train. Il y est peut-être encore."),
+    line("Rosa", "¿En cuál tren? ¿Y cómo la perdiste?", "", "Which train? And how did you lose it?", "Which train? And how did you lose it?␞Em qual trem? E como você perdeu?␞Quel train ? Et comment tu l'as perdu ?"),
+    line("Thomas", "En el tren de las diez. Probablemente la dejé en mi asiento.", "", "The ten o'clock train. I probably left it on my seat.", "The ten o'clock train. I probably left it on my seat.␞No trem das dez. Provavelmente deixei no meu assento.␞Le train de dix heures. Je l'ai probablement laissé sur mon siège."),
+    line("Rosa", "Voy a ver si alguien la encontró. ¿Es esta?", "", "Let me check whether someone found it. Is this it?", "Let me check whether someone found it. Is this it?␞Vou ver se alguém encontrou. É esta?␞Je vais voir si quelqu'un l'a trouvé. C'est celui-ci ?"),
+    line("Thomas", "¿De verdad? ¡Sí, sin duda es la mía! ¡Gracias!", "", "Really? Yes, that's definitely mine! Thank you!", "Really? Yes, that's definitely mine! Thank you!␞Sério? Sim, sem dúvida é a minha! Obrigado!␞C'est vrai ? Oui, c'est le mien, sans aucun doute ! Merci !")
+  ],
+  chips: [
+    chip("¿Cuándo…?", { vi: "When…?", th: "When…?␞Quando…?␞Quand… ?" }, 0),
+    chip("¿Cómo…?", { vi: "How…?", th: "How…?␞Como…?␞Comment… ?" }, 1),
+    chip("Tal vez…", { vi: "Maybe…", th: "Maybe…␞Talvez…␞Peut-être…" }, 2),
+    chip("¿Es esta?", { vi: "Is this it?", th: "Is this it?␞É esta?␞C'est celui-ci ?" }, 3)
+  ],
+  grammar: [
+    { hanzi: "¿Dónde está la oficina?", vi: "Where's the office?", th: "Where's the office?␞Onde fica o escritório?␞Où est le bureau ?", image: "" },
+    { hanzi: "¿Por qué llegas tarde? Porque perdí el tren.", vi: "Why are you late? Because I missed the train.", th: "Why are you late? Because I missed the train.␞Por que você chegou atrasado? Porque perdi o trem.␞Pourquoi tu es en retard ? Parce que j'ai raté le train.", image: "" }
+  ],
+  arrangeMid: { tokens: ["mochila", "es", "Cuál", "tu"], answer: "Cuál es tu mochila", pinyin: "", vi: "Which one is your backpack?" },
+  arrangeEnd: { tokens: ["azul", "mi", "Perdí", "mochila"], answer: "Perdí mi mochila azul", pinyin: "", vi: "I lost my blue backpack." },
+  },
+  "l1-34": {
+  lines: [
+    line("Neerja", "¡Bienvenido, Liam! Hoy tenemos un gran trabajo: galletas para la feria de la escuela.", "", "Welcome, Liam! We have a big job today: cookies for the school fair.", "Welcome, Liam! We have a big job today: cookies for the school fair.␞Bem-vindo, Liam! Hoje a gente tem um trabalhão: biscoitos para a feira da escola.␞Bienvenue, Liam ! Aujourd'hui, on a un gros travail : des biscuits pour la fête de l'école."),
+    line("Liam", "¡Genial! ¿Esta es la receta? ¿Tenemos chocolate?", "", "Great! Is this the recipe? Do we have any chocolate?", "Great! Is this the recipe? Do we have any chocolate?␞Legal! Esta é a receita? A gente tem chocolate?␞Génial ! C'est ça, la recette ? On a du chocolat ?"),
+    line("Neerja", "Sí, tenemos un poco. Pon una cuchara en cada tazón.", "", "Yes, we have some. Put a spoonful in each bowl.", "Yes, we have some. Put a spoonful in each bowl.␞Sim, temos um pouco. Coloque uma colher em cada tigela.␞Oui, on en a un peu. Mets une cuillerée dans chaque bol."),
+    line("Liam", "¿En ambos tazones? ¡Es tanto chocolate!", "", "Both bowls? That's so much chocolate!", "Both bowls? That's so much chocolate!␞Nas duas tigelas? É chocolate demais!␞Dans les deux bols ? Ça fait tellement de chocolat !"),
+    line("Neerja", "A todos los niños les encanta el chocolate. Y la batidora se apaga sola.", "", "Every kid loves chocolate. And the mixer turns itself off.", "Every kid loves chocolate. And the mixer turns itself off.␞Toda criança adora chocolate. E a batedeira desliga sozinha.␞Tous les enfants adorent le chocolat. Et le batteur s'éteint tout seul."),
+    line("Liam", "Mi hermano quería hornearlas él mismo, pero está en fútbol.", "", "My brother wanted to bake them himself, but he's at soccer.", "My brother wanted to bake them himself, but he's at soccer.␞Meu irmão queria assar ele mesmo, mas está no futebol.␞Mon frère voulait les faire cuire lui-même, mais il est au foot."),
+    line("Neerja", "No pasa nada. En la feria, los niños las pueden decorar ellos mismos.", "", "That's OK. At the fair, the kids can decorate them themselves.", "That's OK. At the fair, the kids can decorate them themselves.␞Tudo bem. Na feira, as próprias crianças podem decorar.␞Ce n'est pas grave. À la fête, les enfants peuvent les décorer eux-mêmes."),
+    line("Liam", "¡Les va a encantar! ¡Mira, las hicimos todas!", "", "They'll love it! Look, we made all of them!", "They'll love it! Look, we made all of them!␞Eles vão adorar! Olha, a gente fez todos!␞Ils vont adorer ! Regarde, on les a tous faits !")
+  ],
+  chips: [
+    chip("¿Esta es…?", { vi: "Is this…?", th: "Is this…?␞Esta é…?␞C'est ça, … ?" }, 0),
+    chip("cada…", { vi: "each…", th: "each…␞cada…␞chaque…" }, 1),
+    chip("Eso es…", { vi: "That's…", th: "That's…␞Isso é…␞Ça, c'est…" }, 2),
+    chip("¡Les va a encantar!", { vi: "They'll love it!", th: "They'll love it!␞Eles vão adorar!␞Ils vont adorer !" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Estas galletas son para la feria.", vi: "These cookies are for the fair.", th: "These cookies are for the fair.␞Estes biscoitos são para a feira.␞Ces biscuits sont pour la fête.", image: "" },
+    { hanzi: "¿Me pasas esa cuchara?", vi: "Can you pass me that spoon?", th: "Can you pass me that spoon?␞Você me passa essa colher?␞Tu me passes cette cuillère ?", image: "" }
+  ],
+  arrangeMid: { tokens: ["tazón", "en", "una", "Pon", "cuchara", "cada"], answer: "Pon una cuchara en cada tazón", pinyin: "", vi: "Put a spoonful in each bowl." },
+  arrangeEnd: { tokens: ["chocolate", "es", "Eso", "mucho"], answer: "Eso es mucho chocolate", pinyin: "", vi: "That's a lot of chocolate." },
+  },
+  "l1-35": {
+  lines: [
+    line("Abeo", "Está lloviendo, así que no podemos ir en kayak.", "", "It's raining, so we can't go kayaking.", "It's raining, so we can't go kayaking.␞Está chovendo, então a gente não pode andar de caiaque.␞Il pleut, alors on ne peut pas faire de kayak."),
+    line("Leah", "Sí, pero podemos jugar cartas o contar cuentos en vez de eso.", "", "Yes, but we can play cards or tell stories instead.", "Yes, but we can play cards or tell stories instead.␞É, mas a gente pode jogar cartas ou contar histórias em vez disso.␞Oui, mais on peut jouer aux cartes ou raconter des histoires à la place."),
+    line("Abeo", "Prefiero salir, aunque esté mojado.", "", "I'd rather go outside, even if it's wet.", "I'd rather go outside, even if it's wet.␞Prefiro sair, mesmo que esteja molhado.␞Je préfère sortir, même si c'est mouillé."),
+    line("Leah", "Si para la lluvia, podemos ir. Sin embargo, el lago está frío ahora.", "", "If the rain stops, we can go. However, the lake is cold now.", "If the rain stops, we can go. However, the lake is cold now.␞Se a chuva parar, a gente pode ir. Só que o lago está frio agora.␞Si la pluie s'arrête, on peut y aller. Cependant, le lac est froid en ce moment."),
+    line("Abeo", "Hace más frío que ayer por el viento.", "", "It's colder than yesterday because of the wind.", "It's colder than yesterday because of the wind.␞Está mais frio que ontem por causa do vento.␞Il fait plus froid qu'hier à cause du vent."),
+    line("Leah", "¡Mira! ¡La puerta de la carpa se abrió sola!", "", "Look! The tent door opened by itself!", "Look! The tent door opened by itself!␞Olha! A porta da barraca abriu sozinha!␞Regarde ! La porte de la tente s'est ouverte toute seule !"),
+    line("Abeo", "¡Es solo el viento! Podemos esperar o hacer chocolate caliente.", "", "It's just the wind! We can either wait or make hot chocolate.", "It's just the wind! We can either wait or make hot chocolate.␞É só o vento! A gente pode esperar ou fazer chocolate quente.␞C'est juste le vent ! On peut attendre ou faire du chocolat chaud."),
+    line("Leah", "¡Chocolate caliente, como dices! Aunque está gris, es un gran día.", "", "Hot chocolate, like you say! Even though it's gray, it's a great day.", "Hot chocolate, like you say! Even though it's gray, it's a great day.␞Chocolate quente, como você disse! Mesmo com o tempo cinza, é um ótimo dia.␞Du chocolat chaud, comme tu dis ! Même s'il fait gris, c'est une super journée.")
+  ],
+  chips: [
+    chip("…, así que…", { vi: "…, so…", th: "…, so…␞…, então…␞…, alors…" }, 0),
+    chip("…porque…", { vi: "…because…", th: "…because…␞…porque…␞…parce que…" }, 1),
+    chip("Prefiero…", { vi: "I'd rather…", th: "I'd rather…␞Prefiro…␞Je préfère…" }, 2),
+    chip("en vez de eso", { vi: "instead", th: "instead␞em vez disso␞à la place" }, 3)
+  ],
+  grammar: [
+    { hanzi: "No salimos porque está lloviendo.", vi: "We're not going out because it's raining.", th: "We're not going out because it's raining.␞A gente não sai porque está chovendo.␞On ne sort pas parce qu'il pleut.", image: "" },
+    { hanzi: "Está lloviendo, por eso jugamos cartas.", vi: "It's raining, so we're playing cards.", th: "It's raining, so we're playing cards.␞Está chovendo, por isso a gente joga cartas.␞Il pleut, c'est pour ça qu'on joue aux cartes.", image: "" }
+  ],
+  arrangeMid: { tokens: ["podemos", "que", "lloviendo", "Está", "así", "no", "salir"], answer: "Está lloviendo así que no podemos salir", pinyin: "", vi: "It's raining, so we can't go out." },
+  arrangeEnd: { tokens: ["hay", "frío", "Hace", "porque", "viento"], answer: "Hace frío porque hay viento", pinyin: "", vi: "It's cold because it's windy." },
+  },
+  "l1-36": {
+  lines: [
+    line("Ryan", "¡Hola, Ana! Bienvenida a tu primera clase. ¿Sabes nadar?", "", "Hi, Ana! Welcome to your first lesson. Can you swim?", "Hi, Ana! Welcome to your first lesson. Can you swim?␞Oi, Ana! Bem-vinda à sua primeira aula. Você sabe nadar?␞Salut, Ana ! Bienvenue à ton premier cours. Tu sais nager ?"),
+    line("Ana", "No mucho. El año pasado no podía nadar. ¿Me ayudas?", "", "Not really. I couldn't swim last year. Will you help me?", "Not really. I couldn't swim last year. Will you help me?␞Não muito. No ano passado eu não conseguia nadar. Você me ajuda?␞Pas vraiment. L'année dernière, je ne savais pas nager. Tu m'aides ?"),
+    line("Ryan", "¡Claro! Primero, tienes que ponerte los lentes. Déjame ayudarte.", "", "Of course! First, you have to put on your goggles. Let me help you.", "Of course! First, you have to put on your goggles. Let me help you.␞Claro! Primeiro, você tem que colocar os óculos de natação. Deixa eu te ajudar.␞Bien sûr ! D'abord, tu dois mettre tes lunettes de natation. Laisse-moi t'aider."),
+    line("Ana", "¿Puedo quedarme en la parte baja? La parte profunda puede dar miedo.", "", "May I stay in the shallow end? The deep end might be scary.", "May I stay in the shallow end? The deep end might be scary.␞Posso ficar na parte rasa? A parte funda pode dar medo.␞Je peux rester dans le petit bain ? Le grand bain, ça peut faire peur."),
+    line("Ryan", "Sí. Hoy deberías quedarte cerca de la pared.", "", "Yes. You should stay near the wall today.", "Yes. You should stay near the wall today.␞Pode. Hoje você deveria ficar perto da borda.␞Oui. Aujourd'hui, tu devrais rester près du bord."),
+    line("Ana", "¿Algún día voy a ser una buena nadadora?", "", "Will I become a good swimmer one day?", "Will I become a good swimmer one day?␞Um dia eu vou ser uma boa nadadora?␞Un jour, je serai une bonne nageuse ?"),
+    line("Ryan", "¡Es muy probable! Solo sé valiente y mueve las piernas.", "", "Very likely! Just be brave and kick your legs.", "Very likely! Just be brave and kick your legs.␞É bem provável! É só ser corajosa e bater as pernas.␞C'est très probable ! Sois juste courageuse et bats des jambes."),
+    line("Ana", "¡Mira! ¡Puedo hacerlo! ¡Estoy nadando!", "", "Look! I can do it! I'm swimming!", "Look! I can do it! I'm swimming!␞Olha! Eu consigo! Estou nadando!␞Regarde ! J'y arrive ! Je nage !")
+  ],
+  chips: [
+    chip("¿Sabes…?", { vi: "Can you…? (know how)", th: "Can you…? (know how)␞Você sabe…?␞Tu sais… ?" }, 0),
+    chip("Tienes que…", { vi: "You have to…", th: "You have to…␞Você tem que…␞Tu dois…" }, 1),
+    chip("¿Puedo…?", { vi: "May I…?", th: "May I…?␞Posso…?␞Je peux… ?" }, 2),
+    chip("Deberías…", { vi: "You should…", th: "You should…␞Você deveria…␞Tu devrais…" }, 3)
+  ],
+  grammar: [
+    { hanzi: "Ana no sabe nadar todavía.", vi: "Ana can't swim yet.", th: "Ana can't swim yet.␞A Ana ainda não sabe nadar.␞Ana ne sait pas encore nager.", image: "" },
+    { hanzi: "¿Puedo quedarme aquí?", vi: "May I stay here?", th: "May I stay here?␞Posso ficar aqui?␞Je peux rester ici ?", image: "" }
+  ],
+  arrangeMid: { tokens: ["nadar", "Sabes"], answer: "Sabes nadar", pinyin: "", vi: "Can you swim?" },
+  arrangeEnd: { tokens: ["valiente", "Sé"], answer: "Sé valiente", pinyin: "", vi: "Be brave!" },
+  },
 };

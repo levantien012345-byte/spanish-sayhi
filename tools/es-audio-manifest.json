@@ -10929,6 +10929,3071 @@
 "voice": "es-MX-DaliaNeural",
 "topic": 28
 },
+"cb9c245f6cf4910a": {
+"text": "mundo",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"4b1e32f0da0b482d": {
+"text": "mundo.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"df097674e2ce4bca": {
+"text": "Hay muchos países en el mundo.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"d0f3107b53f37374": {
+"text": "Todo el mundo lo sabe.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"a5e60c4fcc3925f0": {
+"text": "país",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"6848f8b889787cd7": {
+"text": "país.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"dea9e84f012da9c5": {
+"text": "¿De qué país eres?",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"886b904b012dd099": {
+"text": "nacional",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"e197bd88e6c82016": {
+"text": "nacional.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"21a9545e66bbb609": {
+"text": "Visitamos un parque nacional.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"f32bd246b0b28e7e": {
+"text": "Hoy es fiesta nacional.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"d93ff7a5beb899cc": {
+"text": "bandera",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"25275e1bb9683d8b": {
+"text": "bandera.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"97019670eeeb4f83": {
+"text": "La bandera de México es verde, blanca y roja.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"10cbebf363a41e6d": {
+"text": "Cada país tiene su bandera.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"2e7f8e8c72e5a917": {
+"text": "estado",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"49e473351f84f78a": {
+"text": "estado.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"9e6f849289d8cf47": {
+"text": "México tiene treinta y dos estados.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"762431d499a29501": {
+"text": "Vivo en el estado de Jalisco.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"874900292abe84eb": {
+"text": "historia",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"cff04d7dbbaffc55": {
+"text": "historia.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"558cef9166d96006": {
+"text": "¡Me encanta la historia!",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"f663f3bdb145a3b1": {
+"text": "Me gusta la historia.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"93c67a5db434ea31": {
+"text": "guerra",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"48c18a3c07b1d68d": {
+"text": "guerra.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"3529a3cfca011243": {
+"text": "La guerra fue hace mucho tiempo.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"96a2fbaa163628d1": {
+"text": "Nadie quiere una guerra.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"8e60a80b015666bd": {
+"text": "paz",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"0501ec52cd0a95db": {
+"text": "paz.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"7ee249fc45120437": {
+"text": "Queremos vivir en paz.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"6dae5e3ecc6c25f9": {
+"text": "Queremos la paz.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"ddb46b446d802e2e": {
+"text": "político",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"a0b6a017f0978aeb": {
+"text": "político.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"fd179adc470143c3": {
+"text": "Había muchos problemas políticos.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"a0722aad5d56b6b7": {
+"text": "Es un problema político.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"3e46580cdde44111": {
+"text": "económico",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"61ffb801dd379a50": {
+"text": "económico.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"68fc9b6927993606": {
+"text": "El país tiene problemas económicos.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"b82d6d5be925b1f8": {
+"text": "Este restaurante es muy económico.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"aa9e7a649b57dd10": {
+"text": "común",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"ef13b57cf0523bb1": {
+"text": "común.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"ba87db9ecfb69cf2": {
+"text": "Es un nombre muy común.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"acea54782a326dc3": {
+"text": "Tenemos algo en común.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"5239d9e7ada97912": {
+"text": "entre",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"47f0f79dbb427ed0": {
+"text": "entre.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"b54e9c30614ef39c": {
+"text": "Hay paz entre los dos países.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"53e50e762ed4327d": {
+"text": "La tienda está entre el banco y el café.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"3adec85c041ea249": {
+"text": "museo",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"6eef9d36b75729c1": {
+"text": "museo.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"41e2e3f6850fa264": {
+"text": "Vamos al museo de historia.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"d50a82f667e51f3e": {
+"text": "¿Dónde está el museo?",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"2c3fca59ac5194ec": {
+"text": "casi",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"f0149675dc3b005e": {
+"text": "casi.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"d587cd900afcb89d": {
+"text": "Hay casi doscientos países.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"5d616d2eed97d446": {
+"text": "Casi nadie le creyó.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"addc6784c021ebfd": {
+"text": "en general",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"135123d17f1ff613": {
+"text": "en general.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"8cf62ce1dfc86b27": {
+"text": "En general, me gusta la historia.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"d40802d184c52ebf": {
+"text": "En general, la gente es amable.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"7b8d333e05f7deb7": {
+"text": "El mapa era muy viejo.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"68e15625c8d7813b": {
+"text": "Había muchos países en guerra.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"8ddf6b45c1c6d66b": {
+"text": "Sam visita el museo de historia con la señora Imani. Una sala grande es sobre el mundo. Hay casi doscientos países, y cada uno tiene una bandera nacional. La señora Imani también le muestra un mapa de los estados de México. Sam ve un mapa viejo de una gran guerra. La guerra fue hace mucho tiempo. En esa época había muchos problemas económicos y políticos. Ahora la paz es común entre la mayoría de los países. ¡En general, a Sam le encanta la historia!",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"5cbf20ce1cbd8395": {
+"text": "mundo, país, nacional, bandera",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"411efb994d5d9846": {
+"text": "país, nacional, bandera, estado",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"cbbca8a8e0f792eb": {
+"text": "nacional, bandera, estado, historia",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"c2da98b507c3caa3": {
+"text": "bandera, estado, historia, guerra",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"26cbeafad8613915": {
+"text": "estado, historia, guerra, paz",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"15106ed65c103f9e": {
+"text": "historia, guerra, paz, político",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"720e659cb4ef284c": {
+"text": "guerra, paz, político, económico",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"c5aa73837254ee50": {
+"text": "paz, político, económico, común",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"8b82286ab491a0ef": {
+"text": "político, económico, común, entre",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"23edb9100b58d785": {
+"text": "económico, común, entre, museo",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"64d8a1922ddf62e4": {
+"text": "común, entre, museo, casi",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"58a96b8e0dd20325": {
+"text": "entre, museo, casi, en general",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"4a171e74150fec97": {
+"text": "museo, casi, en general",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"b3634f49401181fa": {
+"text": "casi, en general",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"76cc2fd27f5c9391": {
+"text": "noticia",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"9f9363ec8a9c0808": {
+"text": "noticia.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"3a972d4eb78aea83": {
+"text": "Tengo una noticia para ti.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"7a1a4803cd5dae61": {
+"text": "La noticia la puso muy triste.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"46dfd5f9ec2ff444": {
+"text": "cuento",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"a2b4a9dac143b1a3": {
+"text": "cuento.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"4f5084c836e52d1a": {
+"text": "Mi abuela me cuenta un cuento.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"3982d2bb6b4077f1": {
+"text": "Es un cuento muy bonito.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"91e6b6a75835c147": {
+"text": "periódico",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"b8fd6ce09a387843": {
+"text": "periódico.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"d01eef76b4ccef70": {
+"text": "Leo el periódico de la escuela.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"a83621a3d48699f4": {
+"text": "Este es un periódico.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"7c30a245169fa698": {
+"text": "pasar",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"0376bc08cb5983b3": {
+"text": "pasar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"a1711f29bbd8f716": {
+"text": "¿Qué pasó?",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f4d10d9951622a80": {
+"text": "No volverá a pasar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"2820e045adb3755e": {
+"text": "investigar",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"d62fe4377a2f6338": {
+"text": "investigar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"8b5edbdbc1739f4a": {
+"text": "Voy a investigar el caso.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"c67974bc360c51d2": {
+"text": "La policía va a investigar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"655e786674d9d3e7": {
+"text": "prueba",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"9b3a960439071aba": {
+"text": "prueba.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"1d31b053175ee770": {
+"text": "¿Encontraste alguna prueba?",
+"voice": "es-PY-TaniaNeural",
+"topic": 30
+},
+"a802da9ad94e9869": {
+"text": "No tienen ninguna prueba.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"108ffcf2ca989957": {
+"text": "nota",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"ccf36f44c96410f9": {
+"text": "nota.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"2c1fbf461ce4bb3b": {
+"text": "Mira mis notas.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"338219f9f71c0be6": {
+"text": "Mi nota está por sobre el promedio.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"940e232682e7af27": {
+"text": "caso",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"3f67b3de9312fae2": {
+"text": "caso.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f9580ca64bd8f2b8": {
+"text": "¡Caso cerrado!",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"cae48c675494c64e": {
+"text": "Es un caso difícil.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"e5c6fde86910ded7": {
+"text": "actual",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"db805e1acff1309d": {
+"text": "actual.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"021cbab9cf0aa04b": {
+"text": "¿Cuál es la situación actual?",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"fc49a34e6d6c14b8": {
+"text": "Estoy satisfecho con mi salario actual.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f32e1ee366a1e150": {
+"text": "en realidad",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"4f059dddf549648c": {
+"text": "en realidad.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"bbcaf61f0b757fff": {
+"text": "En realidad, fue un pájaro.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"45a11a1d3088d93d": {
+"text": "En realidad, no tengo hambre.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f13f8e16a9f744f0": {
+"text": "leer",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"6e7186f8d2b60c41": {
+"text": "leer.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"438b062bf68766e8": {
+"text": "Me gusta leer cuentos.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"63666ff40b0b048c": {
+"text": "No sé leer.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f11f0d951c6afdb6": {
+"text": "reportero",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"e8f5b004e75859cd": {
+"text": "reportero.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f5bc5b860df2be20": {
+"text": "Ezinne es reportera.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"7af3c1e302268000": {
+"text": "El reportero hace muchas preguntas.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"a1cb6bd814e4e98b": {
+"text": "artículo",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"4392a85de0e2cac5": {
+"text": "artículo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"a9de4eba4c1873e8": {
+"text": "Escribo un artículo para el periódico.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"b15113cc6c086d38": {
+"text": "Quiero escribir un artículo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"6eb28d5e6d09ed83": {
+"text": "huella",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"02d29650ced2f6e0": {
+"text": "huella.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"8d33749656967153": {
+"text": "Hay huellas en el huerto.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"26638c6dc0619cf7": {
+"text": "Mira estas huellas.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"464d5b7bb200576f": {
+"text": "zorro",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"1fbc7b0a4ec2acd2": {
+"text": "zorro.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f445be79e7324652": {
+"text": "El zorro se llevó los tomates.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"28e7ef89267e4a8a": {
+"text": "El zorro es muy rápido.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f5ea28afb30bab2e": {
+"text": "Ayer pasó algo raro.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"d9fe460937d42107": {
+"text": "Ezinne investigó el caso.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"2a6a5d96422872ee": {
+"text": "Clara es la editora del periódico de la escuela. Ezinne le trae una noticia. Algo pasó en el huerto de la escuela. No quedaba ni un tomate. Algunos estudiantes dijeron que un zorro se los llevó. Ezinne investigó y tomó notas. Las pruebas eran claras. ¡En realidad, fue un pájaro! El número actual del periódico cuenta toda la historia.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"97cacb77734ebd4a": {
+"text": "noticia, cuento, periódico, pasar",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"ec15ab4b1b9e0936": {
+"text": "cuento, periódico, pasar, investigar",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"daed662e2de20c1f": {
+"text": "periódico, pasar, investigar, prueba",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"ca0516bb187d8ae2": {
+"text": "pasar, investigar, prueba, nota",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"abecd8485bd60975": {
+"text": "investigar, prueba, nota, caso",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"fec73eee05c4b047": {
+"text": "prueba, nota, caso, actual",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"bc58c5b9e481907e": {
+"text": "nota, caso, actual, en realidad",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"5eb2dbd707dfdf06": {
+"text": "caso, actual, en realidad, leer",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"cf3a65a9ad2279ab": {
+"text": "actual, en realidad, leer, reportero",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"2184bad4f89a781a": {
+"text": "en realidad, leer, reportero, artículo",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"58217e45b5556d36": {
+"text": "leer, reportero, artículo, huella",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"17a5151a16382911": {
+"text": "reportero, artículo, huella, zorro",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"74e66a1074882173": {
+"text": "artículo, huella, zorro",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"ec064127fe007015": {
+"text": "huella, zorro",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"1209d955aee60572": {
+"text": "sociedad",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"11cb5b3f0faf792f": {
+"text": "sociedad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"d452032ea9c06aa4": {
+"text": "Es bueno para nuestra sociedad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"5f056fb2bd425f1f": {
+"text": "Vivimos en una sociedad moderna.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"8015f8f55a093315": {
+"text": "comunidad",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"ad31871db5339157": {
+"text": "comunidad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"a7fd8b749ac3f961": {
+"text": "Nuestra comunidad es muy unida.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"658d9e59351d0b65": {
+"text": "Ayudo a mi comunidad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"d1638f2a892feb85": {
+"text": "gobierno",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"645d9280683b8fab": {
+"text": "gobierno.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"db551372c2551baa": {
+"text": "El gobierno va a pagar la mitad.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"96c38e35f64611a8": {
+"text": "¿Nos va a ayudar el gobierno?",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"2353119954f12861": {
+"text": "ley",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"a034c0a9b65fa4a6": {
+"text": "ley.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"fc10304cbb91f08d": {
+"text": "La ley es igual para todos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"f1f8ea34678d180f": {
+"text": "Es la ley.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"41de51748079d66f": {
+"text": "votar",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"6c31c6aa2d7e886b": {
+"text": "votar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"9cc26b2684ac9e7f": {
+"text": "Esta noche vamos a votar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"cd7791a3720ff992": {
+"text": "¿A quién vas a votar?",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"f815dff6b32cc633": {
+"text": "norma",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"eb2dd0f14872e434": {
+"text": "norma.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"0366618bc6f92dcc": {
+"text": "Hay que seguir las normas.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"b1694193c3fa6b8f": {
+"text": "Esa es la norma del pueblo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"f8d04a500c74a9e3": {
+"text": "permitir",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"edeb5ddc674959c3": {
+"text": "permitir.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"ec6ad2bfa5b98e06": {
+"text": "No se permiten perros.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"ec844165691c0602": {
+"text": "Mis padres no me permiten salir tarde.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"1d91025c5da02ff1": {
+"text": "prohibido",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"aca75da518a20264": {
+"text": "prohibido.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"7095f0b0eddae8d9": {
+"text": "Está prohibido fumar aquí.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"ea65d14feff6a614": {
+"text": "Fumar está prohibido en el tren.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"b7bc7e4756d0e81f": {
+"text": "seguro",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"6d3a0950db1e91ca": {
+"text": "seguro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"332944dfb853ef46": {
+"text": "El parque es seguro para los niños.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"b12d773d32023ad1": {
+"text": "No estoy seguro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"13ccdb4260cef6c7": {
+"text": "justo",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"cf270b717f0e9295": {
+"text": "justo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"66a454e81606f088": {
+"text": "Me parece justo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"d20ea390a66ae5ef": {
+"text": "¡No es justo!",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"6fd2b1d8d68e5b30": {
+"text": "vecino",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"92bfd655791d05c7": {
+"text": "vecino.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"fbfbd0e042129b85": {
+"text": "Mi vecino es muy amable.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"9a9299c74968ac25": {
+"text": "Él es mi vecino.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"e2a4e102d1291520": {
+"text": "parque",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"585018d1d2e6c3e8": {
+"text": "parque.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"9d68ea9ca14e8274": {
+"text": "Queremos un parque nuevo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"d4e0a17ca2537735": {
+"text": "Hay mucha gente en el parque.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"82502f653eeb36f3": {
+"text": "beneficio",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"58e77bfa0855bd11": {
+"text": "beneficio.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"47c2fe5ad66cb428": {
+"text": "El parque es un gran beneficio para todos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"ef4f8329a4001351": {
+"text": "El ejercicio tiene muchos beneficios.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"a8da0464f9e3681d": {
+"text": "ciudadano",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"c506b1ff6a17fc06": {
+"text": "ciudadano.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"ca284fe27f79e5ac": {
+"text": "Todos los ciudadanos pueden votar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"3bee7d33b1dd8362": {
+"text": "Soy un ciudadano francés.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"85e7d7434f8c363d": {
+"text": "valorar",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"aca538edb3e6686e": {
+"text": "valorar.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"97af021e539aac38": {
+"text": "Aquí valoramos a las familias.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"85b68ae39dfa18fd": {
+"text": "Valoro mucho tu ayuda.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"567ce56c52f292a3": {
+"text": "Hay que poner una cerca.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"0f8665b198b520a8": {
+"text": "Está prohibido correr aquí.",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"d67b39ff49752ec8": {
+"text": "Hay una reunión en el salón de la comunidad. Los vecinos quieren un parque nuevo. Muchas familias piden un lugar seguro para jugar. El gobierno va a pagar la mitad del parque. La ley exige una cerca, y no se permiten perros en los juegos. Esa es la norma del pueblo. Nadie puede obligar a la gente a votar. Todos piensan que el parque es un gran beneficio. ¡La mayoría vota que sí!",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"6244fb7f5a5e0a98": {
+"text": "sociedad, comunidad, gobierno, ley",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"1cf3efa289a4b886": {
+"text": "comunidad, gobierno, ley, votar",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"de31c6bdab7b91f5": {
+"text": "gobierno, ley, votar, norma",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"028be272c2e9a4af": {
+"text": "ley, votar, norma, permitir",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"98c204b202bf85d5": {
+"text": "votar, norma, permitir, prohibido",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"f3392d5bd8e2e7bf": {
+"text": "norma, permitir, prohibido, seguro",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"fa26a833ed970124": {
+"text": "permitir, prohibido, seguro, justo",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"6eb240c506130137": {
+"text": "prohibido, seguro, justo, vecino",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"bbc7c18ac98a651b": {
+"text": "seguro, justo, vecino, parque",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"21811172b51cf80c": {
+"text": "justo, vecino, parque, beneficio",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"1514d2e6b537d3e8": {
+"text": "vecino, parque, beneficio, ciudadano",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"fa3316405d329bab": {
+"text": "parque, beneficio, ciudadano, valorar",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"4cc88e365ab33444": {
+"text": "beneficio, ciudadano, valorar",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"9c1b9da143903f3e": {
+"text": "ciudadano, valorar",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"fbaa940588a03b4f": {
+"text": "dentro",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"2d3507c2820d505d": {
+"text": "dentro.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"b0582246e7b4caeb": {
+"text": "La gatita está dentro de la caja.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"749799d764f1e3b6": {
+"text": "Quiero ver lo que hay dentro.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"1d49fc0933514db9": {
+"text": "afuera",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"0cd29fc54edc0c89": {
+"text": "afuera.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"15b31d96897dc302": {
+"text": "Los niños juegan afuera.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"f037ee1c8fd58cae": {
+"text": "No podemos jugar afuera porque está lloviendo.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"87ef96c331be72d9": {
+"text": "debajo",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"bf2f37137a2abd99": {
+"text": "debajo.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9b452bdcd6d0d9f6": {
+"text": "¿Está debajo de la mesa?",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"617a0ce0643b43eb": {
+"text": "El perro duerme debajo de la cama.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9ffea9273da9e872": {
+"text": "encima",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"6a6cec162fdb5c07": {
+"text": "encima.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"45b85b8b7e23732b": {
+"text": "Está encima de nuestras cabezas.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"945822a76f3c4557": {
+"text": "La luna estaba por encima del horizonte.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"6919d6353a2a0be0": {
+"text": "sobre",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"ac1d597f84e05c61": {
+"text": "sobre.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"26f15ecf4bc748ef": {
+"text": "El libro está sobre la mesa.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"982c4c141646d7c5": {
+"text": "¿Qué sabes sobre él?",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9ff236377f455eec": {
+"text": "detrás",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"54c83097377e2508": {
+"text": "detrás.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"800628f3e1ddcea3": {
+"text": "No está detrás de las flores.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"758c173eb51ae250": {
+"text": "Me escondí detrás del árbol.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"6a63fd77f3e05e9d": {
+"text": "delante",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"56ed83c96404dace": {
+"text": "delante.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"2696e4edb39d7f26": {
+"text": "Yan está delante del árbol.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"cf1c60abe759a84d": {
+"text": "Hay un carro delante de la casa.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"52d327c35848d7e8": {
+"text": "alrededor",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"ac219f5ae024c00c": {
+"text": "alrededor.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"1c3a7377f13ba3a5": {
+"text": "Caminamos alrededor del jardín.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"426696a521975465": {
+"text": "Miré alrededor, pero no vi a nadie.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"854cf9b64ec4eb8a": {
+"text": "hacia",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"b99cde3e81827bbd": {
+"text": "hacia.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"064e80c904e0138f": {
+"text": "Las huellas van hacia el árbol.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"82f157b170d2f90e": {
+"text": "Él me preguntó hacia dónde ir.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"1e06e6dac28b3890": {
+"text": "desde",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9cb2339f7bf82ab4": {
+"text": "desde.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"ed62aaaf04c27134": {
+"text": "Luke viene desde la casa de al lado.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"cba255110c19dcd0": {
+"text": "Vivo aquí desde 2020.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9c999becf437c467": {
+"text": "a través de",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"6578929ccdb93695": {
+"text": "a través de.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"150b0d1af98a9109": {
+"text": "Caminan a través del pasto.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9a6f33780bb9671f": {
+"text": "La luz entra a través de la ventana.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"502f70bb676f9f63": {
+"text": "bajar",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"3a76eaaa6b3f4435": {
+"text": "bajar.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"1392fa2e8782ebc9": {
+"text": "¡Baja, pequeña!",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"3459aac9b69380b8": {
+"text": "Lo oí bajar por las escaleras.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"7a9bf312b1960a5a": {
+"text": "saltar",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"155c5fbd64a6cb83": {
+"text": "saltar.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9784c318ceca441c": {
+"text": "¡Salta a mis brazos!",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"8adff2960e6af10b": {
+"text": "Voy a saltar.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9271ab12f7023670": {
+"text": "gatito",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"a813f2a7f60ab8fb": {
+"text": "gatito.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"52576de12f40eec9": {
+"text": "Mi gatito duerme en su cama.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"5141963423fd91ee": {
+"text": "El gatito es muy pequeño.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"65ec920cb42d2057": {
+"text": "rama",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"a1e69498984fca2f": {
+"text": "rama.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"f087fabb5403b94b": {
+"text": "Está en una rama.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"17131fdf3f327855": {
+"text": "Una rama de olivo simboliza la paz.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"d9161ceb9f6d4d2d": {
+"text": "El gato está encima de la cama.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"090d84b8a0ce5fe3": {
+"text": "Las llaves están dentro del cajón.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"7122722b56858142": {
+"text": "La gatita de Yan no está en su cama. Luke viene desde la casa de al lado para ayudar. Buscan debajo de la mesa y detrás de las flores. Luego ven huellas junto a la reja. Las huellas van a través del pasto, hacia el árbol grande. ¡La gatita está en una rama, encima de sus cabezas! Yan se pone delante del árbol. La gatita salta de la rama a sus brazos. Después, caminan juntos alrededor del jardín.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"92b61de6626ab617": {
+"text": "dentro, afuera, debajo, encima",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"c51a7098af0e662b": {
+"text": "afuera, debajo, encima, sobre",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9cf1a5277626c21a": {
+"text": "debajo, encima, sobre, detrás",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"d5af0a8a4a674f97": {
+"text": "encima, sobre, detrás, delante",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"e2d853c42330fce3": {
+"text": "sobre, detrás, delante, alrededor",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"129f83b30fab57e5": {
+"text": "detrás, delante, alrededor, hacia",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"16e378c2f9901836": {
+"text": "delante, alrededor, hacia, desde",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"7490a8278bd8d102": {
+"text": "alrededor, hacia, desde, a través de",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"164e575186d31043": {
+"text": "hacia, desde, a través de, bajar",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"cffec608cd911e2e": {
+"text": "desde, a través de, bajar, saltar",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"8ed10c1d8966fbb9": {
+"text": "a través de, bajar, saltar, gatito",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"81c9e68027551491": {
+"text": "bajar, saltar, gatito, rama",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"43def714999b796b": {
+"text": "saltar, gatito, rama",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"bbba7136dcb60054": {
+"text": "gatito, rama",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9030c4df6adca92b": {
+"text": "qué",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"6563286884cddabf": {
+"text": "qué.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"01ce2ba7906fe73f": {
+"text": "¿Qué es esto?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"212d5dc825b99aa7": {
+"text": "¿Qué quieres comer?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"fbc7949ffd242d75": {
+"text": "quién",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"1c0ac837a82056dc": {
+"text": "quién.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"5dd026c1de013ba8": {
+"text": "¿Quién puede ayudarme?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"a49a04174f12b3de": {
+"text": "¿De quién es?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"5b9943e24c13ff62": {
+"text": "cuál",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"f2245ebefc25a4ef": {
+"text": "cuál.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"890470f8212269cb": {
+"text": "¿Cuál es tu mochila?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"f89243b39379b492": {
+"text": "¿Cuál es el problema?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"e311c57df6c9a042": {
+"text": "cuándo",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"c0271ebfac47b200": {
+"text": "cuándo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"3955bab6836fc443": {
+"text": "¿Cuándo la tuviste por última vez?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"44c0a9101d1536ea": {
+"text": "Si no es ahora, ¿cuándo?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"45bbc6806c5e3b9d": {
+"text": "por qué",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"7a2d52251b3c6386": {
+"text": "por qué.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"fafbb8793898de02": {
+"text": "¿Por qué estás tan feliz?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"7f0931ade2bb5e6f": {
+"text": "¿Por qué no vienes?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"a429cf1061f1ff52": {
+"text": "cómo",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"eb4849d8e5b94a6e": {
+"text": "cómo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"914882257bdd1d44": {
+"text": "¿Cómo la perdiste?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"4967d44d913b4ec6": {
+"text": "¿Cómo estás?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"7689da02978d2a05": {
+"text": "tal vez",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"20765de23dffa96b": {
+"text": "tal vez.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"0fbd27281d709d5f": {
+"text": "Tal vez está en el tren.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"92fedde518be8a09": {
+"text": "Tal vez mañana.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"bca1c5906fb876e7": {
+"text": "quizás",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"3b8a73dfdfb8f659": {
+"text": "quizás.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"c56262378efe9e66": {
+"text": "Quizás todavía está ahí.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"35b575289d5ef48d": {
+"text": "Quizás ella venga mañana.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"e9588514ac031262": {
+"text": "probablemente",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"b9080e36c995488f": {
+"text": "probablemente.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"5e9aeda165558144": {
+"text": "Probablemente la dejé en mi asiento.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"13bc3c9f150c5bca": {
+"text": "Probablemente estaré ocupado esta tarde.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"ef568495e986d717": {
+"text": "sin duda",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"8f568cb448a0727c": {
+"text": "sin duda.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"68f8f9eafc047a13": {
+"text": "¡Sin duda es la mía!",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"b63d297177d96e09": {
+"text": "Es, sin duda, el mejor.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"a4f6433a1b183ba0": {
+"text": "mochila",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"0d1c74976e681870": {
+"text": "mochila.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"cacc7af22ac38ac8": {
+"text": "Perdí mi mochila azul.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"291e6ed97e5b7b06": {
+"text": "¿Tienes algo de comer en tu mochila?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"5ba395147197f6ca": {
+"text": "asiento",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"9e1824e458d4d810": {
+"text": "asiento.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"b3fbfd05fa935f04": {
+"text": "¿Este asiento está libre?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"8d45cd760175211a": {
+"text": "¿Dónde está mi asiento?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"efe5e79f9722d7d7": {
+"text": "olvidar",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"de9c6fd3d127c8ce": {
+"text": "olvidar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"dd103676b097d5c9": {
+"text": "Olvidé mi mochila en el tren.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"ee32d27c54304c0e": {
+"text": "No te puedo olvidar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"a17bd36b4c692895": {
+"text": "perdido",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"6cd770e320dd1686": {
+"text": "perdido.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"d9d22fbef1905778": {
+"text": "Estoy perdido.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"1f11333dbe05ad37": {
+"text": "El perro está perdido.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"6ec97b7121994e67": {
+"text": "revisar",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"9af0b1894fc0bc43": {
+"text": "revisar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"ba97051c1f75efbc": {
+"text": "Voy a revisar la lista.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"022b4d0416fbc947": {
+"text": "Revisa tu mochila.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"11caa673318c8e4d": {
+"text": "¿Dónde está la oficina?",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"d7de01ca884171cb": {
+"text": "¿Por qué llegas tarde? Porque perdí el tren.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"70fde94722f449ba": {
+"text": "Thomas perdió su mochila en la estación de tren. No estaba seguro dónde. ¿Quién podía ayudarlo? Fue a la oficina de objetos perdidos. Rosa le preguntó cuándo y cómo la perdió. Thomas dijo que probablemente fue en el tren de las diez. Rosa revisó si alguien la encontró. ¿Por qué estaba tan feliz Thomas? ¡Su mochila estaba ahí de verdad!",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"d33432dbd9c9b41d": {
+"text": "qué, quién, cuál, cuándo",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"65f4a36c6a9ddc7b": {
+"text": "quién, cuál, cuándo, por qué",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"d9b3e3886d1b6696": {
+"text": "cuál, cuándo, por qué, cómo",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"bcfc1cb333a3688f": {
+"text": "cuándo, por qué, cómo, tal vez",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"102a361b1fa82984": {
+"text": "por qué, cómo, tal vez, quizás",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"86b3a24c49e5f15e": {
+"text": "cómo, tal vez, quizás, probablemente",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"63d967ae90515481": {
+"text": "tal vez, quizás, probablemente, sin duda",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"9a497fd4267dd274": {
+"text": "quizás, probablemente, sin duda, mochila",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"24f6e4c71bb129a4": {
+"text": "probablemente, sin duda, mochila, asiento",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"4839a31abd73bd48": {
+"text": "sin duda, mochila, asiento, olvidar",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"bb185fd798ea5e2f": {
+"text": "mochila, asiento, olvidar, perdido",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"7bb29664bc0a8584": {
+"text": "asiento, olvidar, perdido, revisar",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"6033357d788fc83b": {
+"text": "olvidar, perdido, revisar",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"abccc63ad5ac3237": {
+"text": "perdido, revisar",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"d65c3e892354b17a": {
+"text": "el",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"0b2b47b267ef6e85": {
+"text": "el.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"2080bbb74bf254f1": {
+"text": "El chocolate es delicioso.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"ccda5ff6019225ee": {
+"text": "El libro es nuevo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"68bca10eea2ba33f": {
+"text": "un",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"3c4952b4e65aaeb3": {
+"text": "un.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"456a7e515a05295c": {
+"text": "Tengo un perro.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"22f1f718d872a224": {
+"text": "Sí, un poquito.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"9294ab38039f60d2": {
+"text": "lo",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"bbecb789b40a1a05": {
+"text": "lo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"d49456c4580d25de": {
+"text": "Lo hago yo.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"50dcc27d0562623e": {
+"text": "¡No lo hagas!",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"915940299608bfc7": {
+"text": "nosotros",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"5d8b19cd589789ed": {
+"text": "nosotros.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"7559df0e6af58fb6": {
+"text": "Nosotros hacemos las galletas.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"cbf50bd4ede167e7": {
+"text": "No somos nosotros.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"0d2633608e0287b0": {
+"text": "ellos",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"35f2b8bbe0de55b1": {
+"text": "ellos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"69a57196751ec8eb": {
+"text": "Ellos van a la feria.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"486967fc0349bb48": {
+"text": "¿Ellos pueden verme?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"b3aa33b34e1b14e4": {
+"text": "este",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"d6d4f45debe34db4": {
+"text": "este.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"5b47342ef95d032a": {
+"text": "¿Esta es la receta?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"6ede5d2a111c0c3d": {
+"text": "Este pastel es para ti.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"b7505a8df3abe931": {
+"text": "ese",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"69bf0dee48f4d60e": {
+"text": "ese.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"c4db29239fc836b7": {
+"text": "Ese tazón es grande.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"ce6ef80cbbc830cf": {
+"text": "¿Quién es ese chico?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"be39af610558299c": {
+"text": "esto",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"199c064d687a6b03": {
+"text": "esto.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"f45140f001d5fb76": {
+"text": "eso",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"416705c29bf88cee": {
+"text": "eso.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"4524fbe3c1186f3f": {
+"text": "Eso es mucho chocolate.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"3821087041122080": {
+"text": "¿Qué es eso?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"74767fb71638182a": {
+"text": "cada",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"2687ab8e4c67fbeb": {
+"text": "cada.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"eba5d3f1bdc06288": {
+"text": "Pon una cuchara en cada tazón.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"5addce84cf5b60f8": {
+"text": "La quiero cada vez más.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"0b2c6b193891023c": {
+"text": "ambos",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"13740005a8210d73": {
+"text": "ambos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"6d7f21f71a2b0850": {
+"text": "Ambos tazones están llenos.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"595bb923bca076df": {
+"text": "¿Por qué no ambos?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"96dffc0734f25bd0": {
+"text": "tanto",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"6ed6e94328cce724": {
+"text": "tanto.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"1b36b5096cb95613": {
+"text": "¡Es tanto chocolate!",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"e07bb73b543330c2": {
+"text": "Si es así, tanto mejor.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"5c81509de86019f7": {
+"text": "cualquier",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"fc0f92b5f9ca3fe8": {
+"text": "cualquier.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"2d64019be95a8b1c": {
+"text": "Puedes elegir cualquier color.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"3ab4627a03b1d21f": {
+"text": "Llámame a cualquier hora.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"262298dc644e7244": {
+"text": "receta",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"7fbb08139b5ebb9d": {
+"text": "receta.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"a546a0398d96ec49": {
+"text": "Esta receta es fácil.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"d8850ebc4cf6b74a": {
+"text": "¿Me das la receta?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"7499aced43869b27": {
+"text": "chocolate",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"c8dc0198146e8c8d": {
+"text": "chocolate.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"1dd0810358c3fbb5": {
+"text": "¿Tenemos chocolate?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"59c155bb960a72fc": {
+"text": "No me gusta el chocolate.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"f110f3116c767f66": {
+"text": "Estas galletas son para la feria.",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"b1fd50317c4ee5d5": {
+"text": "¿Me pasas esa cuchara?",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"456c726c43be97d2": {
+"text": "Neerja tiene una panadería. Hoy Liam la ayuda. Hacen galletas para la feria de la escuela. Cada tazón lleva un poco de chocolate. La batidora grande se apaga sola cuando termina. El hermano de Liam quería hornear él mismo, pero tenía fútbol. En la feria, los niños van a decorar las galletas ellos mismos. ¡Es un día tan divertido para los dos!",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"f67e29e059bee122": {
+"text": "el, un, lo, nosotros",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"2a2856d171e8ea8c": {
+"text": "un, lo, nosotros, ellos",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"d179f65e194f2e45": {
+"text": "lo, nosotros, ellos, este",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"1c57978b820c2a11": {
+"text": "nosotros, ellos, este, ese",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"03f954e93fd6ea0e": {
+"text": "ellos, este, ese, esto",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"cf46deeef9f9e52b": {
+"text": "este, ese, esto, eso",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"023dbf53009554a7": {
+"text": "ese, esto, eso, cada",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"22f982330a604707": {
+"text": "esto, eso, cada, ambos",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"0d03a86ea3728cc7": {
+"text": "eso, cada, ambos, tanto",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"7f34d1ae148c227d": {
+"text": "cada, ambos, tanto, cualquier",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"55959bf278df5512": {
+"text": "ambos, tanto, cualquier, receta",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"3293bf79389e2b4b": {
+"text": "tanto, cualquier, receta, chocolate",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"5730b4b3ab6dfced": {
+"text": "cualquier, receta, chocolate",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"fba0d7effba0df89": {
+"text": "receta, chocolate",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"a1fce4363854ff88": {
+"text": "y",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"8053bd28237c56e6": {
+"text": "y.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7892acea2e012a7b": {
+"text": "Leah y Abeo están en el campamento.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"1a587e007c8637d6": {
+"text": "¿Y ahora qué piensas?",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"65c74c15a686187b": {
+"text": "o",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"ec3916f8cd89c7b5": {
+"text": "o.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"9407d692f58b3e71": {
+"text": "¿Quieres té o chocolate?",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"fb8c72dec49094b3": {
+"text": "¿Sí o no?",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"0db9df7d8e7ff24a": {
+"text": "pero",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"e05893a9b58e65a9": {
+"text": "pero.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"4e5447801b1423cb": {
+"text": "Está mojado, pero quiero salir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"3dfba1144ad708dd": {
+"text": "¿Pero por qué?",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"c38e30ff24695314": {
+"text": "así que",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"2963db9ae97fd0a4": {
+"text": "así que.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"fb497f485f25d919": {
+"text": "Está lloviendo, así que no podemos salir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"099e122409dac18e": {
+"text": "Tengo hambre, así que voy a comer.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"0ecb91a89d8d53ae": {
+"text": "porque",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"ba742e2810995a94": {
+"text": "porque.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"25003e115ae513cb": {
+"text": "Hace frío porque hay viento.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"d98aee1e4dcf81ec": {
+"text": "Estudio español porque me gusta.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"97a62ad21d79c01c": {
+"text": "si",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"8ec00a01b90ba528": {
+"text": "si.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"a54d6b290a4d9167": {
+"text": "Si para la lluvia, podemos ir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"565d3c6bf3131895": {
+"text": "¡Ven si puedes!",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"83b5f381c8de7353": {
+"text": "aunque",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"38dd86c2e367f047": {
+"text": "aunque.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"ac6f6e6202548794": {
+"text": "Aunque está gris, es un gran día.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"67a14e9e3be3d1aa": {
+"text": "Aunque estaba cansada, siguió trabajando.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"e98bc86c88e021ac": {
+"text": "sin embargo",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"68f04668b82faf8c": {
+"text": "sin embargo.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"b6ff3556144d3dc1": {
+"text": "Sin embargo, el lago está frío.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"3f638fc8bf12e572": {
+"text": "Es caro; sin embargo, lo quiero.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"383b26400ee5bfa3": {
+"text": "en vez de",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7769b867fe97c8b3": {
+"text": "en vez de.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7602a3a8ca8133e5": {
+"text": "Jugamos cartas en vez de salir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"5ccc31a7a7e41311": {
+"text": "Toma agua en vez de refresco.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"9410b07246f16a57": {
+"text": "por eso",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"75eaaa5ec01c6c07": {
+"text": "por eso.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"afc89552addbdcd0": {
+"text": "Por eso nos quedamos aquí.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"e48643e2e85c7379": {
+"text": "Estoy cansado, por eso me voy a casa.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"0154ae87e901edfc": {
+"text": "preferir",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"48d3bcea888fbd0d": {
+"text": "preferir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"9db473c5d77cb98d": {
+"text": "Prefiero salir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"6688608d4a73149b": {
+"text": "¿Prefieres té o café?",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"ea3dc747f15400ac": {
+"text": "como",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7a71dcb0e3a04726": {
+"text": "como.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"1b323db5ae458466": {
+"text": "¡Chocolate caliente, como dices!",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"b13dddaac5c29771": {
+"text": "Soy como mi madre.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"13bf109a259000c1": {
+"text": "lago",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"93df0322fd605530": {
+"text": "lago.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"bac882964fecf1a8": {
+"text": "El lago está muy frío.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7ba39a143f1eaafe": {
+"text": "El lago tiene un agua muy clara.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"ea05f5848a683d2f": {
+"text": "viento",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"174b02dea1b0f6fa": {
+"text": "viento.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"1c8aea470b89eaf5": {
+"text": "¡Es solo el viento!",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"bb0bddad262d30df": {
+"text": "Esta mañana hace mucho viento, ¿no?",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"39c54dba1bd49aa7": {
+"text": "carpa",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7b4a77f3ffc63bf4": {
+"text": "carpa.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"ba22b170ae65f2c1": {
+"text": "Dormimos en una carpa.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"84cd5f0e7793f571": {
+"text": "La carpa es grande.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"aa314a9478dafee1": {
+"text": "No salimos porque está lloviendo.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"5a1755f04e9b3289": {
+"text": "Está lloviendo, por eso jugamos cartas.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"6bdcd33a1ba133ca": {
+"text": "Abeo y Leah están en un campamento junto a un lago. Está lloviendo, así que no pueden ir en kayak. Abeo prefiere salir, aunque está mojado. Sin embargo, el lago está más frío que ayer. Por eso, juegan cartas en vez de salir. ¡De repente, la puerta de la carpa se abre sola! Pero es solo el viento. Pueden esperar o hacer chocolate caliente, y eligen el chocolate caliente.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"87550e3096b694f7": {
+"text": "y, o, pero, así que",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"18566f3d22a4b431": {
+"text": "o, pero, así que, porque",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"fd90b464c602819a": {
+"text": "pero, así que, porque, si",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"0c9486ba4681644f": {
+"text": "así que, porque, si, aunque",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"df4f88a3007cf495": {
+"text": "porque, si, aunque, sin embargo",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"44cdfe6bedf5f5fb": {
+"text": "si, aunque, sin embargo, en vez de",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"b0f14a632b3bb478": {
+"text": "aunque, sin embargo, en vez de, por eso",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"eee9c12cf46a0d30": {
+"text": "sin embargo, en vez de, por eso, preferir",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"62ee4d22261c0103": {
+"text": "en vez de, por eso, preferir, como",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"04b8a23fbc7001e4": {
+"text": "por eso, preferir, como, lago",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"1d3b46ef14248c88": {
+"text": "preferir, como, lago, viento",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"7d19744eb16777a3": {
+"text": "como, lago, viento, carpa",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"6ee514bb29681407": {
+"text": "lago, viento, carpa",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"590ab344b730523a": {
+"text": "viento, carpa",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"f0e948db590cf453": {
+"text": "ser",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"255020d0c60ebde3": {
+"text": "ser.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"ad7506d1b5ec1797": {
+"text": "Quiero ser una buena nadadora.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"cff992915c1f2c94": {
+"text": "No puede ser.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"d58646be575a364b": {
+"text": "estar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"8f59ad5393ed4ac7": {
+"text": "estar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"89b7f5872a04704a": {
+"text": "Estoy en la piscina.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"4aab1f16f4249353": {
+"text": "¿Dónde podría estar ella?",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"b9496b859b23ab8c": {
+"text": "tener que",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"05c797cbfa55ef55": {
+"text": "tener que.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"35e577de5a80e349": {
+"text": "Tienes que ponerte los lentes.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"32ab87259201d455": {
+"text": "Tengo que estudiar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"09b1a81d8a162d9b": {
+"text": "hay que",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"8466a9a54fef9a71": {
+"text": "hay que.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"b301d2575e981488": {
+"text": "Hay que tener cuidado.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"5374a680cd40a3a5": {
+"text": "Hay que practicar todos los días.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"9390298f3fb0c5b1": {
+"text": "no",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"3b20ece829b0bd68": {
+"text": "no.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"459d43ede001f18e": {
+"text": "No sé nadar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1b2d883c351c83c0": {
+"text": "No, gracias.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"13e0f743ae852792": {
+"text": "dejar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"e2f1da0053d3de7b": {
+"text": "dejar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"e8e5ed305ae56244": {
+"text": "Déjame ayudarte.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1bf82b64d3dfc0fa": {
+"text": "No puedo dejar que leas eso.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"e702f3b939ba85c7": {
+"text": "quedarse",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"722ab3b59fbd89c1": {
+"text": "quedarse.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"4937df07d33fa5b9": {
+"text": "Hoy deberías quedarte cerca de la pared.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"c8812f0938aac033": {
+"text": "Me quedo en casa hoy.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"3f5c5d6ba909759e": {
+"text": "nadar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"5c84f689704e1a63": {
+"text": "nadar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"47cddcf1244f3485": {
+"text": "¿Sabes nadar?",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"54e855a88775cc8f": {
+"text": "Nado todos los días.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"7c0ae3420577b429": {
+"text": "nadador",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"a53c43fc519652a4": {
+"text": "nadador.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"c1fb526928e64b77": {
+"text": "Mi hermana es una gran nadadora.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"03075bbe7ef51ea8": {
+"text": "Él es mejor nadador que yo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"b23786ab3320540f": {
+"text": "profundo",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"e8aa63871969e689": {
+"text": "profundo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"84ab27ed9005ec9e": {
+"text": "La parte profunda da miedo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"85a0f604f5651bcb": {
+"text": "¡Qué profundo es este lago!",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"dd4d62010a4cfc69": {
+"text": "valiente",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"a19927a319f74d2b": {
+"text": "valiente.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"a99692270de001d7": {
+"text": "¡Sé valiente!",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"8fde869345061c9e": {
+"text": "Él era valiente.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"b90f3c26a4734a89": {
+"text": "probable",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"ce0f93798ba69381": {
+"text": "probable.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"191bf4344c55c2b9": {
+"text": "¡Es muy probable!",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"3edfc869d2a7b270": {
+"text": "Es probable que llueva.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"e0ea7cf2eeb699d7": {
+"text": "intentar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"125d8d1d1e2c4f3f": {
+"text": "intentar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"a55decca55f36cb2": {
+"text": "Voy a intentarlo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"f12fe016c5d100f5": {
+"text": "Quiero intentar algo nuevo.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"73b637a645b28be7": {
+"text": "piscina",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"2967ec6fc47e6cba": {
+"text": "piscina.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"f8070efea890f48d": {
+"text": "La piscina está fría.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"3482e89254dbf7fe": {
+"text": "No había nadie en la piscina.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"ba6cac3a5783fd94": {
+"text": "ojalá",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"4caaa13cba332bdc": {
+"text": "ojalá.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"0cdb7399baa5963b": {
+"text": "¡Ojalá pueda nadar pronto!",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"992ca31c37698438": {
+"text": "¡Ojalá no llueva mañana!",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"273936da78bac398": {
+"text": "Ana no sabe nadar todavía.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1298298c6e3fba7a": {
+"text": "¿Puedo quedarme aquí?",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"a5164fefa051ca1b": {
+"text": "Ana tiene nueve años y todavía no sabe nadar. El año pasado no podía meter la cara en el agua. Hoy Ryan, el salvavidas, le va a enseñar. Tiene que ponerse los lentes y debería quedarse cerca de la pared. La parte profunda puede dar miedo, así que puede quedarse en la parte baja. Ryan la deja usar una tabla. ¿Va a ser una buena nadadora? ¡Es muy probable!",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"49ac8781a891d481": {
+"text": "ser, estar, tener que, hay que",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"5b2dcab3769d85c9": {
+"text": "estar, tener que, hay que, no",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"06f51ede14b4c765": {
+"text": "tener que, hay que, no, dejar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1f331f617dee3f5c": {
+"text": "hay que, no, dejar, quedarse",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"4afafc646fea3e7c": {
+"text": "no, dejar, quedarse, nadar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"5a0cd3fecd7ef842": {
+"text": "dejar, quedarse, nadar, nadador",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"ae8ae5ee7adf3ddc": {
+"text": "quedarse, nadar, nadador, profundo",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1dc06680234246e6": {
+"text": "nadar, nadador, profundo, valiente",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"d890d4f3499fbfc3": {
+"text": "nadador, profundo, valiente, probable",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"77919fe2f5e8980e": {
+"text": "profundo, valiente, probable, intentar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1dede52956d724eb": {
+"text": "valiente, probable, intentar, piscina",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"b5080b467842f376": {
+"text": "probable, intentar, piscina, ojalá",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"f4579f2810375e97": {
+"text": "intentar, piscina, ojalá",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"5c946112d1defca1": {
+"text": "piscina, ojalá",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
 "7ab92975c99be933": {
 "text": "¡Buenos días! Soy Minh.",
 "voice": "es-MX-JorgeNeural",
@@ -12343,5 +15408,440 @@
 "text": "Las plantas necesitan luz",
 "voice": "es-MX-DaliaNeural",
 "topic": 28
+},
+"677a7ddb63b244c4": {
+"text": "¡Bienvenido al museo de historia! Esta sala es sobre el mundo.",
+"voice": "es-DO-RamonaNeural",
+"topic": 29
+},
+"cfc03d0e61b5b42a": {
+"text": "¡Guau! ¿Cuántos países hay en el mundo?",
+"voice": "es-PA-RobertoNeural",
+"topic": 29
+},
+"d73787aa7664bdac": {
+"text": "Casi doscientos. Cada uno tiene su propia bandera nacional.",
+"voice": "es-DO-RamonaNeural",
+"topic": 29
+},
+"2a51579fcafff659": {
+"text": "¿Y para qué era este mapa viejo?",
+"voice": "es-PA-RobertoNeural",
+"topic": 29
+},
+"6a69ecdfca052617": {
+"text": "Era de una gran guerra, de hace mucho tiempo.",
+"voice": "es-DO-RamonaNeural",
+"topic": 29
+},
+"6a70f5fc2bbf12b2": {
+"text": "Qué triste. ¿Por qué hubo una guerra?",
+"voice": "es-PA-RobertoNeural",
+"topic": 29
+},
+"4eeb085b0e273efd": {
+"text": "Había muchos problemas políticos. Ahora la mayoría de los países trabajan juntos.",
+"voice": "es-DO-RamonaNeural",
+"topic": 29
+},
+"bae8c83ec67a0ec4": {
+"text": "¡Me encanta la historia! Es mi materia favorita.",
+"voice": "es-PA-RobertoNeural",
+"topic": 29
+},
+"4d57ec286283e18c": {
+"text": "De qué país eres.",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"b90d78fe12563f3c": {
+"text": "De qué país eres",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"5298c392cac65f55": {
+"text": "Hay casi doscientos países",
+"voice": "es-US-PalomaNeural",
+"topic": 29
+},
+"047015e4370d705c": {
+"text": "Ezinne, ¿tienes alguna noticia para el periódico de la escuela?",
+"voice": "es-PY-TaniaNeural",
+"topic": 30
+},
+"c4c5737fdcf54135": {
+"text": "¡Sí! Esta mañana pasó algo en el huerto.",
+"voice": "es-GT-MartaNeural",
+"topic": 30
+},
+"5166bd38e033144e": {
+"text": "¿Qué pasó? Cuéntame la historia.",
+"voice": "es-PY-TaniaNeural",
+"topic": 30
+},
+"f52b40c95eb9003f": {
+"text": "¡No quedó ni un tomate! Algunos estudiantes dicen que un zorro se los llevó.",
+"voice": "es-GT-MartaNeural",
+"topic": 30
+},
+"32d36fcf5a50e6e1": {
+"text": "Sí. Investigué un poco. ¡Mira mis notas!",
+"voice": "es-GT-MartaNeural",
+"topic": 30
+},
+"d26d4a5e7bccb2cd": {
+"text": "¡En realidad, estas huellas son de un pájaro!",
+"voice": "es-PY-TaniaNeural",
+"topic": 30
+},
+"8c5d435062fb8eb8": {
+"text": "¡Caso cerrado! ¡Es nuestra noticia principal!",
+"voice": "es-GT-MartaNeural",
+"topic": 30
+},
+"03cbf192a26376d2": {
+"text": "Qué pasó.",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"dea049fa165ba781": {
+"text": "Qué pasó",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"7b1b790f8b5ac314": {
+"text": "Escribo un artículo para el periódico",
+"voice": "es-MX-JorgeNeural",
+"topic": 30
+},
+"f478639f47b9140e": {
+"text": "¡Bienvenidos! Esta noche nuestra comunidad va a votar por un parque nuevo.",
+"voice": "es-CR-MariaNeural",
+"topic": 31
+},
+"dc4ddcfb861eb617": {
+"text": "¡Qué buena idea! ¿Nos va a ayudar el gobierno?",
+"voice": "es-CU-ManuelNeural",
+"topic": 31
+},
+"f938dd6455a17b41": {
+"text": "Sí, va a pagar la mitad. La ley exige un diseño seguro.",
+"voice": "es-CR-MariaNeural",
+"topic": 31
+},
+"9ccf437357a1aebc": {
+"text": "¿Tenemos que seguir alguna norma especial?",
+"voice": "es-CU-ManuelNeural",
+"topic": 31
+},
+"f9ec53910709ccf1": {
+"text": "Sí. Hay que poner una cerca. No se permiten perros en los juegos.",
+"voice": "es-CR-MariaNeural",
+"topic": 31
+},
+"4a47def54c5e8f5d": {
+"text": "Me parece justo. Un parque es un beneficio para todos.",
+"voice": "es-CU-ManuelNeural",
+"topic": 31
+},
+"a191caffbe8abebb": {
+"text": "Así es. Aquí valoramos a las familias. ¡Ahora, a votar!",
+"voice": "es-CR-MariaNeural",
+"topic": 31
+},
+"2997c20bd21695b1": {
+"text": "¡Yo voto que sí! Esto es bueno para nuestra sociedad.",
+"voice": "es-CU-ManuelNeural",
+"topic": 31
+},
+"46e5d3d3d0287078": {
+"text": "No se permiten perros",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"3598f92b6a723b67": {
+"text": "Me parece justo",
+"voice": "es-MX-DaliaNeural",
+"topic": 31
+},
+"db7bcd28e9676b8d": {
+"text": "¡Luke, ayúdame! Mi gatita no está en su cama.",
+"voice": "es-BO-SofiaNeural",
+"topic": 32
+},
+"741ee4b701e74a46": {
+"text": "No te preocupes. ¿Está debajo de la mesa?",
+"voice": "es-NI-FedericoNeural",
+"topic": 32
+},
+"924520dec04f644b": {
+"text": "No. Y tampoco está detrás de las flores.",
+"voice": "es-BO-SofiaNeural",
+"topic": 32
+},
+"9cbbff9366eca958": {
+"text": "¡Mira! Hay huellas junto a la reja.",
+"voice": "es-NI-FedericoNeural",
+"topic": 32
+},
+"644e0627e6477dbb": {
+"text": "Van a través del pasto, hacia el árbol.",
+"voice": "es-BO-SofiaNeural",
+"topic": 32
+},
+"35af3f54a2112ac5": {
+"text": "¡Ahí está! ¡Está en una rama, encima de nuestras cabezas!",
+"voice": "es-NI-FedericoNeural",
+"topic": 32
+},
+"b368cfc644ae2045": {
+"text": "¡Baja, pequeña! ¡Salta a mis brazos!",
+"voice": "es-BO-SofiaNeural",
+"topic": 32
+},
+"db66711875e35577": {
+"text": "¡Saltó de la rama! ¡Buena atrapada!",
+"voice": "es-NI-FedericoNeural",
+"topic": 32
+},
+"f5742a87d3ac843a": {
+"text": "Está debajo de la mesa.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"8f8ad93722ea4612": {
+"text": "Está debajo de la mesa",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"bf82991e544fbb85": {
+"text": "Salta a mis brazos.",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"9c934bb4ee54d312": {
+"text": "Salta a mis brazos",
+"voice": "es-US-PalomaNeural",
+"topic": 32
+},
+"7407e49607ea4628": {
+"text": "¡Buenos días! ¿En qué te puedo ayudar?",
+"voice": "es-PR-KarinaNeural",
+"topic": 33
+},
+"8c2fd6cb9947e92a": {
+"text": "Perdí mi mochila azul, pero no estoy seguro dónde.",
+"voice": "es-EC-LuisNeural",
+"topic": 33
+},
+"91410d30206690d7": {
+"text": "No te preocupes. ¿Cuándo la tuviste por última vez?",
+"voice": "es-PR-KarinaNeural",
+"topic": 33
+},
+"a117e684dd0f4d13": {
+"text": "Tal vez en el tren. Quizás todavía está ahí.",
+"voice": "es-EC-LuisNeural",
+"topic": 33
+},
+"421abf0ca276c6be": {
+"text": "¿En cuál tren? ¿Y cómo la perdiste?",
+"voice": "es-PR-KarinaNeural",
+"topic": 33
+},
+"11f93a4e755984cd": {
+"text": "En el tren de las diez. Probablemente la dejé en mi asiento.",
+"voice": "es-EC-LuisNeural",
+"topic": 33
+},
+"672f27644197b150": {
+"text": "Voy a ver si alguien la encontró. ¿Es esta?",
+"voice": "es-PR-KarinaNeural",
+"topic": 33
+},
+"59ffc38a24069087": {
+"text": "¿De verdad? ¡Sí, sin duda es la mía! ¡Gracias!",
+"voice": "es-EC-LuisNeural",
+"topic": 33
+},
+"29dd14a4b888cecf": {
+"text": "Cuál es tu mochila.",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"ab38ad63179e791c": {
+"text": "Cuál es tu mochila",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"2f8403382a2d45b5": {
+"text": "Perdí mi mochila azul",
+"voice": "es-MX-JorgeNeural",
+"topic": 33
+},
+"f6a26078498a5c4c": {
+"text": "¡Bienvenido, Liam! Hoy tenemos un gran trabajo: galletas para la feria de la escuela.",
+"voice": "es-SV-LorenaNeural",
+"topic": 34
+},
+"3bc1392fcff1d295": {
+"text": "¡Genial! ¿Esta es la receta? ¿Tenemos chocolate?",
+"voice": "es-CR-JuanNeural",
+"topic": 34
+},
+"f238498332494a29": {
+"text": "Sí, tenemos un poco. Pon una cuchara en cada tazón.",
+"voice": "es-SV-LorenaNeural",
+"topic": 34
+},
+"cde76ec0174c2c4e": {
+"text": "¿En ambos tazones? ¡Es tanto chocolate!",
+"voice": "es-CR-JuanNeural",
+"topic": 34
+},
+"95f33b1042f46015": {
+"text": "A todos los niños les encanta el chocolate. Y la batidora se apaga sola.",
+"voice": "es-SV-LorenaNeural",
+"topic": 34
+},
+"febda7a4f8795d1a": {
+"text": "Mi hermano quería hornearlas él mismo, pero está en fútbol.",
+"voice": "es-CR-JuanNeural",
+"topic": 34
+},
+"0fed6cf0e3c6634b": {
+"text": "No pasa nada. En la feria, los niños las pueden decorar ellos mismos.",
+"voice": "es-SV-LorenaNeural",
+"topic": 34
+},
+"407c7eed8e5151ea": {
+"text": "¡Les va a encantar! ¡Mira, las hicimos todas!",
+"voice": "es-CR-JuanNeural",
+"topic": 34
+},
+"95b1306a6f2275f8": {
+"text": "Pon una cuchara en cada tazón",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"d21d78cbdb0e498a": {
+"text": "Eso es mucho chocolate",
+"voice": "es-MX-DaliaNeural",
+"topic": 34
+},
+"81a072da359d44ce": {
+"text": "Está lloviendo, así que no podemos ir en kayak.",
+"voice": "es-DO-EmilioNeural",
+"topic": 35
+},
+"e34feb2e8a6d4bc8": {
+"text": "Sí, pero podemos jugar cartas o contar cuentos en vez de eso.",
+"voice": "es-UY-ValentinaNeural",
+"topic": 35
+},
+"213666d5a9914620": {
+"text": "Prefiero salir, aunque esté mojado.",
+"voice": "es-DO-EmilioNeural",
+"topic": 35
+},
+"a519e27df6777f8e": {
+"text": "Si para la lluvia, podemos ir. Sin embargo, el lago está frío ahora.",
+"voice": "es-UY-ValentinaNeural",
+"topic": 35
+},
+"5377556aa43dfc3e": {
+"text": "Hace más frío que ayer por el viento.",
+"voice": "es-DO-EmilioNeural",
+"topic": 35
+},
+"e08b7892065597dd": {
+"text": "¡Mira! ¡La puerta de la carpa se abrió sola!",
+"voice": "es-UY-ValentinaNeural",
+"topic": 35
+},
+"750c5043ae9d012b": {
+"text": "¡Es solo el viento! Podemos esperar o hacer chocolate caliente.",
+"voice": "es-DO-EmilioNeural",
+"topic": 35
+},
+"99046b630c230329": {
+"text": "¡Chocolate caliente, como dices! Aunque está gris, es un gran día.",
+"voice": "es-UY-ValentinaNeural",
+"topic": 35
+},
+"cde1f166f62f2397": {
+"text": "Está lloviendo así que no podemos salir.",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"8a87e6b698dbf040": {
+"text": "Está lloviendo así que no podemos salir",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"5c43af318e1681bb": {
+"text": "Hace frío porque hay viento",
+"voice": "es-US-PalomaNeural",
+"topic": 35
+},
+"3662e69aa7cc6c03": {
+"text": "¡Hola, Ana! Bienvenida a tu primera clase. ¿Sabes nadar?",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"21bb62d0f54887c2": {
+"text": "No mucho. El año pasado no podía nadar. ¿Me ayudas?",
+"voice": "es-PE-CamilaNeural",
+"topic": 36
+},
+"e7c409d33e022ef0": {
+"text": "¡Claro! Primero, tienes que ponerte los lentes. Déjame ayudarte.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"1d26144b93aa36aa": {
+"text": "¿Puedo quedarme en la parte baja? La parte profunda puede dar miedo.",
+"voice": "es-PE-CamilaNeural",
+"topic": 36
+},
+"e0ad4456b2a8c73a": {
+"text": "Sí. Hoy deberías quedarte cerca de la pared.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"c2d456ca5b3c1c16": {
+"text": "¿Algún día voy a ser una buena nadadora?",
+"voice": "es-PE-CamilaNeural",
+"topic": 36
+},
+"ab544ac08cbd09d9": {
+"text": "¡Es muy probable! Solo sé valiente y mueve las piernas.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"9a17fbdbbf3273be": {
+"text": "¡Mira! ¡Puedo hacerlo! ¡Estoy nadando!",
+"voice": "es-PE-CamilaNeural",
+"topic": 36
+},
+"0d336a8c0e32cd31": {
+"text": "Sabes nadar.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"7d56b916519373e7": {
+"text": "Sabes nadar",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"86a3af892afd6079": {
+"text": "Sé valiente.",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
+},
+"adc8c10c3692942f": {
+"text": "Sé valiente",
+"voice": "es-MX-JorgeNeural",
+"topic": 36
 }
 }
