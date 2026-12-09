@@ -1,5 +1,7 @@
-const CACHE = "englishsayhi-v1";
-// Served from a sub-path on GitHub Pages: derive the base from the registration scope ("/english-sayhi/" -> "/english-sayhi").
+// Spanish SayHi service worker: makes repeat visits fast. Own cache name/prefix: the English app shares this origin and its
+// worker deletes only "englishsayhi-*" caches, and this one deletes only "spanishsayhi-*" ones.
+const CACHE = "spanishsayhi-v2";
+// Served from a sub-path on GitHub Pages: derive the base from the registration scope ("/spanish-sayhi/" -> "/spanish-sayhi").
 const BASE = new URL(self.registration.scope).pathname.replace(/\/$/, "");
 
 self.addEventListener("install", (event) => {
@@ -9,7 +11,7 @@ self.addEventListener("install", (event) => {
 
 self.addEventListener("activate", (event) => {
   event.waitUntil(
-    caches.keys().then((keys) => Promise.all(keys.filter((key) => key.startsWith("englishsayhi-") && key !== CACHE).map((key) => caches.delete(key)))).then(() => self.clients.claim()),
+    caches.keys().then((keys) => Promise.all(keys.filter((key) => key.startsWith("spanishsayhi-") && key !== CACHE).map((key) => caches.delete(key)))).then(() => self.clients.claim()),
   );
 });
 
@@ -19,20 +21,45 @@ self.addEventListener("notificationclick", (event) => {
   event.waitUntil(self.clients.openWindow(BASE + "/"));
 });
 
+function cacheFirst(request) {
+  return caches.open(CACHE).then((cache) =>
+    cache.match(request).then((hit) => hit || fetch(request).then((response) => {
+      if (response.ok) cache.put(request, response.clone()).catch(() => undefined);
+      return response;
+    })),
+  );
+}
+
+// Answer from the cache at once and refresh it in the background (course data, media bundles, stills, voice clips).
+function staleWhileRevalidate(request, event) {
+  return caches.open(CACHE).then((cache) =>
+    cache.match(request).then((hit) => {
+      const network = fetch(request).then((response) => {
+        if (response.ok) cache.put(request, response.clone()).catch(() => undefined);
+        return response;
+      });
+      if (hit) {
+        event.waitUntil(network.catch(() => undefined));
+        return hit;
+      }
+      return network;
+    }),
+  );
+}
+
 self.addEventListener("fetch", (event) => {
   const request = event.request;
-  if (request.method !== "GET" || request.mode === "navigate") return;
+  if (request.method !== "GET" || request.mode === "navigate" || request.headers.has("range")) return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
-  if (url.pathname === BASE + "/sw.js") return;
-  if (!/\.(?:js|css|woff2|png|json|svg|ico)$/.test(url.pathname)) return;
-  event.respondWith(
-    fetch(request)
-      .then((response) => {
-        const copy = response.clone();
-        caches.open(CACHE).then((cache) => cache.put(request, copy)).catch(() => undefined);
-        return response;
-      })
-      .catch(() => caches.match(request)),
-  );
+  const path = url.pathname;
+  if (path === BASE + "/sw.js" || !path.startsWith(BASE + "/")) return;
+  const rest = path.slice(BASE.length);
+  if (rest.startsWith("/_next/static/")) {
+    event.respondWith(cacheFirst(request).catch(() => fetch(request)));
+    return;
+  }
+  if (/^\/(course\/[^/]+\.json|bai-khoa\/[^/]+\.(bin|webp)|audio\/[^/]+\.mp3|fonts\/[^/]+\.woff2|icons\/[^/]+\.png)$/.test(rest)) {
+    event.respondWith(staleWhileRevalidate(request, event).catch(() => fetch(request)));
+  }
 });

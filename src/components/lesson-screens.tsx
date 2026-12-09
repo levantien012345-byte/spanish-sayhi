@@ -12,21 +12,17 @@ import { UnlockCard } from "./unlock-card";
 import { topicProgress } from "@/lib/course";
 import { studyMinutesToday, wordsLearned } from "@/lib/learn";
 import { Mascot } from "./mascot";
-import { Paywall } from "./paywall";
 import { EmptyState, ScreenHeader, useLearning } from "./providers";
 import { useText } from "@/i18n/locale";
 import { Button } from "./ui/button";
 import { speakChinese, unlockLessonAudio } from "@/lib/speech";
 import { VOCAB_CLIP_LESSONS } from "@/lib/clip-id";
-import { isStudioLesson } from "@/lib/studio-pack";
-import { IntroDialogue, IntroGrammar } from "./intro-stage";
+import { isStudioLesson } from "@/lib/studio-ready";
 import { CLIP_FIRST_STILL, firstStillUrl } from "@/lib/clip-first";
 import { loadClipPack } from "@/lib/clip-pack";
 import { clipOrigin } from "@/lib/clip-id";
-import { LessonScoreProvider } from "./lesson-score";
-import { withBase } from "@/lib/base-path";
 
-function useGate(id: string | null) {
+export function useGate(id: string | null) {
   const view = useLesson(id);
   const { progress } = useLearning();
   if (id === null || view.status === "loading") return { lesson: null, node: <p className="px-4 pt-16 text-center font-bold">Đang mở bài...</p> };
@@ -74,10 +70,28 @@ function flat(lesson: CourseLesson) {
   };
 }
 
+/** Warm the Bài khóa code and media while the learner is still on the topic screens: the small first still goes first, then the bundle (low priority). */
+function useWarmReading(slug: string | null) {
+  useEffect(() => {
+    if (!slug || !CLIP_FIRST_STILL.has(slug)) return;
+    // Dialogue screen code (its own chunk, so the topic screens stay light) and the media bundle, after the still.
+    const start = () => {
+      const bundle = () => void loadClipPack(`${clipOrigin(slug)}/bai-khoa/${slug}`, true);
+      // One thing at a time on a slow link: the screen code first, then the media bundle (a tap meanwhile is not queued behind both).
+      import("./lesson-reading").then(bundle, bundle);
+    };
+    const img = new Image();
+    img.onload = start;
+    img.onerror = start;
+    img.src = firstStillUrl(slug);
+  }, [slug]);
+}
+
 export function LessonIntro() {
   const text = useText();
   const id = useQueryParam("id");
   const { lesson, node } = useGate(id);
+  useWarmReading(id);
   if (!lesson) return node;
   const topic = lesson;
   const pack = flat(lesson);
@@ -127,16 +141,7 @@ export function LessonDetail() {
   const slug = useQueryParam("id");
   const { lesson, node } = useGate(slug);
   const { progress, premium, today } = useLearning();
-  // Trial topics: warm the Bài khóa bundle (low priority) while the learner is on the lesson page.
-  useEffect(() => {
-    if (!slug || !CLIP_FIRST_STILL.has(slug)) return;
-    // The small first still goes first so the big bundle does not queue ahead of it.
-    const start = () => void loadClipPack(`${clipOrigin(slug)}/bai-khoa/${slug}`, true);
-    const img = new Image();
-    img.onload = start;
-    img.onerror = start;
-    img.src = firstStillUrl(slug);
-  }, [slug]);
+  useWarmReading(slug);
   if (!lesson || !slug) return node;
   const topic = lesson;
   const pack = flat(lesson);
@@ -216,80 +221,6 @@ export function LessonDetail() {
       <Link href="/on-tap/" className="fixed z-30 grid h-14 w-14 place-items-center rounded-full bg-gold text-2xl shadow-lg" style={{ right: "calc(max(0px, 100vw - 480px) / 2 + 16px)", bottom: "calc(1.2rem + env(safe-area-inset-bottom))" }} aria-label={text("Ôn tập")}>
         ⭐
       </Link>
-    </div>
-  );
-}
-
-export function GrammarScreen() {
-  const text = useText();
-  const slug = useQueryParam("id");
-  const { lesson, node } = useGate(slug);
-  const extra = lesson;
-  const { finishQuiz, progress, premium } = useLearning();
-  if (!lesson || !extra || !slug) return node;
-  if (isStudioLesson(slug)) {
-    return <IntroGrammar lessonId={slug} onDone={() => { finishQuiz(`grammar:${slug}`, 100); window.location.assign(withBase(`/bai/hoc/?id=${slug}`)); }} />;
-  }
-  const done = Boolean(progress.lessons[`grammar:${slug}`]);
-  const trial = !lessonUnlocked(progress, premium, lesson.level, slug);
-  return (
-    <div>
-      <ScreenHeader title={text("Ngữ pháp")} back={`/bai/hoc/?id=${slug}`} />
-      <div className="px-4">
-        <p className="text-sm font-bold text-[#c98412]">L{lesson.level}-{lesson.index}{trial ? ` · ${text("Học thử")}` : ""}</p>
-        <h2 className="mt-1 text-2xl font-extrabold">{text(extra.grammar.title)}</h2>
-        <p className="hanzi mt-3 rounded-2xl bg-white px-4 py-3 text-xl">{extra.grammar.pattern}</p>
-        <p className="mt-3 text-sm leading-6">{text(extra.grammar.explain)}</p>
-        <ul className="mt-4 space-y-2">
-          {extra.grammar.examples.map((example) => (
-            <li key={example.hanzi} className="card p-3">
-              <p className="hanzi text-lg">{example.hanzi}</p>
-              <p className="text-sm font-bold text-jade">{example.pinyin}</p>
-              <p className="text-sm text-soft">{text(example.meaning)}</p>
-            </li>
-          ))}
-        </ul>
-        <Button className="mt-4 w-full" variant="jade" disabled={done} onClick={() => finishQuiz(`grammar:${slug}`, 100)}>
-          {done ? text("Đã học điểm này") : text("Học xong")}
-        </Button>
-      </div>
-    </div>
-  );
-}
-
-export function ReadingScreen() {
-  const text = useText();
-  const slug = useQueryParam("id");
-  const { lesson, node } = useGate(slug);
-  const extra = lesson;
-  const { premium, finishQuiz, progress } = useLearning();
-  if (!lesson || !extra || !slug) return node;
-  const open = lessonUnlocked(progress, premium, lesson.level, slug);
-  if (!open) {
-    return (
-      <div>
-        <ScreenHeader title={text("Bài khóa")} back={`/bai/hoc/?id=${slug}`} />
-        <Paywall topicTitle={text(lesson.titles)} blurb={text(lesson.reading.title)} slug={slug} />
-      </div>
-    );
-  }
-  if (isStudioLesson(slug)) {
-    return <LessonScoreProvider lessonId={slug}><IntroDialogue lessonId={slug} onDone={() => { finishQuiz(`reading:${slug}`, 100); window.location.assign(withBase(`/bai/hoc/?id=${slug}`)); }} /></LessonScoreProvider>;
-  }
-  const done = Boolean(progress.lessons[`reading:${slug}`]);
-  return (
-    <div>
-      <ScreenHeader title={text("Bài khóa")} back={`/bai/hoc/?id=${slug}`} />
-      <div className="px-4">
-        <h2 className="text-xl font-extrabold">{text(extra.reading.title)}</h2>
-        <p className="hanzi mt-3 text-lg leading-8">{extra.reading.hanzi}</p>
-        <p className="mt-2 text-sm font-bold leading-6 text-jade">{extra.reading.pinyin}</p>
-        <p className="mt-2 text-sm leading-6 text-soft">{text(extra.reading.meaning)}</p>
-        <Button asChild className="mt-4 w-full" variant="outline"><Link href={`/noi/hoi-thoai/?bai=${slug}&tu=bai`}>{text("Đóng vai hội thoại")}</Link></Button>
-        <Button className="mt-2 w-full" variant="jade" disabled={done} onClick={() => finishQuiz(`reading:${slug}`, 100)}>
-          {done ? text("Đã đọc xong") : text("Đọc xong")}
-        </Button>
-      </div>
     </div>
   );
 }

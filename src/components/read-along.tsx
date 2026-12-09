@@ -8,7 +8,7 @@ import { mockAssessment, mockPercentile, mockWrongIndexes, resultFromAssessment,
 import { posGloss, segmentIntro } from "@/lib/intro-lexicon";
 import { setIntroReturn } from "@/lib/intro-session";
 import { addPractice, removePractice } from "@/lib/intro-practice";
-import { isStudioLesson } from "@/lib/studio-pack";
+import { isStudioLesson } from "@/lib/studio-ready";
 import { useQueryParam } from "@/lib/query";
 import { playCue, primeAudio, speechRecognitionAvailable, stopSpeaking, unlockLessonAudio } from "@/lib/speech";
 import { speakClip } from "@/lib/vocab-clip";

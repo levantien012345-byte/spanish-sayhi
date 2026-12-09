@@ -16,7 +16,7 @@ import { playCue } from "@/lib/speech";
 import { Mascot } from "./mascot";
 import { Paywall } from "./paywall";
 import { openWordPopup, SoundToggle } from "./lesson-flow";
-import { isStudioLesson } from "@/lib/studio-pack";
+import { isStudioLesson } from "@/lib/studio-ready";
 import { ScoreHud, ScoreSummary, LessonScoreProvider, useLessonScore } from "./lesson-score";
 import { IntroQuiz } from "./intro-stage";
 import { EmptyState, ScreenHeader, useLearning } from "./providers";

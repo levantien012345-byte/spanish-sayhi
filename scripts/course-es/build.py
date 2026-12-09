@@ -85,6 +85,9 @@ for meta in LEVELS:
                           "ready": False, "words": 0, "parts": 0, "sentences": 0})
     path = os.path.join(ROOT, f"public/course/level-{level}.json")
     json.dump({"lessons": compiled}, open(path, "w"), ensure_ascii=False)
+    # One small file per topic (public/course/<id>.json): opening a topic fetches only this (~4 KB gzip), not the whole level.
+    for lesson in compiled:
+        json.dump({"lesson": lesson}, open(os.path.join(ROOT, f"public/course/{lesson['id']}.json"), "w"), ensure_ascii=False, separators=(",", ":"))
     stats["words"][level] = sum(c["words"] for c in cards)
     stats["sentences"][level] = sum(c["sentences"] for c in cards)
     index["levels"].append({"level": level, "hsk": f"Cấp {level}", "title": meta["title"]["en"], "titles": gloss(meta["title"]), "lessons": cards})

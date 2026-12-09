@@ -13,7 +13,7 @@ BK = os.path.join(ROOT, "public/bai-khoa")
 DATA = os.environ.get("SAYHI_DATA", "/workspace/spanish-sayhi-data")
 LO, HI = 20_000, 40_000
 FORCE = "--force" in sys.argv
-FIRST_STILL_TRIAL = {"l1-01"}  # set to None to make stills for every topic
+FIRST_STILL_TRIAL = None  # None = every topic (rolled out 2026-12-09); a set of ids limits it to a trial
 
 def sources():
     out = {}
@@ -61,7 +61,7 @@ for folder in sorted(glob.glob(os.path.join(BK, "l[0-9]*-[0-9]*"))):
     topic = os.path.basename(folder)
     if not os.path.isdir(folder) or not re.fullmatch(r"l\d+-\d+", topic):
         continue
-    # TRIAL (2026-12-09): only the trial topic gets a first still until Tiên approves the roll-out to all topics.
+    # Optional trial filter (off).
     if FIRST_STILL_TRIAL is not None and topic not in FIRST_STILL_TRIAL:
         continue
     out = os.path.join(BK, f"{topic}-first.webp")

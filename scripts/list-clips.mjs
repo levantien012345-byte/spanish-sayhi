@@ -30,9 +30,8 @@ if (existsSync(dir)) {
   }
 }
 first.sort();
-// TRIAL (2026-12-09): Tiên approved the fast-load fix for ONE trial topic only. Remove this filter to roll it out to all topics.
-const FIRST_STILL_TRIAL = ["l1-01"];
-const enabled = first.filter((id) => FIRST_STILL_TRIAL.includes(id));
+// Fast-load rolled out to every topic (Tiên approved the l1-01 trial, 2026-12-09). Future levels get it automatically.
+const enabled = first;
 writeFileSync(join(root, "src/lib/clip-first.ts"), `import { clipOrigin } from "./clip-id";
 
 /**

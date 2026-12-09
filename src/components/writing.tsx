@@ -10,7 +10,7 @@ import { useLesson, type CourseWord } from "@/lib/level-store";
 import { addPractice, removePractice } from "@/lib/intro-practice";
 import { unlockLessonAudio } from "@/lib/speech";
 import { speakClip } from "@/lib/vocab-clip";
-import { isStudioLesson } from "@/lib/studio-pack";
+import { isStudioLesson } from "@/lib/studio-ready";
 import { Paywall } from "./paywall";
 import { XU_UNLOCK } from "@/lib/unlock";
 import { ScreenHeader, useLearning } from "./providers";

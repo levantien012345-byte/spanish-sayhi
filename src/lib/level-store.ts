@@ -70,17 +70,46 @@ export function levelOfId(id: string) {
   return match ? Number(match[1]) : 0;
 }
 
+type LessonPack = { status: "loading" } | { status: "ready"; lesson: CourseLesson } | { status: "error" };
+const LESSON_EMPTY: LessonPack = { status: "loading" };
+const lessonPacks = new Map<string, LessonPack>();
+
+/** One topic's data: public/course/<id>.json (about 20 KB, 4 KB gzip). The whole-level file is only for review lists. */
+export function lessonSnapshot(id: string, low = false): LessonPack {
+  const hit = lessonPacks.get(id);
+  if (hit) return hit;
+  const loading: LessonPack = { status: "loading" };
+  lessonPacks.set(id, loading);
+  void fetch(withBase(`/course/${id}.json`), low ? ({ priority: "low" } as RequestInit) : undefined)
+    .then((response) => {
+      if (!response.ok) throw new Error(String(response.status));
+      return response.json() as Promise<{ lesson: CourseLesson }>;
+    })
+    .then((data) => {
+      lessonPacks.set(id, { status: "ready", lesson: data.lesson });
+      emit();
+    })
+    .catch(() => {
+      lessonPacks.set(id, { status: "error" });
+      emit();
+    });
+  return loading;
+}
+
+/** Warm a topic's file in the background (for example the next topic on the map). */
+export function prefetchLesson(id: string) {
+  if (lessonMeta(id)?.ready) lessonSnapshot(id, true);
+}
+
 export function useLesson(id: string | null): LessonView {
-  const level = id ? levelOfId(id) : 0;
   const meta = id ? lessonMeta(id) : null;
-  const pack = useSyncExternalStore(subscribeLevels, () => (meta?.ready ? levelSnapshot(level) : EMPTY), () => EMPTY);
+  const pack = useSyncExternalStore(subscribeLevels, () => (id && meta?.ready ? lessonSnapshot(id) : LESSON_EMPTY), () => LESSON_EMPTY);
   if (!id) return { status: "idle" };
   if (!meta) return { status: "missing" };
   if (!meta.ready) return { status: "unready" };
   if (pack.status === "loading") return { status: "loading" };
   if (pack.status === "error") return { status: "error" };
-  const lesson = pack.lessons.find((item) => item.id === id);
-  return lesson ? { status: "ready", lesson } : { status: "missing" };
+  return { status: "ready", lesson: pack.lesson };
 }
 
 export function useLevel(level: number): Pack {
